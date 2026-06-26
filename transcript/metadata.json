@@ -1,0 +1,11 @@
+{
+  "audio": "RTX 3060 Wins At Local OCR.mp3",
+  "model": "medium",
+  "device": "cuda",
+  "compute_type": "float16",
+  "language": "en",
+  "language_probability": 0.9995,
+  "duration": 363.0,
+  "word_count": 1085,
+  "segment_count": 123
+}

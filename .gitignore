@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# HyperFrames video project (my-video/) — render output, caches, and dev
+# server logs, all regenerable via `npm run render`/`npm run dev`
+my-video/renders/
+my-video/.waveform-cache/
+my-video/node_modules/
+my-video/preview.log

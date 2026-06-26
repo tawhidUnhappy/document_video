@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1920, height=1080">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #080B0A;
+      }
+      body {
+        font-family: "JetBrains Mono", monospace;
+        color: #F2F5EA;
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #080B0A;
+      }
+      audio {
+        display: none;
+      }
+      .scene {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #080B0A;
+      }
+      .bg-grid {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(118, 185, 0, 0.13) 1px, rgba(8, 11, 10, 0) 1px),
+          linear-gradient(90deg, rgba(45, 156, 219, 0.10) 1px, rgba(8, 11, 10, 0) 1px);
+        background-size: 80px 80px, 80px 80px;
+        opacity: 0.42;
+      }
+      .bg-grid::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          repeating-linear-gradient(0deg, rgba(242, 245, 234, 0.025) 0, rgba(242, 245, 234, 0.025) 1px, rgba(8, 11, 10, 0) 1px, rgba(8, 11, 10, 0) 6px);
+      }
+      .decor-rails {
+        position: absolute;
+        right: -34px;
+        top: 74px;
+        width: 420px;
+        height: 720px;
+        border-left: 1px solid rgba(118, 185, 0, 0.16);
+        border-top: 1px solid rgba(45, 156, 219, 0.14);
+        border-bottom: 1px solid rgba(245, 165, 36, 0.12);
+      }
+      .decor-rails::before,
+      .decor-rails::after {
+        content: "";
+        position: absolute;
+        left: 72px;
+        right: 52px;
+        height: 2px;
+        background: rgba(118, 185, 0, 0.22);
+      }
+      .decor-rails::before { top: 178px; }
+      .decor-rails::after { bottom: 214px; background: rgba(45, 156, 219, 0.20); }
+      .scene-content {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        width: 100%;
+        height: 100%;
+        padding: 72px 96px 176px;
+        gap: 66px;
+      }
+      .topline {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        min-height: 42px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 22px;
+        color: #A8B5A0;
+        font-variant-numeric: tabular-nums;
+      }
+      .eyebrow {
+        color: #76B900;
+        font-weight: 800;
+      }
+      .timecode {
+        color: #A8B5A0;
+      }
+      .scene-body {
+        display: grid;
+        grid-template-columns: minmax(0, 0.98fr) minmax(0, 1.02fr);
+        gap: 72px;
+        align-items: center;
+        flex: 1;
+        min-height: 0;
+      }
+      .copy-block {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        min-width: 0;
+      }
+      .title {
+        margin: 0;
+        max-width: 860px;
+        font-size: 92px;
+        line-height: 0.95;
+        font-weight: 900;
+        color: #F2F5EA;
+      }
+      .subtitle {
+        margin: 0;
+        max-width: 790px;
+        font-size: 32px;
+        line-height: 1.28;
+        font-weight: 350;
+        color: #D8E0D1;
+      }
+      .metric-row {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+        max-width: 820px;
+      }
+      .metric {
+        min-height: 96px;
+        border: 1px solid rgba(168, 181, 160, 0.28);
+        border-radius: 8px;
+        background: rgba(13, 22, 18, 0.86);
+        display: flex;
+        align-items: center;
+        padding: 18px;
+        box-shadow: inset 0 0 0 1px rgba(118, 185, 0, 0.08);
+      }
+      .metric span {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 22px;
+        line-height: 1.15;
+        color: #F2F5EA;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+      }
+      .visual-shell {
+        min-width: 0;
+        width: 100%;
+        min-height: 620px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+      .visual-core {
+        width: 100%;
+        max-width: 820px;
+        height: 600px;
+        position: relative;
+      }
+      .chip-board {
+        border: 1px solid rgba(118, 185, 0, 0.34);
+        background: rgba(9, 18, 13, 0.92);
+        border-radius: 8px;
+        box-shadow: inset 0 0 0 2px rgba(118, 185, 0, 0.08);
+      }
+      .chip-die {
+        position: absolute;
+        left: 190px;
+        top: 148px;
+        width: 340px;
+        height: 260px;
+        border: 2px solid #76B900;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #0F1B15;
+        z-index: 2;
+      }
+      .chip-die span {
+        font-size: 58px;
+        font-weight: 900;
+      }
+      .chip-die small {
+        margin-top: 14px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 30px;
+        color: #76B900;
+      }
+      .pin-grid {
+        position: absolute;
+        inset: 40px;
+        background-image: radial-gradient(circle, rgba(168, 181, 160, 0.48) 0 3px, rgba(8, 11, 10, 0) 4px);
+        background-size: 42px 42px;
+        z-index: 0;
+      }
+      .scan-sweep {
+        position: absolute;
+        top: 0;
+        left: 22px;
+        width: 4px;
+        height: 100%;
+        background: #76B900;
+        box-shadow: 0 0 28px rgba(118, 185, 0, 0.7);
+        z-index: 3;
+      }
+      .doc-stack {
+        position: absolute;
+        right: 74px;
+        bottom: 64px;
+        width: 180px;
+        height: 220px;
+        z-index: 4;
+      }
+      .page {
+        position: absolute;
+        width: 132px;
+        height: 172px;
+        border: 1px solid rgba(242, 245, 234, 0.7);
+        background: rgba(242, 245, 234, 0.08);
+      }
+      .page-a { left: 0; top: 24px; }
+      .page-b { left: 24px; top: 10px; }
+      .page-c { left: 48px; top: 0; border-color: #76B900; }
+      .memory-map {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+      .memory-cell {
+        border: 1px solid rgba(168, 181, 160, 0.32);
+        background: rgba(10, 18, 16, 0.92);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 30px;
+        font-weight: 800;
+        color: #A8B5A0;
+      }
+      .memory-cell.active {
+        color: #F2F5EA;
+        border-color: rgba(118, 185, 0, 0.72);
+      }
+      .memory-cell.warning {
+        color: #F5A524;
+        border-color: rgba(245, 165, 36, 0.8);
+      }
+      .lane-compare {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 34px;
+      }
+      .gpu-row {
+        position: relative;
+        min-height: 150px;
+        border: 1px solid rgba(168, 181, 160, 0.32);
+        border-radius: 8px;
+        padding: 24px 28px;
+        overflow: hidden;
+        background: rgba(9, 16, 15, 0.95);
+      }
+      .gpu-row span {
+        display: block;
+        font-size: 34px;
+        font-weight: 900;
+      }
+      .gpu-row b {
+        display: block;
+        margin-top: 8px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 24px;
+        color: #A8B5A0;
+        font-variant-numeric: tabular-nums;
+      }
+      .gpu-row i {
+        display: block;
+        height: 8px;
+        margin-top: 14px;
+        background: #76B900;
+      }
+      .gpu-row.weak i {
+        background: #F5A524;
+        width: 72%;
+      }
+      .bandwidth-label {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 34px;
+        color: #2D9CDB;
+      }
+      .vram-wall {
+        display: grid;
+        grid-template-columns: 1fr 90px 1fr;
+        gap: 28px;
+        align-items: center;
+      }
+      .meter {
+        position: relative;
+        height: 430px;
+        border: 1px solid rgba(255, 92, 92, 0.72);
+        border-radius: 8px;
+        background: rgba(23, 12, 12, 0.75);
+        overflow: hidden;
+      }
+      .meter.roomy {
+        border-color: rgba(118, 185, 0, 0.72);
+        background: rgba(9, 20, 13, 0.75);
+      }
+      .meter-fill {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: #FF5C5C;
+      }
+      .fill-8 { height: 96%; }
+      .fill-12 { height: 70%; background: #76B900; }
+      .meter b {
+        position: absolute;
+        left: 24px;
+        bottom: 24px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 28px;
+        z-index: 2;
+      }
+      .spill-arrow {
+        height: 8px;
+        background: #F5A524;
+      }
+      .ram-label {
+        position: absolute;
+        bottom: 62px;
+        left: 0;
+        right: 0;
+        text-align: center;
+        font-family: "JetBrains Mono", monospace;
+        color: #A8B5A0;
+        font-size: 24px;
+      }
+      .tool-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+        align-items: stretch;
+      }
+      .tool-card {
+        border: 1px solid rgba(118, 185, 0, 0.34);
+        border-radius: 8px;
+        background: rgba(9, 17, 14, 0.94);
+        padding: 36px 26px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        min-height: 360px;
+      }
+      .tool-card strong {
+        font-size: 38px;
+        line-height: 1.02;
+      }
+      .tool-card span {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 24px;
+        color: #A8B5A0;
+      }
+      .tool-card b {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 34px;
+        color: #76B900;
+      }
+      .noisy-scan {
+        display: grid;
+        grid-template-columns: 1fr 0.7fr;
+        gap: 30px;
+        align-items: center;
+      }
+      .scan-page {
+        height: 520px;
+        border: 1px solid rgba(242, 245, 234, 0.42);
+        border-radius: 8px;
+        padding: 44px;
+        background:
+          repeating-linear-gradient(8deg, rgba(245, 165, 36, 0.10) 0 6px, rgba(8, 11, 10, 0) 6px 19px),
+          rgba(242, 245, 234, 0.06);
+      }
+      .scan-page span {
+        display: block;
+        height: 18px;
+        margin-bottom: 28px;
+        background: rgba(242, 245, 234, 0.5);
+      }
+      .model-demand {
+        font-size: 118px;
+        font-weight: 900;
+        color: #FF5C5C;
+      }
+      .limit-line {
+        position: absolute;
+        right: 0;
+        bottom: 110px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 28px;
+        color: #F5A524;
+      }
+      .quant-flow {
+        display: grid;
+        grid-template-columns: 1fr 0.8fr 1fr;
+        gap: 24px;
+        align-items: center;
+      }
+      .quant-box {
+        height: 300px;
+        border: 1px solid rgba(168, 181, 160, 0.34);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 74px;
+        font-weight: 900;
+      }
+      .quant-box.big { color: #FF5C5C; }
+      .quant-box.fit { color: #76B900; }
+      .quant-arrow {
+        height: 112px;
+        border-top: 2px solid #2D9CDB;
+        border-bottom: 2px solid #2D9CDB;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 28px;
+        color: #2D9CDB;
+      }
+      .llama-label {
+        position: absolute;
+        bottom: 112px;
+        left: 0;
+        right: 0;
+        text-align: center;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 26px;
+        color: #A8B5A0;
+      }
+      .future-orbit {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .device-frame {
+        width: 380px;
+        height: 520px;
+        border: 2px solid #76B900;
+        border-radius: 34px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: rgba(9, 18, 13, 0.9);
+        position: relative;
+        z-index: 2;
+      }
+      .device-frame span {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 26px;
+        color: #A8B5A0;
+      }
+      .device-frame b {
+        margin-top: 20px;
+        font-size: 68px;
+        color: #F2F5EA;
+      }
+      .data-routes {
+        position: absolute;
+        inset: 70px;
+        border: 1px solid rgba(45, 156, 219, 0.34);
+        border-radius: 8px;
+        z-index: 1;
+      }
+      .data-routes i {
+        position: absolute;
+        height: 2px;
+        width: 270px;
+        background: #2D9CDB;
+      }
+      .data-routes i:nth-child(1) { left: 40px; top: 92px; }
+      .data-routes i:nth-child(2) { right: 40px; top: 188px; }
+      .data-routes i:nth-child(3) { left: 84px; bottom: 154px; }
+      .data-routes i:nth-child(4) { right: 82px; bottom: 92px; }
+      .pocket-note {
+        position: absolute;
+        bottom: 68px;
+        left: 0;
+        right: 0;
+        text-align: center;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 28px;
+        color: #76B900;
+        z-index: 3;
+      }
+      #caption-layer {
+        position: absolute;
+        z-index: 40;
+        left: 0;
+        right: 0;
+        bottom: 52px;
+        height: 126px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+      }
+      .caption-group {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        visibility: hidden;
+      }
+      .caption-text {
+        max-width: 1540px;
+        min-height: 72px;
+        border: 1px solid rgba(118, 185, 0, 0.42);
+        border-radius: 8px;
+        padding: 16px 28px;
+        background: rgba(8, 11, 10, 0.88);
+        box-shadow: 0 0 0 1px rgba(45, 156, 219, 0.12), 0 16px 44px rgba(0, 0, 0, 0.34);
+        color: #F2F5EA;
+        font-size: 44px;
+        line-height: 1.14;
+        font-weight: 800;
+        text-align: center;
+        overflow: visible;
+      }
+      .wipe {
+        position: absolute;
+        inset: 0;
+        z-index: 80;
+        width: 1920px;
+        height: 1080px;
+        pointer-events: none;
+        transform: translateX(-1920px);
+      }
+      #wipe-a { background: #76B900; }
+      #wipe-b { background: #0D1612; }
+      #wipe-c { background: #F5A524; }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-djsh" id="root" data-composition-id="main" data-start="0" data-duration="363.32" data-width="1920" data-height="1080">
+      <audio data-hf-id="hf-lwj9" id="narration" data-start="0" data-duration="363.32" data-track-index="0" data-volume="1" src="RTX 3060 Wins At Local OCR.mp3"></audio>
+      
+      <section data-hf-id="hf-n39b" id="scene-1" class="scene scene-1" style="opacity: 1;">
+        <div data-hf-id="hf-855n" class="bg-grid" data-layout-ignore=""></div>
+        <div data-hf-id="hf-4tyi" class="decor-rails" data-layout-ignore=""></div>
+        <div data-hf-id="hf-cn5c" class="scene-content">
+          <div data-hf-id="hf-o5lv" class="topline">
+            <div data-hf-id="hf-o198" class="eyebrow">LOCAL OCR FIELD TEST</div>
+            <div data-hf-id="hf-m8wo" class="timecode">000.00s / 363.32s</div>
+          </div>
+          <div data-hf-id="hf-9r3x" class="scene-body">
+            <div data-hf-id="hf-ekdf" class="copy-block">
+              <h1 data-hf-id="hf-y7tx" class="title">RTX 3060 wins local OCR</h1>
+              <p data-hf-id="hf-mwc1" class="subtitle">The older 12 GB card becomes the practical local AI workhorse when document vision models need room.</p>
+              <div data-hf-id="hf-bf37" class="metric-row">
+                <div data-hf-id="hf-f5sr" class="metric data-line"><span data-hf-id="hf-ax2f">12 GB VRAM</span></div>
+<div data-hf-id="hf-8h97" class="metric data-line"><span data-hf-id="hf-cvcf">OCR 2.0</span></div>
+<div data-hf-id="hf-82y6" class="metric data-line"><span data-hf-id="hf-gife">Local AI</span></div>
+              </div>
+            </div>
+            <div data-hf-id="hf-gwg5" class="visual-shell">
+              
+          <div data-hf-id="hf-z02l" class="chip-board visual-core">
+            <div data-hf-id="hf-gccr" class="chip-die"><span data-hf-id="hf-96g2">RTX 3060</span><small data-hf-id="hf-n418">12 GB</small></div>
+            <div data-hf-id="hf-xzsy" class="pin-grid"></div>
+            <div data-hf-id="hf-3uwc" class="scan-sweep"></div>
+            <div data-hf-id="hf-2mpd" class="doc-stack">
+              <div data-hf-id="hf-59n8" class="page page-a"></div>
+              <div data-hf-id="hf-g54v" class="page page-b"></div>
+              <div data-hf-id="hf-c70u" class="page page-c"></div>
+            </div>
+          </div>
+        
+            </div>
+          </div>
+        </div>
+      </section>
+    
+
+      <section data-hf-id="hf-xiau" id="scene-2" class="scene scene-2" style="opacity: 0;">
+        <div data-hf-id="hf-dhsr" class="bg-grid" data-layout-ignore=""></div>
+        <div data-hf-id="hf-wdbi" class="decor-rails" data-layout-ignore=""></div>
+        <div data-hf-id="hf-o0eg" class="scene-content">
+          <div data-hf-id="hf-pz6r" class="topline">
+            <div data-hf-id="hf-3ml1" class="eyebrow">HARDWARE CONSTRAINTS</div>
+            <div data-hf-id="hf-4fji" class="timecode">053.02s / 363.32s</div>
+          </div>
+          <div data-hf-id="hf-jtzl" class="scene-body">
+            <div data-hf-id="hf-yxlv" class="copy-block">
+              <h1 data-hf-id="hf-frqf" class="title">The bottleneck is physical</h1>
+              <p data-hf-id="hf-iq1k" class="subtitle">Modern multimodal OCR is not just text extraction. It moves page images, patches, context, and tables through memory.</p>
+              <div data-hf-id="hf-i8f7" class="metric-row">
+                <div data-hf-id="hf-7on5" class="metric data-line"><span data-hf-id="hf-f7or">Vision patches</span></div>
+<div data-hf-id="hf-7ac4" class="metric data-line"><span data-hf-id="hf-xzc2">KV cache</span></div>
+<div data-hf-id="hf-6w13" class="metric data-line"><span data-hf-id="hf-xhlr">Consumer GPU</span></div>
+              </div>
+            </div>
+            <div data-hf-id="hf-4jh5" class="visual-shell">
+              
+          <div data-hf-id="hf-1nss" class="memory-map visual-core">
+            <div data-hf-id="hf-p1l2" class="memory-cell active">PATCHES</div>
+            <div data-hf-id="hf-fbqd" class="memory-cell active">TABLES</div>
+            <div data-hf-id="hf-7wrg" class="memory-cell active">LATEX</div>
+            <div data-hf-id="hf-cxtt" class="memory-cell warning">KV CACHE</div>
+            <div data-hf-id="hf-wvas" class="memory-cell">OCR TOKENS</div>
+            <div data-hf-id="hf-rt8x" class="memory-cell">CONTEXT</div>
+          </div>
+        
+            </div>
+          </div>
+        </div>
+      </section>
+    
+
+      <section data-hf-id="hf-brq4" id="scene-3" class="scene scene-3" style="opacity: 0;">
+        <div data-hf-id="hf-d3hq" class="bg-grid" data-layout-ignore=""></div>
+        <div data-hf-id="hf-wrmj" class="decor-rails" data-layout-ignore=""></div>
+        <div data-hf-id="hf-mthd" class="scene-content">
+          <div data-hf-id="hf-pkvq" class="topline">
+            <div data-hf-id="hf-pizj" class="eyebrow">3060 VS 4060</div>
+            <div data-hf-id="hf-85ag" class="timecode">099.06s / 363.32s</div>
+          </div>
+          <div data-hf-id="hf-l0wo" class="scene-body">
+            <div data-hf-id="hf-yjau" class="copy-block">
+              <h1 data-hf-id="hf-so6s" class="title">3060 lanes beat 4060 limits</h1>
+              <p data-hf-id="hf-4gg9" class="subtitle">A wider bus and more VRAM matter more than the newer badge when heavy visual data starts moving.</p>
+              <div data-hf-id="hf-hu46" class="metric-row">
+                <div data-hf-id="hf-6hq2" class="metric data-line"><span data-hf-id="hf-n8zq">3060: 12 GB</span></div>
+<div data-hf-id="hf-63f1" class="metric data-line"><span data-hf-id="hf-77on">192-bit bus</span></div>
+<div data-hf-id="hf-c20g" class="metric data-line"><span data-hf-id="hf-ixwn">360 GB/s</span></div>
+              </div>
+            </div>
+            <div data-hf-id="hf-5qe8" class="visual-shell">
+              
+          <div data-hf-id="hf-cx98" class="lane-compare visual-core">
+            <div data-hf-id="hf-xuau" class="gpu-row strong"><span data-hf-id="hf-hhom">RTX 3060</span><b data-hf-id="hf-n0sg">12 GB / 192-bit</b><i data-hf-id="hf-wt6k"></i><i data-hf-id="hf-zeb8"></i><i data-hf-id="hf-y7e5"></i><i data-hf-id="hf-ylp6"></i></div>
+            <div data-hf-id="hf-ygoz" class="gpu-row weak"><span data-hf-id="hf-lppx">RTX 4060</span><b data-hf-id="hf-9772">8 GB / 128-bit</b><i data-hf-id="hf-0l8b"></i><i data-hf-id="hf-0zjc"></i></div>
+            <div data-hf-id="hf-b2sn" class="bandwidth-label">360 GB/s lane advantage</div>
+          </div>
+        
+            </div>
+          </div>
+        </div>
+      </section>
+    
+
+      <section data-hf-id="hf-ek7m" id="scene-4" class="scene scene-4" style="opacity: 0;">
+        <div data-hf-id="hf-cp6p" class="bg-grid" data-layout-ignore=""></div>
+        <div data-hf-id="hf-x5xk" class="decor-rails" data-layout-ignore=""></div>
+        <div data-hf-id="hf-n7se" class="scene-content">
+          <div data-hf-id="hf-p6kp" class="topline">
+            <div data-hf-id="hf-llti" class="eyebrow">MEMORY WALL</div>
+            <div data-hf-id="hf-jxnm" class="timecode">142.58s / 363.32s</div>
+          </div>
+          <div data-hf-id="hf-kmln" class="scene-body">
+            <div data-hf-id="hf-y4zt" class="copy-block">
+              <h1 data-hf-id="hf-904p" class="title">The KV cache eats the room</h1>
+              <p data-hf-id="hf-yzif" class="subtitle">A multi-page document keeps context alive. When 8 GB fills up, the system spills into slower RAM.</p>
+              <div data-hf-id="hf-hft5" class="metric-row">
+                <div data-hf-id="hf-bnpf" class="metric data-line"><span data-hf-id="hf-bl6s">8 GB wall</span></div>
+<div data-hf-id="hf-1mr5" class="metric data-line"><span data-hf-id="hf-6bht">PCI spill</span></div>
+<div data-hf-id="hf-2126" class="metric data-line"><span data-hf-id="hf-gnkw">Up to 300% drop</span></div>
+              </div>
+            </div>
+            <div data-hf-id="hf-5c37" class="visual-shell">
+              
+          <div data-hf-id="hf-utl3" class="vram-wall visual-core">
+            <div data-hf-id="hf-rq4r" class="meter"><span data-hf-id="hf-ymru" class="meter-fill fill-8"></span><b data-hf-id="hf-60j2">8 GB VRAM</b></div>
+            <div data-hf-id="hf-logu" class="spill-arrow"></div>
+            <div data-hf-id="hf-tlyl" class="meter roomy"><span data-hf-id="hf-jpoz" class="meter-fill fill-12"></span><b data-hf-id="hf-j2qb">12 GB VRAM</b></div>
+            <div data-hf-id="hf-hd1y" class="ram-label">system RAM spill avoided</div>
+          </div>
+        
+            </div>
+          </div>
+        </div>
+      </section>
+    
+
+      <section data-hf-id="hf-w718" id="scene-5" class="scene scene-5" style="opacity: 0;">
+        <div data-hf-id="hf-cavo" class="bg-grid" data-layout-ignore=""></div>
+        <div data-hf-id="hf-udsd" class="decor-rails" data-layout-ignore=""></div>
+        <div data-hf-id="hf-m0vb" class="scene-content">
+          <div data-hf-id="hf-os9o" class="topline">
+            <div data-hf-id="hf-yw3f" class="eyebrow">LOCAL TOOLCHAIN</div>
+            <div data-hf-id="hf-h5n0" class="timecode">186.56s / 363.32s</div>
+          </div>
+          <div data-hf-id="hf-in2i" class="scene-body">
+            <div data-hf-id="hf-xqos" class="copy-block">
+              <h1 data-hf-id="hf-u8nw" class="title">Speed and structure trade off</h1>
+              <p data-hf-id="hf-7sny" class="subtitle">PP-OCR v5, GOT-OCR 2.0, and Docling each spend VRAM differently depending on the document job.</p>
+              <div data-hf-id="hf-h1i4" class="metric-row">
+                <div data-hf-id="hf-2fd7" class="metric data-line"><span data-hf-id="hf-pxws">95 pages/min</span></div>
+<div data-hf-id="hf-2to8" class="metric data-line"><span data-hf-id="hf-72cn">LaTeX</span></div>
+<div data-hf-id="hf-vzjx" class="metric data-line"><span data-hf-id="hf-afw8">Tables</span></div>
+              </div>
+            </div>
+            <div data-hf-id="hf-3ck2" class="visual-shell">
+              
+          <div data-hf-id="hf-f2pn" class="tool-grid visual-core">
+            <div data-hf-id="hf-75pp" class="tool-card"><strong data-hf-id="hf-qr4s">PP-OCR v5</strong><span data-hf-id="hf-axzw">speed</span><b data-hf-id="hf-95vl">1.2 GB</b></div>
+            <div data-hf-id="hf-fw4h" class="tool-card"><strong data-hf-id="hf-tjzd">GOT-OCR 2.0</strong><span data-hf-id="hf-qauq">structure</span><b data-hf-id="hf-qus5">2.1 GB</b></div>
+            <div data-hf-id="hf-h31k" class="tool-card"><strong data-hf-id="hf-ualc">Docling</strong><span data-hf-id="hf-6uxk">tables</span><b data-hf-id="hf-542h">2-4 GB</b></div>
+          </div>
+        
+            </div>
+          </div>
+        </div>
+      </section>
+    
+
+      <section data-hf-id="hf-qgi6" id="scene-6" class="scene scene-6" style="opacity: 0;">
+        <div data-hf-id="hf-bwkn" class="bg-grid" data-layout-ignore=""></div>
+        <div data-hf-id="hf-us3e" class="decor-rails" data-layout-ignore=""></div>
+        <div data-hf-id="hf-mf6c" class="scene-content">
+          <div data-hf-id="hf-odyn" class="topline">
+            <div data-hf-id="hf-qpom" class="eyebrow">HEAVY OCR MODELS</div>
+            <div data-hf-id="hf-rk0b" class="timecode">232.84s / 363.32s</div>
+          </div>
+          <div data-hf-id="hf-i8rh" class="scene-body">
+            <div data-hf-id="hf-xcdr" class="copy-block">
+              <h1 data-hf-id="hf-sm3l" class="title">Worst-case scans need bigger brains</h1>
+              <p data-hf-id="hf-q5lo" class="subtitle">Noisy historical pages and complex math push top-tier OCR models beyond a plain 12 GB envelope.</p>
+              <div data-hf-id="hf-gn73" class="metric-row">
+                <div data-hf-id="hf-wduy" class="metric data-line"><span data-hf-id="hf-f6u3">olmOCR-7B</span></div>
+<div data-hf-id="hf-ws5z" class="metric data-line"><span data-hf-id="hf-d7bl">15 GB default</span></div>
+<div data-hf-id="hf-18g4" class="metric data-line"><span data-hf-id="hf-1wpy">12 GB lockout</span></div>
+              </div>
+            </div>
+            <div data-hf-id="hf-2y91" class="visual-shell">
+              
+          <div data-hf-id="hf-ilcc" class="noisy-scan visual-core">
+            <div data-hf-id="hf-30j9" class="scan-page">
+              <span data-hf-id="hf-uckh"></span><span data-hf-id="hf-l73p"></span><span data-hf-id="hf-me0s"></span><span data-hf-id="hf-lzpr"></span><span data-hf-id="hf-n6mu"></span>
+            </div>
+            <div data-hf-id="hf-u0v8" class="model-demand">15 GB</div>
+            <div data-hf-id="hf-3epz" class="limit-line">12 GB ceiling</div>
+          </div>
+        
+            </div>
+          </div>
+        </div>
+      </section>
+    
+
+      <section data-hf-id="hf-eld0" id="scene-7" class="scene scene-7" style="opacity: 0;">
+        <div data-hf-id="hf-bi9m" class="bg-grid" data-layout-ignore=""></div>
+        <div data-hf-id="hf-v6ef" class="decor-rails" data-layout-ignore=""></div>
+        <div data-hf-id="hf-l899" class="scene-content">
+          <div data-hf-id="hf-nznm" class="topline">
+            <div data-hf-id="hf-gw5u" class="eyebrow">4-BIT QUANTIZATION</div>
+            <div data-hf-id="hf-g04k" class="timecode">280.24s / 363.32s</div>
+          </div>
+          <div data-hf-id="hf-jfok" class="scene-body">
+            <div data-hf-id="hf-wy2q" class="copy-block">
+              <h1 data-hf-id="hf-be1w" class="title">Quantization bends the math</h1>
+              <p data-hf-id="hf-ph68" class="subtitle">Q4_K_M GGUF compression and llama.cpp clamp the model down so the core reasoning can fit locally.</p>
+              <div data-hf-id="hf-g8w2" class="metric-row">
+                <div data-hf-id="hf-4t7d" class="metric data-line"><span data-hf-id="hf-ofkk">15 GB</span></div>
+<div data-hf-id="hf-57ie" class="metric data-line"><span data-hf-id="hf-2xhe">Q4_K_M</span></div>
+<div data-hf-id="hf-ycfu" class="metric data-line"><span data-hf-id="hf-fy6h">Fits 12 GB</span></div>
+              </div>
+            </div>
+            <div data-hf-id="hf-4564" class="visual-shell">
+              
+          <div data-hf-id="hf-go5y" class="quant-flow visual-core">
+            <div data-hf-id="hf-skvm" class="quant-box big">15 GB</div>
+            <div data-hf-id="hf-yl1y" class="quant-arrow">Q4_K_M</div>
+            <div data-hf-id="hf-nvwk" class="quant-box fit">12 GB</div>
+            <div data-hf-id="hf-ocar" class="llama-label">llama.cpp local runner</div>
+          </div>
+        
+            </div>
+          </div>
+        </div>
+      </section>
+    
+
+      <section data-hf-id="hf-t1c2" id="scene-8" class="scene scene-8" style="opacity: 0;">
+        <div data-hf-id="hf-b3yl" class="bg-grid" data-layout-ignore=""></div>
+        <div data-hf-id="hf-vkpg" class="decor-rails" data-layout-ignore=""></div>
+        <div data-hf-id="hf-lmka" class="scene-content">
+          <div data-hf-id="hf-nlcl" class="topline">
+            <div data-hf-id="hf-mbrp" class="eyebrow">LOCAL FIRST FUTURE</div>
+            <div data-hf-id="hf-cgeg" class="timecode">325.22s / 363.32s</div>
+          </div>
+          <div data-hf-id="hf-j1dj" class="scene-body">
+            <div data-hf-id="hf-wjrp" class="copy-block">
+              <h1 data-hf-id="hf-8mpb" class="title">The cloud question gets smaller</h1>
+              <p data-hf-id="hf-m9om" class="subtitle">If a desktop GPU can privately parse complex documents today, local extraction moves closer to every device tomorrow.</p>
+              <div data-hf-id="hf-ful1" class="metric-row">
+                <div data-hf-id="hf-xy4t" class="metric data-line"><span data-hf-id="hf-f42e">Private pipeline</span></div>
+<div data-hf-id="hf-z51w" class="metric data-line"><span data-hf-id="hf-kdcn">No cloud rental</span></div>
+<div data-hf-id="hf-yqqv" class="metric data-line"><span data-hf-id="hf-z31g">Pocket threshold</span></div>
+              </div>
+            </div>
+            <div data-hf-id="hf-3qv3" class="visual-shell">
+              
+      <div data-hf-id="hf-y7nq" class="future-orbit visual-core">
+        <div data-hf-id="hf-i7ru" class="device-frame"><span data-hf-id="hf-gcb4">PRIVATE OCR</span><b data-hf-id="hf-rp9k">OFFLINE</b></div>
+        <div data-hf-id="hf-8gef" class="data-routes"><i data-hf-id="hf-zsm9"></i><i data-hf-id="hf-06xa"></i><i data-hf-id="hf-26gf"></i><i data-hf-id="hf-2krg"></i></div>
+        <div data-hf-id="hf-gige" class="pocket-note">architect in your pocket</div>
+      </div>
+    
+            </div>
+          </div>
+        </div>
+      </section>
+    
+      <div data-hf-id="hf-wun4" id="caption-layer" aria-hidden="true"></div>
+      <div data-hf-id="hf-7wyx" id="wipe-a" class="wipe" data-layout-ignore=""></div>
+      <div data-hf-id="hf-bv2y" id="wipe-b" class="wipe" data-layout-ignore=""></div>
+      <div data-hf-id="hf-ft6z" id="wipe-c" class="wipe" data-layout-ignore=""></div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      var DURATION = 363.32;
+      var SCENES = [{"id":"scene-1","start":0.0,"title":"RTX 3060 wins local OCR","subtitle":"The older 12 GB card becomes the practical local AI workhorse when document vision models need room.","kicker":"LOCAL OCR FIELD TEST","tag":"HOOK","metric_a":"12 GB VRAM","metric_b":"OCR 2.0","metric_c":"Local AI","visual":"chip"},{"id":"scene-2","start":53.02,"title":"The bottleneck is physical","subtitle":"Modern multimodal OCR is not just text extraction. It moves page images, patches, context, and tables through memory.","kicker":"HARDWARE CONSTRAINTS","tag":"VRAM","metric_a":"Vision patches","metric_b":"KV cache","metric_c":"Consumer GPU","visual":"memory"},{"id":"scene-3","start":99.06,"title":"3060 lanes beat 4060 limits","subtitle":"A wider bus and more VRAM matter more than the newer badge when heavy visual data starts moving.","kicker":"3060 VS 4060","tag":"BUS","metric_a":"3060: 12 GB","metric_b":"192-bit bus","metric_c":"360 GB/s","visual":"lanes"},{"id":"scene-4","start":142.58,"title":"The KV cache eats the room","subtitle":"A multi-page document keeps context alive. When 8 GB fills up, the system spills into slower RAM.","kicker":"MEMORY WALL","tag":"CACHE","metric_a":"8 GB wall","metric_b":"PCI spill","metric_c":"Up to 300% drop","visual":"wall"},{"id":"scene-5","start":186.56,"title":"Speed and structure trade off","subtitle":"PP-OCR v5, GOT-OCR 2.0, and Docling each spend VRAM differently depending on the document job.","kicker":"LOCAL TOOLCHAIN","tag":"TOOLS","metric_a":"95 pages/min","metric_b":"LaTeX","metric_c":"Tables","visual":"tools"},{"id":"scene-6","start":232.84,"title":"Worst-case scans need bigger brains","subtitle":"Noisy historical pages and complex math push top-tier OCR models beyond a plain 12 GB envelope.","kicker":"HEAVY OCR MODELS","tag":"15 GB","metric_a":"olmOCR-7B","metric_b":"15 GB default","metric_c":"12 GB lockout","visual":"scan"},{"id":"scene-7","start":280.24,"title":"Quantization bends the math","subtitle":"Q4_K_M GGUF compression and llama.cpp clamp the model down so the core reasoning can fit locally.","kicker":"4-BIT QUANTIZATION","tag":"Q4","metric_a":"15 GB","metric_b":"Q4_K_M","metric_c":"Fits 12 GB","visual":"quant"},{"id":"scene-8","start":325.22,"title":"The cloud question gets smaller","subtitle":"If a desktop GPU can privately parse complex documents today, local extraction moves closer to every device tomorrow.","kicker":"LOCAL FIRST FUTURE","tag":"OFFLINE","metric_a":"Private pipeline","metric_b":"No cloud rental","metric_c":"Pocket threshold","visual":"future"}];
+      var GROUPS = [{"start":0.0,"end":3.82,"text":"Imagine buying the newest, shiniest graphics card"},{"start":3.82,"end":7.42,"text":"on the market, only to find out that a cheaper card"},{"start":7.42,"end":9.92,"text":"from three years ago absolutely crushes it"},{"start":9.92,"end":11.22,"text":"at local AI processing."},{"start":11.44,"end":12.5,"text":"Yeah, it's pretty wild."},{"start":12.74,"end":13.84,"text":"Welcome to this deep dive."},{"start":13.98,"end":16.38,"text":"We've prepared this specifically for you, the listener."},{"start":16.56,"end":17.7,"text":"Let's unpack this."},{"start":18.08,"end":19.92,"text":"Usually when we talk about digitizing documents,"},{"start":19.92,"end":21.52,"text":"it feels pretty straightforward."},{"start":22.1,"end":24.56,"text":"OCR 1.0 is basically just scanning a page"},{"start":24.56,"end":26.24,"text":"and identifying the letters."},{"start":26.32,"end":27.64,"text":"Right, just getting the text."},{"start":27.84,"end":28.28,"text":"Exactly."},{"start":28.28,"end":30.94,"text":"But OCR 2.0 isn't just reading text."},{"start":31.92,"end":35.04,"text":"It's like having a master architect look at a blueprint"},{"start":35.04,"end":37.46,"text":"and directly generate complex structures."},{"start":37.82,"end":40.02,"text":"I mean, the markdown, the dense LaTeX equations,"},{"start":40.14,"end":41.04,"text":"the nested tables."},{"start":41.38,"end":43.72,"text":"So today's mission is exploring how we actually run"},{"start":43.72,"end":47.02,"text":"these massive modern open source OCR engines locally"},{"start":47.02,"end":48.56,"text":"on standard consumer hardware,"},{"start":48.88,"end":52.34,"text":"namely the NVIDIA RTX 3060 12 gigabyte GPU."},{"start":53.02,"end":55.42,"text":"And while deploying an architect like that locally"},{"start":55.42,"end":57.98,"text":"on your own machine introduces one massive hurdle,"},{"start":57.98,"end":59.02,"text":"which is hardware constraints."},{"start":59.12,"end":61.52,"text":"We are dealing with incredibly powerful"},{"start":61.52,"end":63.74,"text":"AI-native multimodal models here."},{"start":63.9,"end":67.12,"text":"So before we can extract even a single row of data"},{"start":67.12,"end":69.96,"text":"from a document, we have to understand the physical toll"},{"start":69.96,"end":70.92,"text":"it takes on the machine."},{"start":71.08,"end":72.26,"text":"Wait, so this is the part of our source"},{"start":72.26,"end":73.5,"text":"that made me do a double take."},{"start":74.0,"end":76.58,"text":"The older 3060 is actually the secret weapon here."},{"start":76.66,"end":77.1,"text":"Yeah."},{"start":77.58,"end":78.94,"text":"Wait, so newer isn't always better."},{"start":79.36,"end":81.12,"text":"Why is the older card the better option"},{"start":81.12,"end":82.76,"text":"just because of the raw VRAM?"},{"start":82.92,"end":85.84,"text":"It really comes down to how these vision models"},{"start":86.84,"end":88.82,"text":"physically move and consume memory."},{"start":89.46,"end":92.2,"text":"The older RTX 3060 12 gigabyte model"},{"start":92.2,"end":94.44,"text":"has a 192-bit memory bus,"},{"start":94.68,"end":96.5,"text":"so it pushes a maximum bandwidth"},{"start":96.5,"end":98.94,"text":"of about 360 gigabytes per second."},{"start":99.06,"end":99.38,"text":"Okay."},{"start":99.66,"end":102.4,"text":"But the newer RTX 4060 is actually throttled"},{"start":102.4,"end":104.9,"text":"by a narrower 128-bit bus,"},{"start":105.04,"end":107.18,"text":"and it only packs eight gigabytes of VRAM."},{"start":107.3,"end":107.94,"text":"Ah, okay."},{"start":108.06,"end":109.92,"text":"So it's not just about the size of the parking lot,"},{"start":110.06,"end":112.16,"text":"meaning the VRAM, it's about the lanes on the highway."},{"start":112.28,"end":112.66,"text":"Right."},{"start":112.72,"end":114.86,"text":"Like the 3060 has a four-lane highway"},{"start":114.86,"end":117.16,"text":"letting data rush to the processor,"},{"start":117.58,"end":120.78,"text":"while the newer 4060 forces all that heavy visual data"},{"start":120.78,"end":122.88,"text":"into like a two-lane traffic jam."},{"start":123.02,"end":124.46,"text":"That's a great way to visualize it."},{"start":124.82,"end":128.32,"text":"And honestly, vision models need massive parking lots."},{"start":128.82,"end":130.72,"text":"When an AI reads standard text,"},{"start":131.04,"end":132.74,"text":"a word is just a tiny data point."},{"start":133.12,"end":134.32,"text":"But when it looks at an image,"},{"start":134.38,"end":136.38,"text":"it has to chop that entire page"},{"start":136.38,"end":139.04,"text":"into hundreds of high-resolution visual patches."},{"start":139.18,"end":140.94,"text":"And all of those need to be held"},{"start":140.94,"end":142.58,"text":"in active memory simultaneously."},{"start":142.58,"end":148.5,"text":"Add in the dynamic memory needed to track the ongoing context of a multi-page document,"},{"start":148.8,"end":153.06,"text":"which developers call the KV cache, and you easily blow past that 8 GB limit."},{"start":153.18,"end":155.8,"text":"So that 8 GB card just, like, hits a wall and chokes."},{"start":155.86,"end":161.48,"text":"It does, yeah. Once the VRAM fills up, it forces the system to spill memory over the PCI bus,"},{"start":161.68,"end":166.1,"text":"the main physical pathway, straight into your much slower, regular system RAM."},{"start":166.34,"end":166.7,"text":"Ouch."},{"start":167.06,"end":171.0,"text":"Exactly. When that happens, your generation speeds drop by up to 300%."},{"start":171.0,"end":172.98,"text":"Or worse, it triggers an out of memory crash"},{"start":172.98,"end":174.4,"text":"that just takes down your whole system."},{"start":174.76,"end":177.38,"text":"So 12 gigabytes is the line between success"},{"start":177.38,"end":179.32,"text":"and your computer freezing up entirely."},{"start":180.02,"end":182.12,"text":"But since that 12 gigabytes provides"},{"start":182.12,"end":186.12,"text":"our operational ceiling, how do we best allocate that memory?"},{"start":186.56,"end":189.02,"text":"I mean, looking at the sources, there's no single best tool."},{"start":189.14,"end":191.14,"text":"You just have to make strategic trade-offs"},{"start":191.14,"end":192.58,"text":"between speed and structure."},{"start":192.9,"end":194.2,"text":"Right, it depends on the job."},{"start":194.5,"end":196.8,"text":"If you just need speed for standard text,"},{"start":197.26,"end":199.48,"text":"you look at incredibly efficient tools"},{"start":199.48,"end":205.0,"text":"like Baidu's PP-OCR v5, it relies on a tiny 5 million parameter architecture."},{"start":205.02,"end":206.02,"text":"Wow, that is small."},{"start":206.22,"end":206.74,"text":"Very small."},{"start":206.84,"end":212.0,"text":"It takes just 1.2 gigabytes of VRAM and it blasts through roughly 95 pages a minute."},{"start":212.26,"end":216.94,"text":"And since it's not a generative model, guessing the next word, it produces zero hallucinations."},{"start":217.12,"end":221.0,"text":"Like a champion speed reader skimming a novel, super fast, zero overthinking."},{"start":221.28,"end":221.66,"text":"Exactly."},{"start":221.92,"end":226.32,"text":"But for structure - academic papers, math, complex tables -"},{"start":226.32,"end":232.06,"text":"you'd use something like GOT-OCR 2.0, which uses 2.1 gigabytes of VRAM and has native"},{"start":232.06,"end":232.82,"text":"LaTeX support."},{"start":232.84,"end":233.62,"text":"OK, that makes sense."},{"start":233.82,"end":238.12,"text":"Or IBM Docling, which relies on a specialized deep learning model called Tableformer."},{"start":238.4,"end":242.54,"text":"That one is dedicated to mapping out nested tables and requires about 2 to 4 gigabytes."},{"start":243.02,"end":247.26,"text":"Wait, if Docling is so meticulous, like an accountant perfectly formatting a spreadsheet"},{"start":247.26,"end":252.18,"text":"and it only takes 4 gigs, why would I ever bother with the massive 15 gigabyte models"},{"start":252.18,"end":253.26,"text":"mentioned in our sources?"},{"start":253.62,"end":255.56,"text":"What are they doing that Docling can't do?"},{"start":255.56,"end":261.4,"text":"You're dealing with the absolute worst-case scenario, we're talking incredibly noisy, smudged,"},{"start":261.7,"end":267.76,"text":"degraded historical scans packed with complex math. Oh, I see. You need top-tier vision models"},{"start":267.76,"end":274.78,"text":"for that, like the AllenAI olmOCR-7B. But you're right. Its default code demands 15"},{"start":274.78,"end":279.9,"text":"gigabytes of VRAM. That technically, mathematically, locks out our 12-gigabyte GPU completely."},{"start":280.24,"end":283.08,"text":"So how do we get around that math? I mean, 15 doesn't fit into 12."},{"start":283.08,"end":289.32,"text":"What's fascinating here is how developers bypass those strict memory checks and clamp utilization down to fit the hardware envelope."},{"start":289.54,"end":297.62,"text":"They use a technique called 4-bit quantization, formatting the model as a Q4_K_M GGUF file and run it through software like llama.cpp."},{"start":298.02,"end":303.44,"text":"So think of quantization like taking a massive high-resolution 4K photo and compressing it to a 1080p JPEG."},{"start":303.5,"end":303.86,"text":"Right."},{"start":303.98,"end":308.62,"text":"You lose a tiny bit of the finest detail, but the file size shrinks drastically."},{"start":308.62,"end":313.54,"text":"Here, you're compressing the model's brain so it actually fits into the 12-gigabyte room."},{"start":313.92,"end":317.86,"text":"Exactly. You fit it in all without losing the core reasoning capabilities."},{"start":318.08,"end":321.36,"text":"You literally hack the memory checks to squeeze the architect into the room."},{"start":321.62,"end":324.7,"text":"And this is exactly why this matters to you, listening right now."},{"start":325.22,"end":329.26,"text":"You don't need to rent expensive cloud servers to parse highly complex documents."},{"start":329.7,"end":335.94,"text":"With smart software choices, a standard desktop GPU can run an enterprise-grade private extraction pipeline."},{"start":335.94,"end":339.6,"text":"And if we connect this to the bigger picture, it raises a really disruptive question."},{"start":340.04,"end":345.92,"text":"If a single 12 gigabyte consumer GPU can decode complex historical texts and"},{"start":345.92,"end":351.0,"text":"hierarchical tables completely offline today, what happens to the entire cloud-based data"},{"start":351.0,"end":356.2,"text":"extraction industry when our phones inevitably reach this exact same local processing threshold?"},{"start":356.5,"end":361.02,"text":"The master architect, right in your pocket. A wild thought for you to explore on your own."},{"start":361.36,"end":363.0,"text":"Thanks for joining us on this deep dive."}];
+      var captionLayer = document.getElementById("caption-layer");
+
+      GROUPS.forEach(function (group, index) {
+        var wrap = document.createElement("div");
+        wrap.className = "caption-group";
+        wrap.id = "caption-" + index;
+
+        var text = document.createElement("div");
+        text.className = "caption-text";
+        text.textContent = group.text;
+        wrap.appendChild(text);
+        captionLayer.appendChild(wrap);
+
+        var baseSize = group.text.length > 120 ? 30 : group.text.length > 92 ? 34 : group.text.length > 66 ? 38 : 44;
+        text.style.fontSize = baseSize + "px";
+        if (window.__hyperframes && window.__hyperframes.fitTextFontSize) {
+          var fit = window.__hyperframes.fitTextFontSize(group.text, {
+            maxWidth: 1500,
+            baseFontSize: baseSize,
+            minFontSize: 30,
+            fontFamily: "JetBrains Mono",
+            fontWeight: 800,
+            step: 2
+          });
+          text.style.fontSize = fit.fontSize + "px";
+        }
+      });
+
+      var tl = gsap.timeline({ paused: true });
+      gsap.defaults({ overwrite: "auto" });
+
+      function blockTransition(oldSelector, newSelector, time) {
+        tl.set("#wipe-a", { x: -1920 }, time - 0.01);
+        tl.set("#wipe-b", { x: -1920 }, time - 0.01);
+        tl.set("#wipe-c", { x: -1920 }, time - 0.01);
+        tl.to("#wipe-a", { x: 0, duration: 0.25, ease: "power3.inOut" }, time);
+        tl.to("#wipe-b", { x: 0, duration: 0.25, ease: "power3.inOut" }, time + 0.05);
+        tl.to("#wipe-c", { x: 0, duration: 0.25, ease: "power3.inOut" }, time + 0.10);
+        tl.set(oldSelector, { opacity: 0 }, time + 0.23);
+        tl.set(newSelector, { opacity: 1 }, time + 0.23);
+        tl.to("#wipe-a", { x: 1920, duration: 0.25, ease: "power3.inOut" }, time + 0.30);
+        tl.to("#wipe-b", { x: 1920, duration: 0.25, ease: "power3.inOut" }, time + 0.35);
+        tl.to("#wipe-c", { x: 1920, duration: 0.25, ease: "power3.inOut" }, time + 0.40);
+      }
+
+      function enterScene(selector, start, variant) {
+        var titleVars = [
+          { y: 78, opacity: 0 },
+          { x: -82, opacity: 0 },
+          { scale: 0.94, opacity: 0 },
+          { y: -64, opacity: 0 },
+          { x: 76, opacity: 0 },
+          { rotationX: -12, opacity: 0 },
+          { scale: 1.06, opacity: 0 },
+          { y: 58, opacity: 0 }
+        ];
+        var visualVars = [
+          { scale: 0.9, opacity: 0 },
+          { x: 70, opacity: 0 },
+          { y: 50, opacity: 0 },
+          { scale: 1.08, opacity: 0 },
+          { x: -70, opacity: 0 },
+          { rotation: -3, opacity: 0 },
+          { y: -42, opacity: 0 },
+          { scale: 0.92, opacity: 0 }
+        ];
+        tl.from(selector + " .eyebrow", { x: -48, opacity: 0, duration: 0.38, ease: "expo.out" }, start + 0.18);
+        tl.from(selector + " .timecode", { x: 42, opacity: 0, duration: 0.34, ease: "sine.out" }, start + 0.22);
+        tl.from(selector + " .title", Object.assign({ duration: 0.62, ease: "power4.out" }, titleVars[variant]), start + 0.30);
+        tl.from(selector + " .subtitle", { y: 30, opacity: 0, duration: 0.48, ease: "circ.out" }, start + 0.56);
+        tl.from(selector + " .visual-core", Object.assign({ duration: 0.70, ease: "back.out(1.15)" }, visualVars[variant]), start + 0.42);
+        tl.from(selector + " .metric", { y: 28, opacity: 0, rotationX: -8, duration: 0.42, ease: "power3.out", stagger: 0.08 }, start + 0.74);
+        tl.from(selector + " .data-line", { scaleX: 0.72, duration: 0.38, ease: "expo.out", stagger: 0.06, transformOrigin: "left center" }, start + 0.82);
+      }
+
+      SCENES.forEach(function (scene, index) {
+        enterScene("#" + scene.id, scene.start, index);
+        if (index > 0) {
+          blockTransition("#" + SCENES[index - 1].id, "#" + scene.id, Math.max(0.2, scene.start - 0.34));
+        }
+      });
+
+      var sweepRepeats = Math.max(0, Math.floor(DURATION / 7) - 1);
+      var pulseRepeats = Math.max(0, Math.floor(DURATION / 1.8) - 1);
+      tl.to(".scan-sweep", { x: 720, duration: 7, repeat: sweepRepeats, yoyo: true, ease: "sine.inOut" }, 0.2);
+      tl.to(".memory-cell.active, .gpu-row i, .data-routes i", { opacity: 0.42, duration: 1.8, repeat: pulseRepeats, yoyo: true, ease: "sine.inOut", stagger: { each: 0.08, from: "center" } }, 0.4);
+      tl.to(".page-c, .scan-page", { y: -12, duration: 3.4, repeat: Math.max(0, Math.floor(DURATION / 3.4) - 1), yoyo: true, ease: "sine.inOut" }, 0.6);
+      tl.to(".meter-fill", { opacity: 0.72, duration: 2.4, repeat: Math.max(0, Math.floor(DURATION / 2.4) - 1), yoyo: true, ease: "sine.inOut" }, 0.3);
+
+      GROUPS.forEach(function (group, index) {
+        var el = "#caption-" + index;
+        var span = Math.max(0.2, group.end - group.start);
+        var enterDur = Math.min(0.18, Math.max(0.08, span * 0.35));
+        var exitStart = Math.max(group.start + enterDur + 0.02, group.end - 0.12);
+        tl.set(el, { visibility: "visible", opacity: 0 }, group.start);
+        tl.fromTo(el, { y: 18, scale: 0.985, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: enterDur, ease: "power3.out" }, group.start);
+        tl.to(el, { opacity: 0, scale: 0.985, duration: 0.10, ease: "power2.in" }, exitStart);
+        tl.set(el, { opacity: 0, visibility: "hidden" }, group.end);
+      });
+
+      GROUPS.forEach(function (group, index) {
+        var el = document.getElementById("caption-" + index);
+        if (!el) return;
+        tl.seek(group.end + 0.01);
+        var computed = window.getComputedStyle(el);
+        if (computed.opacity !== "0" && computed.visibility !== "hidden") {
+          console.warn("[caption-lint] group " + index + " still visible at t=" + (group.end + 0.01).toFixed(2) + "s");
+        }
+      });
+      tl.seek(0);
+
+      tl.to("#scene-8 .scene-content, #caption-layer", { opacity: 0, duration: 0.8, ease: "power2.in" }, DURATION - 0.9);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

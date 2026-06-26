@@ -1,0 +1,7742 @@
+[
+  {
+    "id": 1,
+    "start": 0.0,
+    "end": 3.82,
+    "text": "Imagine buying the newest, shiniest graphics card",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "Imagine",
+        "start": 0.0,
+        "end": 0.86,
+        "probability": 0.665
+      },
+      {
+        "text": "buying",
+        "start": 0.86,
+        "end": 1.9,
+        "probability": 0.8188
+      },
+      {
+        "text": "the",
+        "start": 1.9,
+        "end": 2.18,
+        "probability": 0.9941
+      },
+      {
+        "text": "newest,",
+        "start": 2.18,
+        "end": 2.68,
+        "probability": 0.9692
+      },
+      {
+        "text": "shiniest",
+        "start": 3.0,
+        "end": 3.26,
+        "probability": 0.9658
+      },
+      {
+        "text": "graphics",
+        "start": 3.26,
+        "end": 3.62,
+        "probability": 0.9917
+      },
+      {
+        "text": "card",
+        "start": 3.62,
+        "end": 3.82,
+        "probability": 0.9951
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "start": 3.82,
+    "end": 7.42,
+    "text": "on the market, only to find out that a cheaper card",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "on",
+        "start": 3.82,
+        "end": 3.98,
+        "probability": 0.9854
+      },
+      {
+        "text": "the",
+        "start": 3.98,
+        "end": 4.1,
+        "probability": 0.999
+      },
+      {
+        "text": "market,",
+        "start": 4.1,
+        "end": 4.54,
+        "probability": 0.998
+      },
+      {
+        "text": "only",
+        "start": 5.22,
+        "end": 5.52,
+        "probability": 0.9937
+      },
+      {
+        "text": "to",
+        "start": 5.52,
+        "end": 5.76,
+        "probability": 0.9985
+      },
+      {
+        "text": "find",
+        "start": 5.76,
+        "end": 5.9,
+        "probability": 0.999
+      },
+      {
+        "text": "out",
+        "start": 5.9,
+        "end": 6.14,
+        "probability": 0.9917
+      },
+      {
+        "text": "that",
+        "start": 6.14,
+        "end": 6.42,
+        "probability": 0.9883
+      },
+      {
+        "text": "a",
+        "start": 6.42,
+        "end": 6.8,
+        "probability": 0.5132
+      },
+      {
+        "text": "cheaper",
+        "start": 6.8,
+        "end": 7.12,
+        "probability": 0.9937
+      },
+      {
+        "text": "card",
+        "start": 7.12,
+        "end": 7.42,
+        "probability": 0.998
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "start": 7.42,
+    "end": 9.92,
+    "text": "from three years ago absolutely crushes it",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "from",
+        "start": 7.42,
+        "end": 7.62,
+        "probability": 0.9907
+      },
+      {
+        "text": "three",
+        "start": 7.62,
+        "end": 7.86,
+        "probability": 0.8496
+      },
+      {
+        "text": "years",
+        "start": 7.86,
+        "end": 8.1,
+        "probability": 0.9985
+      },
+      {
+        "text": "ago",
+        "start": 8.1,
+        "end": 8.36,
+        "probability": 0.9985
+      },
+      {
+        "text": "absolutely",
+        "start": 8.36,
+        "end": 9.26,
+        "probability": 0.9604
+      },
+      {
+        "text": "crushes",
+        "start": 9.26,
+        "end": 9.76,
+        "probability": 0.9951
+      },
+      {
+        "text": "it",
+        "start": 9.76,
+        "end": 9.92,
+        "probability": 0.9932
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "start": 9.92,
+    "end": 11.22,
+    "text": "at local AI processing.",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "at",
+        "start": 9.92,
+        "end": 10.16,
+        "probability": 0.9932
+      },
+      {
+        "text": "local",
+        "start": 10.16,
+        "end": 10.42,
+        "probability": 0.979
+      },
+      {
+        "text": "AI",
+        "start": 10.42,
+        "end": 10.76,
+        "probability": 0.98
+      },
+      {
+        "text": "processing.",
+        "start": 10.76,
+        "end": 11.22,
+        "probability": 0.9927
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "start": 11.44,
+    "end": 12.5,
+    "text": "Yeah, it's pretty wild.",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "Yeah,",
+        "start": 11.44,
+        "end": 11.76,
+        "probability": 0.5225
+      },
+      {
+        "text": "it's",
+        "start": 11.76,
+        "end": 12.0,
+        "probability": 0.9487
+      },
+      {
+        "text": "pretty",
+        "start": 12.0,
+        "end": 12.24,
+        "probability": 0.999
+      },
+      {
+        "text": "wild.",
+        "start": 12.24,
+        "end": 12.5,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "start": 12.74,
+    "end": 13.84,
+    "text": "Welcome to this deep dive.",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "Welcome",
+        "start": 12.74,
+        "end": 13.04,
+        "probability": 0.9961
+      },
+      {
+        "text": "to",
+        "start": 13.04,
+        "end": 13.18,
+        "probability": 0.999
+      },
+      {
+        "text": "this",
+        "start": 13.18,
+        "end": 13.38,
+        "probability": 0.9907
+      },
+      {
+        "text": "deep",
+        "start": 13.38,
+        "end": 13.64,
+        "probability": 0.8418
+      },
+      {
+        "text": "dive.",
+        "start": 13.64,
+        "end": 13.84,
+        "probability": 0.9473
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "start": 13.98,
+    "end": 16.38,
+    "text": "We've prepared this specifically for you, the listener.",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "We've",
+        "start": 13.98,
+        "end": 14.3,
+        "probability": 0.9949
+      },
+      {
+        "text": "prepared",
+        "start": 14.3,
+        "end": 14.58,
+        "probability": 0.9995
+      },
+      {
+        "text": "this",
+        "start": 14.58,
+        "end": 14.9,
+        "probability": 0.9995
+      },
+      {
+        "text": "specifically",
+        "start": 14.9,
+        "end": 15.36,
+        "probability": 0.9971
+      },
+      {
+        "text": "for",
+        "start": 15.36,
+        "end": 15.64,
+        "probability": 0.9995
+      },
+      {
+        "text": "you,",
+        "start": 15.64,
+        "end": 15.86,
+        "probability": 0.9985
+      },
+      {
+        "text": "the",
+        "start": 15.86,
+        "end": 16.08,
+        "probability": 0.9937
+      },
+      {
+        "text": "listener.",
+        "start": 16.08,
+        "end": 16.38,
+        "probability": 0.9985
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "start": 16.56,
+    "end": 17.7,
+    "text": "Let's unpack this.",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "Let's",
+        "start": 16.56,
+        "end": 17.12,
+        "probability": 0.7068
+      },
+      {
+        "text": "unpack",
+        "start": 17.12,
+        "end": 17.38,
+        "probability": 0.999
+      },
+      {
+        "text": "this.",
+        "start": 17.38,
+        "end": 17.7,
+        "probability": 0.9966
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "start": 18.08,
+    "end": 19.92,
+    "text": "Usually when we talk about digitizing documents,",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "Usually",
+        "start": 18.08,
+        "end": 18.28,
+        "probability": 0.9888
+      },
+      {
+        "text": "when",
+        "start": 18.28,
+        "end": 18.42,
+        "probability": 0.748
+      },
+      {
+        "text": "we",
+        "start": 18.42,
+        "end": 18.56,
+        "probability": 0.9971
+      },
+      {
+        "text": "talk",
+        "start": 18.56,
+        "end": 18.68,
+        "probability": 0.9946
+      },
+      {
+        "text": "about",
+        "start": 18.68,
+        "end": 18.92,
+        "probability": 0.9995
+      },
+      {
+        "text": "digitizing",
+        "start": 18.92,
+        "end": 19.4,
+        "probability": 0.9963
+      },
+      {
+        "text": "documents,",
+        "start": 19.4,
+        "end": 19.92,
+        "probability": 0.998
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "start": 19.92,
+    "end": 21.52,
+    "text": "it feels pretty straightforward.",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "it",
+        "start": 19.92,
+        "end": 20.12,
+        "probability": 0.9897
+      },
+      {
+        "text": "feels",
+        "start": 20.12,
+        "end": 20.56,
+        "probability": 0.998
+      },
+      {
+        "text": "pretty",
+        "start": 20.56,
+        "end": 21.08,
+        "probability": 0.9795
+      },
+      {
+        "text": "straightforward.",
+        "start": 21.08,
+        "end": 21.52,
+        "probability": 0.9487
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "start": 22.1,
+    "end": 24.56,
+    "text": "OCR 1.0 is basically just scanning a page",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "OCR",
+        "start": 22.1,
+        "end": 22.38,
+        "probability": 0.9937
+      },
+      {
+        "text": "1",
+        "start": 22.38,
+        "end": 22.64,
+        "probability": 0.9224
+      },
+      {
+        "text": ".0",
+        "start": 22.64,
+        "end": 22.92,
+        "probability": 0.9978
+      },
+      {
+        "text": "is",
+        "start": 22.92,
+        "end": 23.08,
+        "probability": 0.5635
+      },
+      {
+        "text": "basically",
+        "start": 23.08,
+        "end": 23.4,
+        "probability": 0.9971
+      },
+      {
+        "text": "just",
+        "start": 23.4,
+        "end": 23.82,
+        "probability": 0.9946
+      },
+      {
+        "text": "scanning",
+        "start": 23.82,
+        "end": 24.02,
+        "probability": 0.9995
+      },
+      {
+        "text": "a",
+        "start": 24.02,
+        "end": 24.3,
+        "probability": 0.9985
+      },
+      {
+        "text": "page",
+        "start": 24.3,
+        "end": 24.56,
+        "probability": 1.0
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "start": 24.56,
+    "end": 26.24,
+    "text": "and identifying the letters.",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "and",
+        "start": 24.56,
+        "end": 25.06,
+        "probability": 0.98
+      },
+      {
+        "text": "identifying",
+        "start": 25.06,
+        "end": 25.7,
+        "probability": 0.9932
+      },
+      {
+        "text": "the",
+        "start": 25.7,
+        "end": 25.98,
+        "probability": 0.9995
+      },
+      {
+        "text": "letters.",
+        "start": 25.98,
+        "end": 26.24,
+        "probability": 0.9961
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "start": 26.32,
+    "end": 27.64,
+    "text": "Right, just getting the text.",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "Right,",
+        "start": 26.32,
+        "end": 26.72,
+        "probability": 0.8374
+      },
+      {
+        "text": "just",
+        "start": 26.72,
+        "end": 26.96,
+        "probability": 0.9946
+      },
+      {
+        "text": "getting",
+        "start": 26.96,
+        "end": 27.1,
+        "probability": 0.999
+      },
+      {
+        "text": "the",
+        "start": 27.1,
+        "end": 27.36,
+        "probability": 0.9917
+      },
+      {
+        "text": "text.",
+        "start": 27.36,
+        "end": 27.64,
+        "probability": 0.96
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "start": 27.84,
+    "end": 28.28,
+    "text": "Exactly.",
+    "avg_logprob": -0.1336,
+    "no_speech_prob": 0.0017,
+    "words": [
+      {
+        "text": "Exactly.",
+        "start": 27.84,
+        "end": 28.28,
+        "probability": 0.9893
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "start": 28.28,
+    "end": 30.94,
+    "text": "But OCR 2.0 isn't just reading text.",
+    "avg_logprob": -0.1559,
+    "no_speech_prob": 0.0083,
+    "words": [
+      {
+        "text": "But",
+        "start": 28.28,
+        "end": 28.76,
+        "probability": 0.4575
+      },
+      {
+        "text": "OCR",
+        "start": 28.76,
+        "end": 29.14,
+        "probability": 0.9875
+      },
+      {
+        "text": "2",
+        "start": 29.14,
+        "end": 29.4,
+        "probability": 0.9722
+      },
+      {
+        "text": ".0",
+        "start": 29.4,
+        "end": 29.66,
+        "probability": 0.9978
+      },
+      {
+        "text": "isn't",
+        "start": 29.66,
+        "end": 29.86,
+        "probability": 0.9846
+      },
+      {
+        "text": "just",
+        "start": 29.86,
+        "end": 30.16,
+        "probability": 0.9937
+      },
+      {
+        "text": "reading",
+        "start": 30.16,
+        "end": 30.52,
+        "probability": 0.9922
+      },
+      {
+        "text": "text.",
+        "start": 30.52,
+        "end": 30.94,
+        "probability": 0.8115
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "start": 31.92,
+    "end": 35.04,
+    "text": "It's like having a master architect look at a blueprint",
+    "avg_logprob": -0.1559,
+    "no_speech_prob": 0.0083,
+    "words": [
+      {
+        "text": "It's",
+        "start": 31.92,
+        "end": 31.94,
+        "probability": 0.9905
+      },
+      {
+        "text": "like",
+        "start": 31.94,
+        "end": 32.58,
+        "probability": 0.7886
+      },
+      {
+        "text": "having",
+        "start": 32.58,
+        "end": 32.82,
+        "probability": 0.9976
+      },
+      {
+        "text": "a",
+        "start": 32.82,
+        "end": 33.06,
+        "probability": 0.998
+      },
+      {
+        "text": "master",
+        "start": 33.06,
+        "end": 33.36,
+        "probability": 0.9814
+      },
+      {
+        "text": "architect",
+        "start": 33.36,
+        "end": 33.96,
+        "probability": 0.999
+      },
+      {
+        "text": "look",
+        "start": 33.96,
+        "end": 34.38,
+        "probability": 0.9766
+      },
+      {
+        "text": "at",
+        "start": 34.38,
+        "end": 34.52,
+        "probability": 0.999
+      },
+      {
+        "text": "a",
+        "start": 34.52,
+        "end": 34.68,
+        "probability": 0.9951
+      },
+      {
+        "text": "blueprint",
+        "start": 34.68,
+        "end": 35.04,
+        "probability": 0.9751
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "start": 35.04,
+    "end": 37.46,
+    "text": "and directly generate complex structures.",
+    "avg_logprob": -0.1559,
+    "no_speech_prob": 0.0083,
+    "words": [
+      {
+        "text": "and",
+        "start": 35.04,
+        "end": 35.68,
+        "probability": 0.8916
+      },
+      {
+        "text": "directly",
+        "start": 35.68,
+        "end": 36.16,
+        "probability": 0.9946
+      },
+      {
+        "text": "generate",
+        "start": 36.16,
+        "end": 36.64,
+        "probability": 0.9971
+      },
+      {
+        "text": "complex",
+        "start": 36.64,
+        "end": 37.08,
+        "probability": 0.9971
+      },
+      {
+        "text": "structures.",
+        "start": 37.08,
+        "end": 37.46,
+        "probability": 0.998
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "start": 37.82,
+    "end": 40.02,
+    "text": "I mean, the markdown, the dense LaTeX equations,",
+    "avg_logprob": -0.1559,
+    "no_speech_prob": 0.0083,
+    "words": [
+      {
+        "text": "I",
+        "start": 37.82,
+        "end": 37.82,
+        "probability": 0.7969
+      },
+      {
+        "text": "mean,",
+        "start": 37.82,
+        "end": 37.9,
+        "probability": 0.9995
+      },
+      {
+        "text": "the",
+        "start": 37.98,
+        "end": 38.12,
+        "probability": 0.9961
+      },
+      {
+        "text": "markdown,",
+        "start": 38.12,
+        "end": 38.64,
+        "probability": 0.77
+      },
+      {
+        "text": "the",
+        "start": 38.74,
+        "end": 38.94,
+        "probability": 0.998
+      },
+      {
+        "text": "dense",
+        "start": 38.94,
+        "end": 39.18,
+        "probability": 0.9941
+      },
+      {
+        "text": "latex",
+        "start": 39.18,
+        "end": 39.6,
+        "probability": 0.9524
+      },
+      {
+        "text": "equations,",
+        "start": 39.6,
+        "end": 40.02,
+        "probability": 0.9922
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "start": 40.14,
+    "end": 41.04,
+    "text": "the nested tables.",
+    "avg_logprob": -0.1559,
+    "no_speech_prob": 0.0083,
+    "words": [
+      {
+        "text": "the",
+        "start": 40.14,
+        "end": 40.32,
+        "probability": 0.9966
+      },
+      {
+        "text": "nested",
+        "start": 40.32,
+        "end": 40.72,
+        "probability": 0.9973
+      },
+      {
+        "text": "tables.",
+        "start": 40.72,
+        "end": 41.04,
+        "probability": 0.9985
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "start": 41.38,
+    "end": 43.72,
+    "text": "So today's mission is exploring how we actually run",
+    "avg_logprob": -0.1559,
+    "no_speech_prob": 0.0083,
+    "words": [
+      {
+        "text": "So",
+        "start": 41.38,
+        "end": 41.6,
+        "probability": 0.9365
+      },
+      {
+        "text": "today's",
+        "start": 41.6,
+        "end": 41.94,
+        "probability": 0.9419
+      },
+      {
+        "text": "mission",
+        "start": 41.94,
+        "end": 42.1,
+        "probability": 0.998
+      },
+      {
+        "text": "is",
+        "start": 42.1,
+        "end": 42.38,
+        "probability": 0.999
+      },
+      {
+        "text": "exploring",
+        "start": 42.38,
+        "end": 42.64,
+        "probability": 0.9956
+      },
+      {
+        "text": "how",
+        "start": 42.64,
+        "end": 42.92,
+        "probability": 0.9985
+      },
+      {
+        "text": "we",
+        "start": 42.92,
+        "end": 43.18,
+        "probability": 0.9995
+      },
+      {
+        "text": "actually",
+        "start": 43.18,
+        "end": 43.46,
+        "probability": 0.9966
+      },
+      {
+        "text": "run",
+        "start": 43.46,
+        "end": 43.72,
+        "probability": 0.999
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "start": 43.72,
+    "end": 47.02,
+    "text": "these massive modern open source OCR engines locally",
+    "avg_logprob": -0.1559,
+    "no_speech_prob": 0.0083,
+    "words": [
+      {
+        "text": "these",
+        "start": 43.72,
+        "end": 44.02,
+        "probability": 0.9985
+      },
+      {
+        "text": "massive",
+        "start": 44.02,
+        "end": 44.42,
+        "probability": 0.999
+      },
+      {
+        "text": "modern",
+        "start": 44.42,
+        "end": 45.18,
+        "probability": 0.4363
+      },
+      {
+        "text": "open",
+        "start": 45.18,
+        "end": 45.58,
+        "probability": 0.856
+      },
+      {
+        "text": "source",
+        "start": 45.58,
+        "end": 45.86,
+        "probability": 0.6411
+      },
+      {
+        "text": "OCR",
+        "start": 45.86,
+        "end": 46.26,
+        "probability": 0.9968
+      },
+      {
+        "text": "engines",
+        "start": 46.26,
+        "end": 46.6,
+        "probability": 0.9946
+      },
+      {
+        "text": "locally",
+        "start": 46.6,
+        "end": 47.02,
+        "probability": 0.9878
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "start": 47.02,
+    "end": 48.56,
+    "text": "on standard consumer hardware,",
+    "avg_logprob": -0.1559,
+    "no_speech_prob": 0.0083,
+    "words": [
+      {
+        "text": "on",
+        "start": 47.02,
+        "end": 47.44,
+        "probability": 0.9766
+      },
+      {
+        "text": "standard",
+        "start": 47.44,
+        "end": 47.72,
+        "probability": 0.9927
+      },
+      {
+        "text": "consumer",
+        "start": 47.72,
+        "end": 48.08,
+        "probability": 0.9966
+      },
+      {
+        "text": "hardware,",
+        "start": 48.08,
+        "end": 48.56,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "start": 48.88,
+    "end": 52.34,
+    "text": "namely the NVIDIA RTX 3060 12 gigabyte GPU.",
+    "avg_logprob": -0.1559,
+    "no_speech_prob": 0.0083,
+    "words": [
+      {
+        "text": "namely",
+        "start": 48.88,
+        "end": 49.12,
+        "probability": 0.9346
+      },
+      {
+        "text": "the",
+        "start": 49.12,
+        "end": 49.36,
+        "probability": 0.8647
+      },
+      {
+        "text": "NVIDIA",
+        "start": 49.36,
+        "end": 49.66,
+        "probability": 0.8503
+      },
+      {
+        "text": "RTX",
+        "start": 49.66,
+        "end": 50.16,
+        "probability": 0.9761
+      },
+      {
+        "text": "3060",
+        "start": 50.16,
+        "end": 51.04,
+        "probability": 0.9912
+      },
+      {
+        "text": "12",
+        "start": 51.04,
+        "end": 51.52,
+        "probability": 0.6348
+      },
+      {
+        "text": "gigabyte",
+        "start": 51.52,
+        "end": 51.96,
+        "probability": 0.6954
+      },
+      {
+        "text": "GPU.",
+        "start": 51.96,
+        "end": 52.34,
+        "probability": 0.9893
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "start": 53.02,
+    "end": 55.42,
+    "text": "And while deploying an architect like that locally",
+    "avg_logprob": -0.1559,
+    "no_speech_prob": 0.0083,
+    "words": [
+      {
+        "text": "And",
+        "start": 53.02,
+        "end": 53.02,
+        "probability": 0.52
+      },
+      {
+        "text": "while",
+        "start": 53.02,
+        "end": 53.56,
+        "probability": 0.4985
+      },
+      {
+        "text": "deploying",
+        "start": 53.56,
+        "end": 54.1,
+        "probability": 0.9775
+      },
+      {
+        "text": "an",
+        "start": 54.1,
+        "end": 54.38,
+        "probability": 0.9951
+      },
+      {
+        "text": "architect",
+        "start": 54.38,
+        "end": 54.6,
+        "probability": 0.9971
+      },
+      {
+        "text": "like",
+        "start": 54.6,
+        "end": 54.86,
+        "probability": 0.9912
+      },
+      {
+        "text": "that",
+        "start": 54.86,
+        "end": 55.06,
+        "probability": 0.999
+      },
+      {
+        "text": "locally",
+        "start": 55.06,
+        "end": 55.42,
+        "probability": 0.9795
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "start": 55.42,
+    "end": 57.98,
+    "text": "on your own machine introduces one massive hurdle,",
+    "avg_logprob": -0.1559,
+    "no_speech_prob": 0.0083,
+    "words": [
+      {
+        "text": "on",
+        "start": 55.42,
+        "end": 55.62,
+        "probability": 0.9717
+      },
+      {
+        "text": "your",
+        "start": 55.62,
+        "end": 55.86,
+        "probability": 0.9995
+      },
+      {
+        "text": "own",
+        "start": 55.86,
+        "end": 56.06,
+        "probability": 0.9985
+      },
+      {
+        "text": "machine",
+        "start": 56.06,
+        "end": 56.38,
+        "probability": 0.9961
+      },
+      {
+        "text": "introduces",
+        "start": 56.38,
+        "end": 56.86,
+        "probability": 0.9531
+      },
+      {
+        "text": "one",
+        "start": 56.86,
+        "end": 57.22,
+        "probability": 0.9966
+      },
+      {
+        "text": "massive",
+        "start": 57.22,
+        "end": 57.68,
+        "probability": 0.999
+      },
+      {
+        "text": "hurdle,",
+        "start": 57.68,
+        "end": 57.98,
+        "probability": 0.999
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "start": 57.98,
+    "end": 59.02,
+    "text": "which is hardware constraints.",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "which",
+        "start": 57.98,
+        "end": 58.14,
+        "probability": 0.6284
+      },
+      {
+        "text": "is",
+        "start": 58.14,
+        "end": 58.36,
+        "probability": 0.9897
+      },
+      {
+        "text": "hardware",
+        "start": 58.36,
+        "end": 58.58,
+        "probability": 0.9531
+      },
+      {
+        "text": "constraints.",
+        "start": 58.58,
+        "end": 59.02,
+        "probability": 0.9941
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "start": 59.12,
+    "end": 61.52,
+    "text": "We are dealing with incredibly powerful",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "We",
+        "start": 59.12,
+        "end": 59.26,
+        "probability": 0.9937
+      },
+      {
+        "text": "are",
+        "start": 59.26,
+        "end": 59.5,
+        "probability": 0.9951
+      },
+      {
+        "text": "dealing",
+        "start": 59.5,
+        "end": 59.76,
+        "probability": 0.9985
+      },
+      {
+        "text": "with",
+        "start": 59.76,
+        "end": 60.32,
+        "probability": 0.999
+      },
+      {
+        "text": "incredibly",
+        "start": 60.32,
+        "end": 60.78,
+        "probability": 0.9897
+      },
+      {
+        "text": "powerful",
+        "start": 60.78,
+        "end": 61.52,
+        "probability": 0.9956
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "start": 61.52,
+    "end": 63.74,
+    "text": "AI-native multimodal models here.",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "AI",
+        "start": 61.52,
+        "end": 61.96,
+        "probability": 0.8301
+      },
+      {
+        "text": "native",
+        "start": 61.96,
+        "end": 62.46,
+        "probability": 0.7817
+      },
+      {
+        "text": "multimodal",
+        "start": 62.46,
+        "end": 63.12,
+        "probability": 0.9259
+      },
+      {
+        "text": "models",
+        "start": 63.12,
+        "end": 63.46,
+        "probability": 0.9966
+      },
+      {
+        "text": "here.",
+        "start": 63.46,
+        "end": 63.74,
+        "probability": 0.9858
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "start": 63.9,
+    "end": 67.12,
+    "text": "So before we can extract even a single row of data",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "So",
+        "start": 63.9,
+        "end": 64.12,
+        "probability": 0.9312
+      },
+      {
+        "text": "before",
+        "start": 64.12,
+        "end": 64.34,
+        "probability": 0.8916
+      },
+      {
+        "text": "we",
+        "start": 64.34,
+        "end": 64.5,
+        "probability": 0.999
+      },
+      {
+        "text": "can",
+        "start": 64.5,
+        "end": 64.7,
+        "probability": 0.999
+      },
+      {
+        "text": "extract",
+        "start": 64.7,
+        "end": 65.4,
+        "probability": 0.9961
+      },
+      {
+        "text": "even",
+        "start": 65.4,
+        "end": 65.94,
+        "probability": 0.5713
+      },
+      {
+        "text": "a",
+        "start": 65.94,
+        "end": 66.24,
+        "probability": 0.9985
+      },
+      {
+        "text": "single",
+        "start": 66.24,
+        "end": 66.5,
+        "probability": 0.999
+      },
+      {
+        "text": "row",
+        "start": 66.5,
+        "end": 66.74,
+        "probability": 0.9966
+      },
+      {
+        "text": "of",
+        "start": 66.74,
+        "end": 66.96,
+        "probability": 0.999
+      },
+      {
+        "text": "data",
+        "start": 66.96,
+        "end": 67.12,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "start": 67.12,
+    "end": 69.96,
+    "text": "from a document, we have to understand the physical toll",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "from",
+        "start": 67.12,
+        "end": 67.28,
+        "probability": 0.9985
+      },
+      {
+        "text": "a",
+        "start": 67.28,
+        "end": 67.46,
+        "probability": 0.9985
+      },
+      {
+        "text": "document,",
+        "start": 67.46,
+        "end": 67.9,
+        "probability": 0.9995
+      },
+      {
+        "text": "we",
+        "start": 68.18,
+        "end": 68.3,
+        "probability": 0.9971
+      },
+      {
+        "text": "have",
+        "start": 68.3,
+        "end": 68.46,
+        "probability": 0.9995
+      },
+      {
+        "text": "to",
+        "start": 68.46,
+        "end": 68.68,
+        "probability": 0.9995
+      },
+      {
+        "text": "understand",
+        "start": 68.68,
+        "end": 69.0,
+        "probability": 0.9995
+      },
+      {
+        "text": "the",
+        "start": 69.0,
+        "end": 69.3,
+        "probability": 0.999
+      },
+      {
+        "text": "physical",
+        "start": 69.3,
+        "end": 69.68,
+        "probability": 0.999
+      },
+      {
+        "text": "toll",
+        "start": 69.68,
+        "end": 69.96,
+        "probability": 0.9946
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "start": 69.96,
+    "end": 70.92,
+    "text": "it takes on the machine.",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "it",
+        "start": 69.96,
+        "end": 70.2,
+        "probability": 0.9873
+      },
+      {
+        "text": "takes",
+        "start": 70.2,
+        "end": 70.34,
+        "probability": 0.9985
+      },
+      {
+        "text": "on",
+        "start": 70.34,
+        "end": 70.54,
+        "probability": 0.9976
+      },
+      {
+        "text": "the",
+        "start": 70.54,
+        "end": 70.68,
+        "probability": 0.9727
+      },
+      {
+        "text": "machine.",
+        "start": 70.68,
+        "end": 70.92,
+        "probability": 0.9971
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "start": 71.08,
+    "end": 72.26,
+    "text": "Wait, so this is the part of our source",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "Wait,",
+        "start": 71.08,
+        "end": 71.2,
+        "probability": 0.3186
+      },
+      {
+        "text": "so",
+        "start": 71.22,
+        "end": 71.38,
+        "probability": 0.9854
+      },
+      {
+        "text": "this",
+        "start": 71.38,
+        "end": 71.54,
+        "probability": 0.9912
+      },
+      {
+        "text": "is",
+        "start": 71.54,
+        "end": 71.64,
+        "probability": 0.9746
+      },
+      {
+        "text": "the",
+        "start": 71.64,
+        "end": 71.72,
+        "probability": 0.9844
+      },
+      {
+        "text": "part",
+        "start": 71.72,
+        "end": 71.82,
+        "probability": 0.9995
+      },
+      {
+        "text": "of",
+        "start": 71.82,
+        "end": 71.94,
+        "probability": 0.9985
+      },
+      {
+        "text": "our",
+        "start": 71.94,
+        "end": 72.08,
+        "probability": 0.9976
+      },
+      {
+        "text": "source",
+        "start": 72.08,
+        "end": 72.26,
+        "probability": 0.8184
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "start": 72.26,
+    "end": 73.5,
+    "text": "that made me do a double take.",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "that",
+        "start": 72.26,
+        "end": 72.46,
+        "probability": 0.9917
+      },
+      {
+        "text": "made",
+        "start": 72.46,
+        "end": 72.56,
+        "probability": 0.9829
+      },
+      {
+        "text": "me",
+        "start": 72.56,
+        "end": 72.72,
+        "probability": 0.998
+      },
+      {
+        "text": "do",
+        "start": 72.72,
+        "end": 72.84,
+        "probability": 0.9941
+      },
+      {
+        "text": "a",
+        "start": 72.84,
+        "end": 73.02,
+        "probability": 0.9937
+      },
+      {
+        "text": "double",
+        "start": 73.02,
+        "end": 73.26,
+        "probability": 0.9478
+      },
+      {
+        "text": "take.",
+        "start": 73.26,
+        "end": 73.5,
+        "probability": 0.6216
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "start": 74.0,
+    "end": 76.58,
+    "text": "The older 3060 is actually the secret weapon here.",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "The",
+        "start": 74.0,
+        "end": 74.14,
+        "probability": 0.98
+      },
+      {
+        "text": "older",
+        "start": 74.14,
+        "end": 74.36,
+        "probability": 0.9883
+      },
+      {
+        "text": "3060",
+        "start": 74.36,
+        "end": 75.04,
+        "probability": 0.9907
+      },
+      {
+        "text": "is",
+        "start": 75.04,
+        "end": 75.24,
+        "probability": 0.9922
+      },
+      {
+        "text": "actually",
+        "start": 75.24,
+        "end": 75.6,
+        "probability": 0.9985
+      },
+      {
+        "text": "the",
+        "start": 75.6,
+        "end": 75.84,
+        "probability": 0.999
+      },
+      {
+        "text": "secret",
+        "start": 75.84,
+        "end": 76.0,
+        "probability": 0.9932
+      },
+      {
+        "text": "weapon",
+        "start": 76.0,
+        "end": 76.3,
+        "probability": 0.999
+      },
+      {
+        "text": "here.",
+        "start": 76.3,
+        "end": 76.58,
+        "probability": 0.9937
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "start": 76.66,
+    "end": 77.1,
+    "text": "Yeah.",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "Yeah.",
+        "start": 76.66,
+        "end": 77.1,
+        "probability": 0.7705
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "start": 77.58,
+    "end": 78.94,
+    "text": "Wait, so newer isn't always better.",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "Wait,",
+        "start": 77.58,
+        "end": 77.74,
+        "probability": 0.7939
+      },
+      {
+        "text": "so",
+        "start": 77.9,
+        "end": 77.98,
+        "probability": 0.9951
+      },
+      {
+        "text": "newer",
+        "start": 77.98,
+        "end": 78.16,
+        "probability": 0.9697
+      },
+      {
+        "text": "isn't",
+        "start": 78.16,
+        "end": 78.42,
+        "probability": 0.9768
+      },
+      {
+        "text": "always",
+        "start": 78.42,
+        "end": 78.62,
+        "probability": 0.999
+      },
+      {
+        "text": "better.",
+        "start": 78.62,
+        "end": 78.94,
+        "probability": 0.999
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "start": 79.36,
+    "end": 81.12,
+    "text": "Why is the older card the better option",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "Why",
+        "start": 79.36,
+        "end": 79.52,
+        "probability": 0.9966
+      },
+      {
+        "text": "is",
+        "start": 79.52,
+        "end": 79.66,
+        "probability": 0.999
+      },
+      {
+        "text": "the",
+        "start": 79.66,
+        "end": 79.86,
+        "probability": 0.9995
+      },
+      {
+        "text": "older",
+        "start": 79.86,
+        "end": 80.04,
+        "probability": 0.9976
+      },
+      {
+        "text": "card",
+        "start": 80.04,
+        "end": 80.3,
+        "probability": 0.9927
+      },
+      {
+        "text": "the",
+        "start": 80.3,
+        "end": 80.58,
+        "probability": 0.9751
+      },
+      {
+        "text": "better",
+        "start": 80.58,
+        "end": 80.76,
+        "probability": 0.9995
+      },
+      {
+        "text": "option",
+        "start": 80.76,
+        "end": 81.12,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "start": 81.12,
+    "end": 82.76,
+    "text": "just because of the raw VRAM?",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "just",
+        "start": 81.12,
+        "end": 81.38,
+        "probability": 0.8906
+      },
+      {
+        "text": "because",
+        "start": 81.38,
+        "end": 81.6,
+        "probability": 0.9995
+      },
+      {
+        "text": "of",
+        "start": 81.6,
+        "end": 81.74,
+        "probability": 0.9985
+      },
+      {
+        "text": "the",
+        "start": 81.74,
+        "end": 81.94,
+        "probability": 0.998
+      },
+      {
+        "text": "raw",
+        "start": 81.94,
+        "end": 82.1,
+        "probability": 0.9521
+      },
+      {
+        "text": "VRAM?",
+        "start": 82.1,
+        "end": 82.76,
+        "probability": 0.876
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "start": 82.92,
+    "end": 85.84,
+    "text": "It really comes down to how these vision models",
+    "avg_logprob": -0.1256,
+    "no_speech_prob": 0.0093,
+    "words": [
+      {
+        "text": "It",
+        "start": 82.92,
+        "end": 83.18,
+        "probability": 0.9917
+      },
+      {
+        "text": "really",
+        "start": 83.18,
+        "end": 83.48,
+        "probability": 0.9995
+      },
+      {
+        "text": "comes",
+        "start": 83.48,
+        "end": 83.72,
+        "probability": 0.9995
+      },
+      {
+        "text": "down",
+        "start": 83.72,
+        "end": 84.0,
+        "probability": 1.0
+      },
+      {
+        "text": "to",
+        "start": 84.0,
+        "end": 84.42,
+        "probability": 1.0
+      },
+      {
+        "text": "how",
+        "start": 84.42,
+        "end": 84.74,
+        "probability": 0.9985
+      },
+      {
+        "text": "these",
+        "start": 84.74,
+        "end": 84.98,
+        "probability": 0.999
+      },
+      {
+        "text": "vision",
+        "start": 84.98,
+        "end": 85.2,
+        "probability": 0.9761
+      },
+      {
+        "text": "models",
+        "start": 85.2,
+        "end": 85.84,
+        "probability": 0.999
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "start": 86.84,
+    "end": 88.82,
+    "text": "physically move and consume memory.",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "physically",
+        "start": 86.84,
+        "end": 87.36,
+        "probability": 0.1439
+      },
+      {
+        "text": "move",
+        "start": 87.36,
+        "end": 87.78,
+        "probability": 0.979
+      },
+      {
+        "text": "and",
+        "start": 87.78,
+        "end": 88.08,
+        "probability": 0.9761
+      },
+      {
+        "text": "consume",
+        "start": 88.08,
+        "end": 88.36,
+        "probability": 0.9829
+      },
+      {
+        "text": "memory.",
+        "start": 88.36,
+        "end": 88.82,
+        "probability": 0.9902
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "start": 89.46,
+    "end": 92.2,
+    "text": "The older RTX 3060 12 gigabyte model",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "The",
+        "start": 89.46,
+        "end": 89.5,
+        "probability": 0.9336
+      },
+      {
+        "text": "older",
+        "start": 89.5,
+        "end": 89.8,
+        "probability": 0.9893
+      },
+      {
+        "text": "RTX",
+        "start": 89.8,
+        "end": 90.26,
+        "probability": 0.9668
+      },
+      {
+        "text": "3060",
+        "start": 90.26,
+        "end": 90.94,
+        "probability": 0.9902
+      },
+      {
+        "text": "12",
+        "start": 90.94,
+        "end": 91.4,
+        "probability": 0.7651
+      },
+      {
+        "text": "gigabyte",
+        "start": 91.4,
+        "end": 91.82,
+        "probability": 0.5922
+      },
+      {
+        "text": "model",
+        "start": 91.82,
+        "end": 92.2,
+        "probability": 0.9937
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "start": 92.2,
+    "end": 94.44,
+    "text": "has a 192-bit memory bus,",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "has",
+        "start": 92.2,
+        "end": 92.58,
+        "probability": 0.9722
+      },
+      {
+        "text": "a",
+        "start": 92.58,
+        "end": 92.76,
+        "probability": 0.75
+      },
+      {
+        "text": "192",
+        "start": 92.76,
+        "end": 93.56,
+        "probability": 0.9846
+      },
+      {
+        "text": "-bit",
+        "start": 93.56,
+        "end": 93.66,
+        "probability": 0.6854
+      },
+      {
+        "text": "memory",
+        "start": 93.66,
+        "end": 94.06,
+        "probability": 0.9971
+      },
+      {
+        "text": "bus,",
+        "start": 94.06,
+        "end": 94.44,
+        "probability": 0.9951
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "start": 94.68,
+    "end": 96.5,
+    "text": "so it pushes a maximum bandwidth",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "so",
+        "start": 94.68,
+        "end": 94.92,
+        "probability": 0.9902
+      },
+      {
+        "text": "it",
+        "start": 94.92,
+        "end": 95.1,
+        "probability": 0.9951
+      },
+      {
+        "text": "pushes",
+        "start": 95.1,
+        "end": 95.4,
+        "probability": 0.9946
+      },
+      {
+        "text": "a",
+        "start": 95.4,
+        "end": 95.72,
+        "probability": 0.9868
+      },
+      {
+        "text": "maximum",
+        "start": 95.72,
+        "end": 96.12,
+        "probability": 0.9971
+      },
+      {
+        "text": "bandwidth",
+        "start": 96.12,
+        "end": 96.5,
+        "probability": 0.9941
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "start": 96.5,
+    "end": 98.94,
+    "text": "of about 360 gigabytes per second.",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "of",
+        "start": 96.5,
+        "end": 96.8,
+        "probability": 0.7578
+      },
+      {
+        "text": "about",
+        "start": 96.8,
+        "end": 97.14,
+        "probability": 0.9741
+      },
+      {
+        "text": "360",
+        "start": 97.14,
+        "end": 97.78,
+        "probability": 0.9883
+      },
+      {
+        "text": "gigabytes",
+        "start": 97.78,
+        "end": 98.2,
+        "probability": 0.937
+      },
+      {
+        "text": "per",
+        "start": 98.2,
+        "end": 98.6,
+        "probability": 0.9956
+      },
+      {
+        "text": "second.",
+        "start": 98.6,
+        "end": 98.94,
+        "probability": 0.998
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "start": 99.06,
+    "end": 99.38,
+    "text": "Okay.",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "Okay.",
+        "start": 99.06,
+        "end": 99.38,
+        "probability": 0.1937
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "start": 99.66,
+    "end": 102.4,
+    "text": "But the newer RTX 4060 is actually throttled",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "But",
+        "start": 99.66,
+        "end": 99.82,
+        "probability": 0.9834
+      },
+      {
+        "text": "the",
+        "start": 99.82,
+        "end": 99.96,
+        "probability": 0.979
+      },
+      {
+        "text": "newer",
+        "start": 99.96,
+        "end": 100.16,
+        "probability": 0.9839
+      },
+      {
+        "text": "RTX",
+        "start": 100.16,
+        "end": 100.62,
+        "probability": 0.9521
+      },
+      {
+        "text": "4060",
+        "start": 100.62,
+        "end": 101.2,
+        "probability": 0.9871
+      },
+      {
+        "text": "is",
+        "start": 101.2,
+        "end": 101.44,
+        "probability": 0.9932
+      },
+      {
+        "text": "actually",
+        "start": 101.44,
+        "end": 101.98,
+        "probability": 0.9971
+      },
+      {
+        "text": "throttled",
+        "start": 101.98,
+        "end": 102.4,
+        "probability": 0.9917
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "start": 102.4,
+    "end": 104.9,
+    "text": "by a narrower 128-bit bus,",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "by",
+        "start": 102.4,
+        "end": 102.6,
+        "probability": 0.9985
+      },
+      {
+        "text": "a",
+        "start": 102.6,
+        "end": 102.88,
+        "probability": 0.9961
+      },
+      {
+        "text": "narrower",
+        "start": 102.88,
+        "end": 103.3,
+        "probability": 0.9946
+      },
+      {
+        "text": "128",
+        "start": 103.3,
+        "end": 104.12,
+        "probability": 0.959
+      },
+      {
+        "text": "-bit",
+        "start": 104.12,
+        "end": 104.4,
+        "probability": 0.9514
+      },
+      {
+        "text": "bus,",
+        "start": 104.4,
+        "end": 104.9,
+        "probability": 0.9976
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "start": 105.04,
+    "end": 107.18,
+    "text": "and it only packs eight gigabytes of VRAM.",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "and",
+        "start": 105.04,
+        "end": 105.26,
+        "probability": 0.9946
+      },
+      {
+        "text": "it",
+        "start": 105.26,
+        "end": 105.38,
+        "probability": 0.9893
+      },
+      {
+        "text": "only",
+        "start": 105.38,
+        "end": 105.58,
+        "probability": 0.9985
+      },
+      {
+        "text": "packs",
+        "start": 105.58,
+        "end": 105.84,
+        "probability": 0.9971
+      },
+      {
+        "text": "eight",
+        "start": 105.84,
+        "end": 106.2,
+        "probability": 0.4675
+      },
+      {
+        "text": "gigabytes",
+        "start": 106.2,
+        "end": 106.68,
+        "probability": 0.9961
+      },
+      {
+        "text": "of",
+        "start": 106.68,
+        "end": 106.94,
+        "probability": 0.9961
+      },
+      {
+        "text": "VRAM.",
+        "start": 106.94,
+        "end": 107.18,
+        "probability": 0.9626
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "start": 107.3,
+    "end": 107.94,
+    "text": "Ah, okay.",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "Ah,",
+        "start": 107.3,
+        "end": 107.68,
+        "probability": 0.4136
+      },
+      {
+        "text": "okay.",
+        "start": 107.68,
+        "end": 107.94,
+        "probability": 0.9399
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "start": 108.06,
+    "end": 109.92,
+    "text": "So it's not just about the size of the parking lot,",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "So",
+        "start": 108.06,
+        "end": 108.18,
+        "probability": 0.9932
+      },
+      {
+        "text": "it's",
+        "start": 108.18,
+        "end": 108.28,
+        "probability": 0.9329
+      },
+      {
+        "text": "not",
+        "start": 108.28,
+        "end": 108.46,
+        "probability": 0.9976
+      },
+      {
+        "text": "just",
+        "start": 108.46,
+        "end": 108.66,
+        "probability": 0.999
+      },
+      {
+        "text": "about",
+        "start": 108.66,
+        "end": 108.88,
+        "probability": 0.998
+      },
+      {
+        "text": "the",
+        "start": 108.88,
+        "end": 109.0,
+        "probability": 0.9995
+      },
+      {
+        "text": "size",
+        "start": 109.0,
+        "end": 109.24,
+        "probability": 0.9995
+      },
+      {
+        "text": "of",
+        "start": 109.24,
+        "end": 109.38,
+        "probability": 0.9971
+      },
+      {
+        "text": "the",
+        "start": 109.38,
+        "end": 109.54,
+        "probability": 0.999
+      },
+      {
+        "text": "parking",
+        "start": 109.54,
+        "end": 109.76,
+        "probability": 0.9995
+      },
+      {
+        "text": "lot,",
+        "start": 109.76,
+        "end": 109.92,
+        "probability": 0.9946
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "start": 110.06,
+    "end": 112.16,
+    "text": "meaning the VRAM, it's about the lanes on the highway.",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "meaning",
+        "start": 110.06,
+        "end": 110.1,
+        "probability": 0.979
+      },
+      {
+        "text": "the",
+        "start": 110.1,
+        "end": 110.3,
+        "probability": 0.9824
+      },
+      {
+        "text": "VRAM,",
+        "start": 110.3,
+        "end": 110.56,
+        "probability": 0.9971
+      },
+      {
+        "text": "it's",
+        "start": 110.56,
+        "end": 110.78,
+        "probability": 0.9871
+      },
+      {
+        "text": "about",
+        "start": 110.78,
+        "end": 111.08,
+        "probability": 0.998
+      },
+      {
+        "text": "the",
+        "start": 111.08,
+        "end": 111.34,
+        "probability": 0.998
+      },
+      {
+        "text": "lanes",
+        "start": 111.34,
+        "end": 111.54,
+        "probability": 0.9985
+      },
+      {
+        "text": "on",
+        "start": 111.54,
+        "end": 111.74,
+        "probability": 0.998
+      },
+      {
+        "text": "the",
+        "start": 111.74,
+        "end": 111.9,
+        "probability": 0.999
+      },
+      {
+        "text": "highway.",
+        "start": 111.9,
+        "end": 112.16,
+        "probability": 0.9966
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "start": 112.28,
+    "end": 112.66,
+    "text": "Right.",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "Right.",
+        "start": 112.28,
+        "end": 112.66,
+        "probability": 0.9819
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "start": 112.72,
+    "end": 114.86,
+    "text": "Like the 3060 has a four-lane highway",
+    "avg_logprob": -0.1423,
+    "no_speech_prob": 0.0197,
+    "words": [
+      {
+        "text": "Like",
+        "start": 112.72,
+        "end": 112.9,
+        "probability": 0.626
+      },
+      {
+        "text": "the",
+        "start": 112.9,
+        "end": 113.04,
+        "probability": 0.7637
+      },
+      {
+        "text": "3060",
+        "start": 113.04,
+        "end": 113.52,
+        "probability": 0.9954
+      },
+      {
+        "text": "has",
+        "start": 113.52,
+        "end": 113.72,
+        "probability": 0.9966
+      },
+      {
+        "text": "a",
+        "start": 113.72,
+        "end": 113.94,
+        "probability": 0.998
+      },
+      {
+        "text": "four",
+        "start": 113.94,
+        "end": 114.16,
+        "probability": 0.9429
+      },
+      {
+        "text": "-lane",
+        "start": 114.16,
+        "end": 114.34,
+        "probability": 0.9058
+      },
+      {
+        "text": "highway",
+        "start": 114.34,
+        "end": 114.86,
+        "probability": 0.9966
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "start": 114.86,
+    "end": 117.16,
+    "text": "letting data rush to the processor,",
+    "avg_logprob": -0.115,
+    "no_speech_prob": 0.0034,
+    "words": [
+      {
+        "text": "letting",
+        "start": 114.86,
+        "end": 115.48,
+        "probability": 0.4377
+      },
+      {
+        "text": "data",
+        "start": 115.48,
+        "end": 115.86,
+        "probability": 0.9946
+      },
+      {
+        "text": "rush",
+        "start": 115.86,
+        "end": 116.22,
+        "probability": 0.9722
+      },
+      {
+        "text": "to",
+        "start": 116.22,
+        "end": 116.4,
+        "probability": 0.9897
+      },
+      {
+        "text": "the",
+        "start": 116.4,
+        "end": 116.62,
+        "probability": 0.9854
+      },
+      {
+        "text": "processor,",
+        "start": 116.62,
+        "end": 117.16,
+        "probability": 0.9888
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "start": 117.58,
+    "end": 120.78,
+    "text": "while the newer 4060 forces all that heavy visual data",
+    "avg_logprob": -0.115,
+    "no_speech_prob": 0.0034,
+    "words": [
+      {
+        "text": "while",
+        "start": 117.58,
+        "end": 117.7,
+        "probability": 0.9863
+      },
+      {
+        "text": "the",
+        "start": 117.7,
+        "end": 117.84,
+        "probability": 0.9951
+      },
+      {
+        "text": "newer",
+        "start": 117.84,
+        "end": 118.0,
+        "probability": 0.9839
+      },
+      {
+        "text": "4060",
+        "start": 118.0,
+        "end": 118.72,
+        "probability": 0.9878
+      },
+      {
+        "text": "forces",
+        "start": 118.72,
+        "end": 119.24,
+        "probability": 0.9897
+      },
+      {
+        "text": "all",
+        "start": 119.24,
+        "end": 119.54,
+        "probability": 0.9888
+      },
+      {
+        "text": "that",
+        "start": 119.54,
+        "end": 119.76,
+        "probability": 0.9434
+      },
+      {
+        "text": "heavy",
+        "start": 119.76,
+        "end": 120.02,
+        "probability": 0.9966
+      },
+      {
+        "text": "visual",
+        "start": 120.02,
+        "end": 120.42,
+        "probability": 0.9917
+      },
+      {
+        "text": "data",
+        "start": 120.42,
+        "end": 120.78,
+        "probability": 0.999
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "start": 120.78,
+    "end": 122.88,
+    "text": "into like a two-lane traffic jam.",
+    "avg_logprob": -0.115,
+    "no_speech_prob": 0.0034,
+    "words": [
+      {
+        "text": "into",
+        "start": 120.78,
+        "end": 121.34,
+        "probability": 0.9854
+      },
+      {
+        "text": "like",
+        "start": 121.34,
+        "end": 121.66,
+        "probability": 0.5059
+      },
+      {
+        "text": "a",
+        "start": 121.66,
+        "end": 121.82,
+        "probability": 0.9707
+      },
+      {
+        "text": "two",
+        "start": 121.82,
+        "end": 122.06,
+        "probability": 0.9385
+      },
+      {
+        "text": "-lane",
+        "start": 122.06,
+        "end": 122.24,
+        "probability": 0.9031
+      },
+      {
+        "text": "traffic",
+        "start": 122.24,
+        "end": 122.68,
+        "probability": 0.9971
+      },
+      {
+        "text": "jam.",
+        "start": 122.68,
+        "end": 122.88,
+        "probability": 0.9932
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "start": 123.02,
+    "end": 124.46,
+    "text": "That's a great way to visualize it.",
+    "avg_logprob": -0.115,
+    "no_speech_prob": 0.0034,
+    "words": [
+      {
+        "text": "That's",
+        "start": 123.02,
+        "end": 123.24,
+        "probability": 0.8508
+      },
+      {
+        "text": "a",
+        "start": 123.24,
+        "end": 123.38,
+        "probability": 0.9985
+      },
+      {
+        "text": "great",
+        "start": 123.38,
+        "end": 123.48,
+        "probability": 0.999
+      },
+      {
+        "text": "way",
+        "start": 123.48,
+        "end": 123.64,
+        "probability": 0.9995
+      },
+      {
+        "text": "to",
+        "start": 123.64,
+        "end": 123.84,
+        "probability": 0.999
+      },
+      {
+        "text": "visualize",
+        "start": 123.84,
+        "end": 124.18,
+        "probability": 0.9907
+      },
+      {
+        "text": "it.",
+        "start": 124.18,
+        "end": 124.46,
+        "probability": 0.9971
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "start": 124.82,
+    "end": 128.32,
+    "text": "And honestly, vision models need massive parking lots.",
+    "avg_logprob": -0.115,
+    "no_speech_prob": 0.0034,
+    "words": [
+      {
+        "text": "And",
+        "start": 124.82,
+        "end": 125.2,
+        "probability": 0.9673
+      },
+      {
+        "text": "honestly,",
+        "start": 125.2,
+        "end": 125.86,
+        "probability": 0.749
+      },
+      {
+        "text": "vision",
+        "start": 126.22,
+        "end": 126.32,
+        "probability": 0.9795
+      },
+      {
+        "text": "models",
+        "start": 126.32,
+        "end": 126.68,
+        "probability": 0.9985
+      },
+      {
+        "text": "need",
+        "start": 126.68,
+        "end": 127.0,
+        "probability": 0.9971
+      },
+      {
+        "text": "massive",
+        "start": 127.0,
+        "end": 127.44,
+        "probability": 0.999
+      },
+      {
+        "text": "parking",
+        "start": 127.44,
+        "end": 127.82,
+        "probability": 0.9995
+      },
+      {
+        "text": "lots.",
+        "start": 127.82,
+        "end": 128.32,
+        "probability": 0.9922
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "start": 128.82,
+    "end": 130.72,
+    "text": "When an AI reads standard text,",
+    "avg_logprob": -0.115,
+    "no_speech_prob": 0.0034,
+    "words": [
+      {
+        "text": "When",
+        "start": 128.82,
+        "end": 128.98,
+        "probability": 0.9917
+      },
+      {
+        "text": "an",
+        "start": 128.98,
+        "end": 129.22,
+        "probability": 0.9956
+      },
+      {
+        "text": "AI",
+        "start": 129.22,
+        "end": 129.46,
+        "probability": 0.9678
+      },
+      {
+        "text": "reads",
+        "start": 129.46,
+        "end": 129.8,
+        "probability": 0.9717
+      },
+      {
+        "text": "standard",
+        "start": 129.8,
+        "end": 130.18,
+        "probability": 0.9937
+      },
+      {
+        "text": "text,",
+        "start": 130.18,
+        "end": 130.72,
+        "probability": 0.9976
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "start": 131.04,
+    "end": 132.74,
+    "text": "a word is just a tiny data point.",
+    "avg_logprob": -0.115,
+    "no_speech_prob": 0.0034,
+    "words": [
+      {
+        "text": "a",
+        "start": 131.04,
+        "end": 131.2,
+        "probability": 0.9917
+      },
+      {
+        "text": "word",
+        "start": 131.2,
+        "end": 131.38,
+        "probability": 0.9961
+      },
+      {
+        "text": "is",
+        "start": 131.38,
+        "end": 131.54,
+        "probability": 0.998
+      },
+      {
+        "text": "just",
+        "start": 131.54,
+        "end": 131.72,
+        "probability": 0.9961
+      },
+      {
+        "text": "a",
+        "start": 131.72,
+        "end": 131.9,
+        "probability": 0.9297
+      },
+      {
+        "text": "tiny",
+        "start": 131.9,
+        "end": 132.16,
+        "probability": 0.9985
+      },
+      {
+        "text": "data",
+        "start": 132.16,
+        "end": 132.5,
+        "probability": 0.9893
+      },
+      {
+        "text": "point.",
+        "start": 132.5,
+        "end": 132.74,
+        "probability": 0.9985
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "start": 133.12,
+    "end": 134.32,
+    "text": "But when it looks at an image,",
+    "avg_logprob": -0.115,
+    "no_speech_prob": 0.0034,
+    "words": [
+      {
+        "text": "But",
+        "start": 133.12,
+        "end": 133.3,
+        "probability": 0.9922
+      },
+      {
+        "text": "when",
+        "start": 133.3,
+        "end": 133.46,
+        "probability": 0.9819
+      },
+      {
+        "text": "it",
+        "start": 133.46,
+        "end": 133.56,
+        "probability": 0.998
+      },
+      {
+        "text": "looks",
+        "start": 133.56,
+        "end": 133.74,
+        "probability": 0.9985
+      },
+      {
+        "text": "at",
+        "start": 133.74,
+        "end": 133.9,
+        "probability": 0.999
+      },
+      {
+        "text": "an",
+        "start": 133.9,
+        "end": 134.14,
+        "probability": 0.9976
+      },
+      {
+        "text": "image,",
+        "start": 134.14,
+        "end": 134.32,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "start": 134.38,
+    "end": 136.38,
+    "text": "it has to chop that entire page",
+    "avg_logprob": -0.115,
+    "no_speech_prob": 0.0034,
+    "words": [
+      {
+        "text": "it",
+        "start": 134.38,
+        "end": 134.44,
+        "probability": 0.9976
+      },
+      {
+        "text": "has",
+        "start": 134.44,
+        "end": 134.66,
+        "probability": 0.9985
+      },
+      {
+        "text": "to",
+        "start": 134.66,
+        "end": 134.86,
+        "probability": 0.9995
+      },
+      {
+        "text": "chop",
+        "start": 134.86,
+        "end": 135.06,
+        "probability": 0.9951
+      },
+      {
+        "text": "that",
+        "start": 135.06,
+        "end": 135.38,
+        "probability": 0.9883
+      },
+      {
+        "text": "entire",
+        "start": 135.38,
+        "end": 135.94,
+        "probability": 0.9985
+      },
+      {
+        "text": "page",
+        "start": 135.94,
+        "end": 136.38,
+        "probability": 0.999
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "start": 136.38,
+    "end": 139.04,
+    "text": "into hundreds of high-resolution visual patches.",
+    "avg_logprob": -0.115,
+    "no_speech_prob": 0.0034,
+    "words": [
+      {
+        "text": "into",
+        "start": 136.38,
+        "end": 136.68,
+        "probability": 0.9961
+      },
+      {
+        "text": "hundreds",
+        "start": 136.68,
+        "end": 137.16,
+        "probability": 0.9961
+      },
+      {
+        "text": "of",
+        "start": 137.16,
+        "end": 137.46,
+        "probability": 0.9995
+      },
+      {
+        "text": "high",
+        "start": 137.46,
+        "end": 137.64,
+        "probability": 0.9756
+      },
+      {
+        "text": "-resolution",
+        "start": 137.64,
+        "end": 138.18,
+        "probability": 0.9028
+      },
+      {
+        "text": "visual",
+        "start": 138.18,
+        "end": 138.56,
+        "probability": 0.9673
+      },
+      {
+        "text": "patches.",
+        "start": 138.56,
+        "end": 139.04,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "start": 139.18,
+    "end": 140.94,
+    "text": "And all of those need to be held",
+    "avg_logprob": -0.115,
+    "no_speech_prob": 0.0034,
+    "words": [
+      {
+        "text": "And",
+        "start": 139.18,
+        "end": 139.66,
+        "probability": 0.4546
+      },
+      {
+        "text": "all",
+        "start": 139.66,
+        "end": 139.96,
+        "probability": 0.9971
+      },
+      {
+        "text": "of",
+        "start": 139.96,
+        "end": 140.12,
+        "probability": 0.9971
+      },
+      {
+        "text": "those",
+        "start": 140.12,
+        "end": 140.28,
+        "probability": 0.998
+      },
+      {
+        "text": "need",
+        "start": 140.28,
+        "end": 140.42,
+        "probability": 0.9922
+      },
+      {
+        "text": "to",
+        "start": 140.42,
+        "end": 140.6,
+        "probability": 0.9995
+      },
+      {
+        "text": "be",
+        "start": 140.6,
+        "end": 140.74,
+        "probability": 0.9985
+      },
+      {
+        "text": "held",
+        "start": 140.74,
+        "end": 140.94,
+        "probability": 0.999
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "start": 140.94,
+    "end": 142.58,
+    "text": "in active memory simultaneously.",
+    "avg_logprob": -0.115,
+    "no_speech_prob": 0.0034,
+    "words": [
+      {
+        "text": "in",
+        "start": 140.94,
+        "end": 141.18,
+        "probability": 0.9951
+      },
+      {
+        "text": "active",
+        "start": 141.18,
+        "end": 141.36,
+        "probability": 0.8662
+      },
+      {
+        "text": "memory",
+        "start": 141.36,
+        "end": 141.72,
+        "probability": 0.9966
+      },
+      {
+        "text": "simultaneously.",
+        "start": 141.72,
+        "end": 142.58,
+        "probability": 0.9878
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "start": 142.58,
+    "end": 148.5,
+    "text": "Add in the dynamic memory needed to track the ongoing context of a multi-page document,",
+    "avg_logprob": -0.143,
+    "no_speech_prob": 0.0112,
+    "words": [
+      {
+        "text": "Add",
+        "start": 142.58,
+        "end": 143.62,
+        "probability": 0.0691
+      },
+      {
+        "text": "in",
+        "start": 143.62,
+        "end": 143.94,
+        "probability": 0.9897
+      },
+      {
+        "text": "the",
+        "start": 143.94,
+        "end": 144.06,
+        "probability": 0.9966
+      },
+      {
+        "text": "dynamic",
+        "start": 144.06,
+        "end": 144.52,
+        "probability": 0.9971
+      },
+      {
+        "text": "memory",
+        "start": 144.52,
+        "end": 144.94,
+        "probability": 0.999
+      },
+      {
+        "text": "needed",
+        "start": 144.94,
+        "end": 145.26,
+        "probability": 0.9951
+      },
+      {
+        "text": "to",
+        "start": 145.26,
+        "end": 145.56,
+        "probability": 0.9927
+      },
+      {
+        "text": "track",
+        "start": 145.56,
+        "end": 145.74,
+        "probability": 0.9976
+      },
+      {
+        "text": "the",
+        "start": 145.74,
+        "end": 146.04,
+        "probability": 0.9956
+      },
+      {
+        "text": "ongoing",
+        "start": 146.04,
+        "end": 146.46,
+        "probability": 0.9521
+      },
+      {
+        "text": "context",
+        "start": 146.46,
+        "end": 147.08,
+        "probability": 0.9966
+      },
+      {
+        "text": "of",
+        "start": 147.08,
+        "end": 147.24,
+        "probability": 0.9971
+      },
+      {
+        "text": "a",
+        "start": 147.24,
+        "end": 147.48,
+        "probability": 0.9927
+      },
+      {
+        "text": "multi",
+        "start": 147.48,
+        "end": 147.72,
+        "probability": 0.8604
+      },
+      {
+        "text": "-page",
+        "start": 147.72,
+        "end": 147.92,
+        "probability": 0.9648
+      },
+      {
+        "text": "document,",
+        "start": 147.92,
+        "end": 148.5,
+        "probability": 0.9971
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "start": 148.8,
+    "end": 153.06,
+    "text": "which developers call the KV cache, and you easily blow past that 8 GB limit.",
+    "avg_logprob": -0.143,
+    "no_speech_prob": 0.0112,
+    "words": [
+      {
+        "text": "which",
+        "start": 148.8,
+        "end": 148.98,
+        "probability": 0.9893
+      },
+      {
+        "text": "developers",
+        "start": 148.98,
+        "end": 149.42,
+        "probability": 0.9902
+      },
+      {
+        "text": "call",
+        "start": 149.42,
+        "end": 149.7,
+        "probability": 0.9834
+      },
+      {
+        "text": "the",
+        "start": 149.7,
+        "end": 149.92,
+        "probability": 0.9839
+      },
+      {
+        "text": "KV",
+        "start": 149.92,
+        "end": 150.24,
+        "probability": 0.8831
+      },
+      {
+        "text": "cache,",
+        "start": 150.24,
+        "end": 150.56,
+        "probability": 0.6353
+      },
+      {
+        "text": "and",
+        "start": 150.72,
+        "end": 150.92,
+        "probability": 0.9902
+      },
+      {
+        "text": "you",
+        "start": 150.92,
+        "end": 151.12,
+        "probability": 0.9985
+      },
+      {
+        "text": "easily",
+        "start": 151.12,
+        "end": 151.48,
+        "probability": 0.9961
+      },
+      {
+        "text": "blow",
+        "start": 151.48,
+        "end": 151.74,
+        "probability": 0.9917
+      },
+      {
+        "text": "past",
+        "start": 151.74,
+        "end": 152.02,
+        "probability": 0.9819
+      },
+      {
+        "text": "that",
+        "start": 152.02,
+        "end": 152.22,
+        "probability": 0.9937
+      },
+      {
+        "text": "8GB",
+        "start": 152.22,
+        "end": 152.72,
+        "probability": 0.5704
+      },
+      {
+        "text": "limit.",
+        "start": 152.72,
+        "end": 153.06,
+        "probability": 0.9961
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "start": 153.18,
+    "end": 155.8,
+    "text": "So that 8 GB card just, like, hits a wall and chokes.",
+    "avg_logprob": -0.143,
+    "no_speech_prob": 0.0112,
+    "words": [
+      {
+        "text": "So",
+        "start": 153.18,
+        "end": 153.24,
+        "probability": 0.7993
+      },
+      {
+        "text": "that",
+        "start": 153.24,
+        "end": 153.46,
+        "probability": 0.8188
+      },
+      {
+        "text": "8GB",
+        "start": 153.46,
+        "end": 153.9,
+        "probability": 0.9778
+      },
+      {
+        "text": "card",
+        "start": 153.9,
+        "end": 154.16,
+        "probability": 0.9761
+      },
+      {
+        "text": "just,",
+        "start": 154.16,
+        "end": 154.34,
+        "probability": 0.9546
+      },
+      {
+        "text": "like,",
+        "start": 154.34,
+        "end": 154.76,
+        "probability": 0.998
+      },
+      {
+        "text": "hits",
+        "start": 154.8,
+        "end": 154.96,
+        "probability": 0.9893
+      },
+      {
+        "text": "a",
+        "start": 154.96,
+        "end": 155.12,
+        "probability": 0.9873
+      },
+      {
+        "text": "wall",
+        "start": 155.12,
+        "end": 155.22,
+        "probability": 1.0
+      },
+      {
+        "text": "and",
+        "start": 155.22,
+        "end": 155.52,
+        "probability": 0.9888
+      },
+      {
+        "text": "chokes.",
+        "start": 155.52,
+        "end": 155.8,
+        "probability": 0.9875
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "start": 155.86,
+    "end": 161.48,
+    "text": "It does, yeah. Once the VRAM fills up, it forces the system to spill memory over the PCI bus,",
+    "avg_logprob": -0.143,
+    "no_speech_prob": 0.0112,
+    "words": [
+      {
+        "text": "It",
+        "start": 155.86,
+        "end": 156.1,
+        "probability": 0.9775
+      },
+      {
+        "text": "does,",
+        "start": 156.1,
+        "end": 156.38,
+        "probability": 0.999
+      },
+      {
+        "text": "yeah.",
+        "start": 156.4,
+        "end": 156.66,
+        "probability": 0.9849
+      },
+      {
+        "text": "Once",
+        "start": 156.98,
+        "end": 157.2,
+        "probability": 0.9644
+      },
+      {
+        "text": "the",
+        "start": 157.2,
+        "end": 157.52,
+        "probability": 0.9946
+      },
+      {
+        "text": "VRAM",
+        "start": 157.52,
+        "end": 157.8,
+        "probability": 0.9084
+      },
+      {
+        "text": "fills",
+        "start": 157.8,
+        "end": 158.06,
+        "probability": 0.9961
+      },
+      {
+        "text": "up,",
+        "start": 158.06,
+        "end": 158.3,
+        "probability": 0.9985
+      },
+      {
+        "text": "it",
+        "start": 158.46,
+        "end": 158.52,
+        "probability": 0.9971
+      },
+      {
+        "text": "forces",
+        "start": 158.52,
+        "end": 158.86,
+        "probability": 0.9971
+      },
+      {
+        "text": "the",
+        "start": 158.86,
+        "end": 159.12,
+        "probability": 0.9976
+      },
+      {
+        "text": "system",
+        "start": 159.12,
+        "end": 159.38,
+        "probability": 0.9985
+      },
+      {
+        "text": "to",
+        "start": 159.38,
+        "end": 159.66,
+        "probability": 0.999
+      },
+      {
+        "text": "spill",
+        "start": 159.66,
+        "end": 159.86,
+        "probability": 0.9893
+      },
+      {
+        "text": "memory",
+        "start": 159.86,
+        "end": 160.3,
+        "probability": 0.9985
+      },
+      {
+        "text": "over",
+        "start": 160.3,
+        "end": 160.64,
+        "probability": 0.9976
+      },
+      {
+        "text": "the",
+        "start": 160.64,
+        "end": 160.88,
+        "probability": 0.9946
+      },
+      {
+        "text": "PCI",
+        "start": 160.88,
+        "end": 161.24,
+        "probability": 0.989
+      },
+      {
+        "text": "bus,",
+        "start": 161.24,
+        "end": 161.48,
+        "probability": 0.9194
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "start": 161.68,
+    "end": 166.1,
+    "text": "the main physical pathway, straight into your much slower, regular system RAM.",
+    "avg_logprob": -0.143,
+    "no_speech_prob": 0.0112,
+    "words": [
+      {
+        "text": "the",
+        "start": 161.68,
+        "end": 161.8,
+        "probability": 0.9956
+      },
+      {
+        "text": "main",
+        "start": 161.8,
+        "end": 162.0,
+        "probability": 0.9946
+      },
+      {
+        "text": "physical",
+        "start": 162.0,
+        "end": 162.32,
+        "probability": 0.9888
+      },
+      {
+        "text": "pathway,",
+        "start": 162.32,
+        "end": 162.84,
+        "probability": 0.999
+      },
+      {
+        "text": "straight",
+        "start": 163.34,
+        "end": 163.54,
+        "probability": 0.9976
+      },
+      {
+        "text": "into",
+        "start": 163.54,
+        "end": 163.86,
+        "probability": 0.9971
+      },
+      {
+        "text": "your",
+        "start": 163.86,
+        "end": 164.16,
+        "probability": 0.9932
+      },
+      {
+        "text": "much",
+        "start": 164.16,
+        "end": 164.48,
+        "probability": 0.9785
+      },
+      {
+        "text": "slower,",
+        "start": 164.48,
+        "end": 164.94,
+        "probability": 0.9082
+      },
+      {
+        "text": "regular",
+        "start": 165.04,
+        "end": 165.48,
+        "probability": 0.9956
+      },
+      {
+        "text": "system",
+        "start": 165.48,
+        "end": 165.86,
+        "probability": 0.9609
+      },
+      {
+        "text": "RAM.",
+        "start": 165.86,
+        "end": 166.1,
+        "probability": 0.9883
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "start": 166.34,
+    "end": 166.7,
+    "text": "Ouch.",
+    "avg_logprob": -0.143,
+    "no_speech_prob": 0.0112,
+    "words": [
+      {
+        "text": "Ouch.",
+        "start": 166.34,
+        "end": 166.7,
+        "probability": 0.8555
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "start": 167.06,
+    "end": 171.0,
+    "text": "Exactly. When that happens, your generation speeds drop by up to 300%.",
+    "avg_logprob": -0.143,
+    "no_speech_prob": 0.0112,
+    "words": [
+      {
+        "text": "Exactly.",
+        "start": 167.06,
+        "end": 167.48,
+        "probability": 0.9888
+      },
+      {
+        "text": "When",
+        "start": 167.76,
+        "end": 167.86,
+        "probability": 0.9961
+      },
+      {
+        "text": "that",
+        "start": 167.86,
+        "end": 168.06,
+        "probability": 0.999
+      },
+      {
+        "text": "happens,",
+        "start": 168.06,
+        "end": 168.36,
+        "probability": 0.9995
+      },
+      {
+        "text": "your",
+        "start": 168.48,
+        "end": 168.6,
+        "probability": 0.9966
+      },
+      {
+        "text": "generation",
+        "start": 168.6,
+        "end": 169.08,
+        "probability": 0.9922
+      },
+      {
+        "text": "speeds",
+        "start": 169.08,
+        "end": 169.36,
+        "probability": 0.9751
+      },
+      {
+        "text": "drop",
+        "start": 169.36,
+        "end": 169.68,
+        "probability": 0.9961
+      },
+      {
+        "text": "by",
+        "start": 169.68,
+        "end": 169.84,
+        "probability": 0.999
+      },
+      {
+        "text": "up",
+        "start": 169.84,
+        "end": 169.96,
+        "probability": 0.9985
+      },
+      {
+        "text": "to",
+        "start": 169.96,
+        "end": 170.24,
+        "probability": 0.9976
+      },
+      {
+        "text": "300%.",
+        "start": 170.24,
+        "end": 171.0,
+        "probability": 0.7852
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "start": 171.0,
+    "end": 172.98,
+    "text": "Or worse, it triggers an out of memory crash",
+    "avg_logprob": -0.1199,
+    "no_speech_prob": 0.0029,
+    "words": [
+      {
+        "text": "Or",
+        "start": 171.0,
+        "end": 171.3,
+        "probability": 0.4163
+      },
+      {
+        "text": "worse,",
+        "start": 171.3,
+        "end": 171.52,
+        "probability": 0.9648
+      },
+      {
+        "text": "it",
+        "start": 171.68,
+        "end": 171.74,
+        "probability": 0.9907
+      },
+      {
+        "text": "triggers",
+        "start": 171.74,
+        "end": 171.94,
+        "probability": 0.9956
+      },
+      {
+        "text": "an",
+        "start": 171.94,
+        "end": 172.2,
+        "probability": 0.9844
+      },
+      {
+        "text": "out",
+        "start": 172.2,
+        "end": 172.32,
+        "probability": 0.9863
+      },
+      {
+        "text": "of",
+        "start": 172.32,
+        "end": 172.42,
+        "probability": 0.4443
+      },
+      {
+        "text": "memory",
+        "start": 172.42,
+        "end": 172.66,
+        "probability": 0.9927
+      },
+      {
+        "text": "crash",
+        "start": 172.66,
+        "end": 172.98,
+        "probability": 0.9976
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "start": 172.98,
+    "end": 174.4,
+    "text": "that just takes down your whole system.",
+    "avg_logprob": -0.1199,
+    "no_speech_prob": 0.0029,
+    "words": [
+      {
+        "text": "that",
+        "start": 172.98,
+        "end": 173.16,
+        "probability": 0.978
+      },
+      {
+        "text": "just",
+        "start": 173.16,
+        "end": 173.34,
+        "probability": 0.9775
+      },
+      {
+        "text": "takes",
+        "start": 173.34,
+        "end": 173.5,
+        "probability": 0.9961
+      },
+      {
+        "text": "down",
+        "start": 173.5,
+        "end": 173.68,
+        "probability": 0.998
+      },
+      {
+        "text": "your",
+        "start": 173.68,
+        "end": 173.82,
+        "probability": 0.9971
+      },
+      {
+        "text": "whole",
+        "start": 173.82,
+        "end": 174.0,
+        "probability": 0.9961
+      },
+      {
+        "text": "system.",
+        "start": 174.0,
+        "end": 174.4,
+        "probability": 0.9985
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "start": 174.76,
+    "end": 177.38,
+    "text": "So 12 gigabytes is the line between success",
+    "avg_logprob": -0.1199,
+    "no_speech_prob": 0.0029,
+    "words": [
+      {
+        "text": "So",
+        "start": 174.76,
+        "end": 174.76,
+        "probability": 0.8154
+      },
+      {
+        "text": "12",
+        "start": 174.76,
+        "end": 175.06,
+        "probability": 0.8379
+      },
+      {
+        "text": "gigabytes",
+        "start": 175.06,
+        "end": 175.5,
+        "probability": 0.9126
+      },
+      {
+        "text": "is",
+        "start": 175.5,
+        "end": 175.72,
+        "probability": 0.9844
+      },
+      {
+        "text": "the",
+        "start": 175.72,
+        "end": 175.9,
+        "probability": 0.999
+      },
+      {
+        "text": "line",
+        "start": 175.9,
+        "end": 176.06,
+        "probability": 0.9985
+      },
+      {
+        "text": "between",
+        "start": 176.06,
+        "end": 176.68,
+        "probability": 0.999
+      },
+      {
+        "text": "success",
+        "start": 176.68,
+        "end": 177.38,
+        "probability": 0.9849
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "start": 177.38,
+    "end": 179.32,
+    "text": "and your computer freezing up entirely.",
+    "avg_logprob": -0.1199,
+    "no_speech_prob": 0.0029,
+    "words": [
+      {
+        "text": "and",
+        "start": 177.38,
+        "end": 177.72,
+        "probability": 0.9766
+      },
+      {
+        "text": "your",
+        "start": 177.72,
+        "end": 177.94,
+        "probability": 0.9956
+      },
+      {
+        "text": "computer",
+        "start": 177.94,
+        "end": 178.28,
+        "probability": 0.9995
+      },
+      {
+        "text": "freezing",
+        "start": 178.28,
+        "end": 178.64,
+        "probability": 0.9883
+      },
+      {
+        "text": "up",
+        "start": 178.64,
+        "end": 178.88,
+        "probability": 0.999
+      },
+      {
+        "text": "entirely.",
+        "start": 178.88,
+        "end": 179.32,
+        "probability": 0.998
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "start": 180.02,
+    "end": 182.12,
+    "text": "But since that 12 gigabytes provides",
+    "avg_logprob": -0.1199,
+    "no_speech_prob": 0.0029,
+    "words": [
+      {
+        "text": "But",
+        "start": 180.02,
+        "end": 180.36,
+        "probability": 0.9917
+      },
+      {
+        "text": "since",
+        "start": 180.36,
+        "end": 180.72,
+        "probability": 0.9937
+      },
+      {
+        "text": "that",
+        "start": 180.72,
+        "end": 180.92,
+        "probability": 0.9932
+      },
+      {
+        "text": "12",
+        "start": 180.92,
+        "end": 181.24,
+        "probability": 0.978
+      },
+      {
+        "text": "gigabytes",
+        "start": 181.24,
+        "end": 181.6,
+        "probability": 0.9883
+      },
+      {
+        "text": "provides",
+        "start": 181.6,
+        "end": 182.12,
+        "probability": 0.9966
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "start": 182.12,
+    "end": 186.12,
+    "text": "our operational ceiling, how do we best allocate that memory?",
+    "avg_logprob": -0.1199,
+    "no_speech_prob": 0.0029,
+    "words": [
+      {
+        "text": "our",
+        "start": 182.12,
+        "end": 182.46,
+        "probability": 0.9927
+      },
+      {
+        "text": "operational",
+        "start": 182.46,
+        "end": 182.92,
+        "probability": 0.9985
+      },
+      {
+        "text": "ceiling,",
+        "start": 182.92,
+        "end": 183.38,
+        "probability": 0.9829
+      },
+      {
+        "text": "how",
+        "start": 184.14,
+        "end": 184.46,
+        "probability": 0.9917
+      },
+      {
+        "text": "do",
+        "start": 184.46,
+        "end": 184.6,
+        "probability": 0.999
+      },
+      {
+        "text": "we",
+        "start": 184.6,
+        "end": 184.76,
+        "probability": 0.9995
+      },
+      {
+        "text": "best",
+        "start": 184.76,
+        "end": 185.04,
+        "probability": 0.9995
+      },
+      {
+        "text": "allocate",
+        "start": 185.04,
+        "end": 185.46,
+        "probability": 0.9966
+      },
+      {
+        "text": "that",
+        "start": 185.46,
+        "end": 185.74,
+        "probability": 0.999
+      },
+      {
+        "text": "memory?",
+        "start": 185.74,
+        "end": 186.12,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "start": 186.56,
+    "end": 189.02,
+    "text": "I mean, looking at the sources, there's no single best tool.",
+    "avg_logprob": -0.1199,
+    "no_speech_prob": 0.0029,
+    "words": [
+      {
+        "text": "I",
+        "start": 186.56,
+        "end": 186.56,
+        "probability": 0.9189
+      },
+      {
+        "text": "mean,",
+        "start": 186.56,
+        "end": 186.82,
+        "probability": 0.9995
+      },
+      {
+        "text": "looking",
+        "start": 186.82,
+        "end": 187.02,
+        "probability": 0.9961
+      },
+      {
+        "text": "at",
+        "start": 187.02,
+        "end": 187.18,
+        "probability": 1.0
+      },
+      {
+        "text": "the",
+        "start": 187.18,
+        "end": 187.34,
+        "probability": 0.999
+      },
+      {
+        "text": "sources,",
+        "start": 187.34,
+        "end": 187.52,
+        "probability": 0.9648
+      },
+      {
+        "text": "there's",
+        "start": 187.54,
+        "end": 187.78,
+        "probability": 0.9897
+      },
+      {
+        "text": "no",
+        "start": 187.78,
+        "end": 188.04,
+        "probability": 0.999
+      },
+      {
+        "text": "single",
+        "start": 188.04,
+        "end": 188.34,
+        "probability": 0.9976
+      },
+      {
+        "text": "best",
+        "start": 188.34,
+        "end": 188.64,
+        "probability": 0.9956
+      },
+      {
+        "text": "tool.",
+        "start": 188.64,
+        "end": 189.02,
+        "probability": 0.9976
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "start": 189.14,
+    "end": 191.14,
+    "text": "You just have to make strategic trade-offs",
+    "avg_logprob": -0.1199,
+    "no_speech_prob": 0.0029,
+    "words": [
+      {
+        "text": "You",
+        "start": 189.14,
+        "end": 189.28,
+        "probability": 0.5464
+      },
+      {
+        "text": "just",
+        "start": 189.28,
+        "end": 189.48,
+        "probability": 0.9971
+      },
+      {
+        "text": "have",
+        "start": 189.48,
+        "end": 189.54,
+        "probability": 0.998
+      },
+      {
+        "text": "to",
+        "start": 189.54,
+        "end": 189.7,
+        "probability": 1.0
+      },
+      {
+        "text": "make",
+        "start": 189.7,
+        "end": 189.86,
+        "probability": 0.9995
+      },
+      {
+        "text": "strategic",
+        "start": 189.86,
+        "end": 190.46,
+        "probability": 0.999
+      },
+      {
+        "text": "trade",
+        "start": 190.46,
+        "end": 190.82,
+        "probability": 0.999
+      },
+      {
+        "text": "-offs",
+        "start": 190.82,
+        "end": 191.14,
+        "probability": 0.6683
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "start": 191.14,
+    "end": 192.58,
+    "text": "between speed and structure.",
+    "avg_logprob": -0.1199,
+    "no_speech_prob": 0.0029,
+    "words": [
+      {
+        "text": "between",
+        "start": 191.14,
+        "end": 191.66,
+        "probability": 0.9971
+      },
+      {
+        "text": "speed",
+        "start": 191.66,
+        "end": 192.0,
+        "probability": 0.9961
+      },
+      {
+        "text": "and",
+        "start": 192.0,
+        "end": 192.26,
+        "probability": 0.9961
+      },
+      {
+        "text": "structure.",
+        "start": 192.26,
+        "end": 192.58,
+        "probability": 0.999
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "start": 192.9,
+    "end": 194.2,
+    "text": "Right, it depends on the job.",
+    "avg_logprob": -0.1199,
+    "no_speech_prob": 0.0029,
+    "words": [
+      {
+        "text": "Right,",
+        "start": 192.9,
+        "end": 193.08,
+        "probability": 0.9639
+      },
+      {
+        "text": "it",
+        "start": 193.08,
+        "end": 193.34,
+        "probability": 0.9927
+      },
+      {
+        "text": "depends",
+        "start": 193.34,
+        "end": 193.58,
+        "probability": 0.9995
+      },
+      {
+        "text": "on",
+        "start": 193.58,
+        "end": 193.76,
+        "probability": 0.9995
+      },
+      {
+        "text": "the",
+        "start": 193.76,
+        "end": 193.94,
+        "probability": 1.0
+      },
+      {
+        "text": "job.",
+        "start": 193.94,
+        "end": 194.2,
+        "probability": 1.0
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "start": 194.5,
+    "end": 196.8,
+    "text": "If you just need speed for standard text,",
+    "avg_logprob": -0.1199,
+    "no_speech_prob": 0.0029,
+    "words": [
+      {
+        "text": "If",
+        "start": 194.5,
+        "end": 194.68,
+        "probability": 0.9976
+      },
+      {
+        "text": "you",
+        "start": 194.68,
+        "end": 194.88,
+        "probability": 1.0
+      },
+      {
+        "text": "just",
+        "start": 194.88,
+        "end": 195.16,
+        "probability": 0.9995
+      },
+      {
+        "text": "need",
+        "start": 195.16,
+        "end": 195.32,
+        "probability": 0.9985
+      },
+      {
+        "text": "speed",
+        "start": 195.32,
+        "end": 195.74,
+        "probability": 0.9985
+      },
+      {
+        "text": "for",
+        "start": 195.74,
+        "end": 196.02,
+        "probability": 0.9961
+      },
+      {
+        "text": "standard",
+        "start": 196.02,
+        "end": 196.36,
+        "probability": 0.9849
+      },
+      {
+        "text": "text,",
+        "start": 196.36,
+        "end": 196.8,
+        "probability": 0.9868
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "start": 197.26,
+    "end": 199.48,
+    "text": "you look at incredibly efficient tools",
+    "avg_logprob": -0.1199,
+    "no_speech_prob": 0.0029,
+    "words": [
+      {
+        "text": "you",
+        "start": 197.26,
+        "end": 197.46,
+        "probability": 0.9976
+      },
+      {
+        "text": "look",
+        "start": 197.46,
+        "end": 197.7,
+        "probability": 0.9985
+      },
+      {
+        "text": "at",
+        "start": 197.7,
+        "end": 198.02,
+        "probability": 0.9995
+      },
+      {
+        "text": "incredibly",
+        "start": 198.02,
+        "end": 198.6,
+        "probability": 0.9985
+      },
+      {
+        "text": "efficient",
+        "start": 198.6,
+        "end": 199.08,
+        "probability": 0.9976
+      },
+      {
+        "text": "tools",
+        "start": 199.08,
+        "end": 199.48,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "start": 199.48,
+    "end": 205.0,
+    "text": "like Baidu's PP-OCR v5, it relies on a tiny 5 million parameter architecture.",
+    "avg_logprob": -0.1725,
+    "no_speech_prob": 0.0072,
+    "words": [
+      {
+        "text": "like",
+        "start": 199.48,
+        "end": 199.86,
+        "probability": 0.4114
+      },
+      {
+        "text": "Baidu's",
+        "start": 199.86,
+        "end": 200.4,
+        "probability": 0.9004
+      },
+      {
+        "text": "PP",
+        "start": 200.4,
+        "end": 200.72,
+        "probability": 0.8174
+      },
+      {
+        "text": "-OCR",
+        "start": 200.72,
+        "end": 201.1,
+        "probability": 0.8037
+      },
+      {
+        "text": "v5,",
+        "start": 201.1,
+        "end": 201.66,
+        "probability": 0.6256
+      },
+      {
+        "text": "it",
+        "start": 201.66,
+        "end": 201.96,
+        "probability": 0.9561
+      },
+      {
+        "text": "relies",
+        "start": 201.96,
+        "end": 202.16,
+        "probability": 0.9966
+      },
+      {
+        "text": "on",
+        "start": 202.16,
+        "end": 202.38,
+        "probability": 0.9976
+      },
+      {
+        "text": "a",
+        "start": 202.38,
+        "end": 202.54,
+        "probability": 0.9917
+      },
+      {
+        "text": "tiny",
+        "start": 202.54,
+        "end": 202.98,
+        "probability": 0.9927
+      },
+      {
+        "text": "5",
+        "start": 202.98,
+        "end": 203.56,
+        "probability": 0.5483
+      },
+      {
+        "text": "million",
+        "start": 203.56,
+        "end": 203.9,
+        "probability": 0.7354
+      },
+      {
+        "text": "parameter",
+        "start": 203.9,
+        "end": 204.42,
+        "probability": 0.9468
+      },
+      {
+        "text": "architecture.",
+        "start": 204.42,
+        "end": 205.0,
+        "probability": 0.9951
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "start": 205.02,
+    "end": 206.02,
+    "text": "Wow, that is small.",
+    "avg_logprob": -0.1725,
+    "no_speech_prob": 0.0072,
+    "words": [
+      {
+        "text": "Wow,",
+        "start": 205.02,
+        "end": 205.3,
+        "probability": 0.5322
+      },
+      {
+        "text": "that",
+        "start": 205.4,
+        "end": 205.56,
+        "probability": 0.9956
+      },
+      {
+        "text": "is",
+        "start": 205.56,
+        "end": 205.76,
+        "probability": 0.979
+      },
+      {
+        "text": "small.",
+        "start": 205.76,
+        "end": 206.02,
+        "probability": 0.9888
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "start": 206.22,
+    "end": 206.74,
+    "text": "Very small.",
+    "avg_logprob": -0.1725,
+    "no_speech_prob": 0.0072,
+    "words": [
+      {
+        "text": "Very",
+        "start": 206.22,
+        "end": 206.52,
+        "probability": 0.9727
+      },
+      {
+        "text": "small.",
+        "start": 206.52,
+        "end": 206.74,
+        "probability": 0.9956
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "start": 206.84,
+    "end": 212.0,
+    "text": "It takes just 1.2 gigabytes of VRAM and it blasts through roughly 95 pages a minute.",
+    "avg_logprob": -0.1725,
+    "no_speech_prob": 0.0072,
+    "words": [
+      {
+        "text": "It",
+        "start": 206.84,
+        "end": 206.88,
+        "probability": 0.9922
+      },
+      {
+        "text": "takes",
+        "start": 206.88,
+        "end": 207.1,
+        "probability": 0.9897
+      },
+      {
+        "text": "just",
+        "start": 207.1,
+        "end": 207.48,
+        "probability": 0.9829
+      },
+      {
+        "text": "1",
+        "start": 207.48,
+        "end": 207.68,
+        "probability": 0.9829
+      },
+      {
+        "text": ".2",
+        "start": 207.68,
+        "end": 208.16,
+        "probability": 0.9951
+      },
+      {
+        "text": "gigabytes",
+        "start": 208.16,
+        "end": 208.5,
+        "probability": 0.8413
+      },
+      {
+        "text": "of",
+        "start": 208.5,
+        "end": 208.8,
+        "probability": 0.9961
+      },
+      {
+        "text": "VRAM",
+        "start": 208.8,
+        "end": 209.2,
+        "probability": 0.96
+      },
+      {
+        "text": "and",
+        "start": 209.2,
+        "end": 209.44,
+        "probability": 0.5923
+      },
+      {
+        "text": "it",
+        "start": 209.44,
+        "end": 209.74,
+        "probability": 0.9854
+      },
+      {
+        "text": "blasts",
+        "start": 209.74,
+        "end": 210.32,
+        "probability": 0.9875
+      },
+      {
+        "text": "through",
+        "start": 210.32,
+        "end": 210.48,
+        "probability": 0.9941
+      },
+      {
+        "text": "roughly",
+        "start": 210.48,
+        "end": 210.86,
+        "probability": 0.9766
+      },
+      {
+        "text": "95",
+        "start": 210.86,
+        "end": 211.3,
+        "probability": 0.9902
+      },
+      {
+        "text": "pages",
+        "start": 211.3,
+        "end": 211.66,
+        "probability": 0.9971
+      },
+      {
+        "text": "a",
+        "start": 211.66,
+        "end": 211.82,
+        "probability": 0.9888
+      },
+      {
+        "text": "minute.",
+        "start": 211.82,
+        "end": 212.0,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "start": 212.26,
+    "end": 216.94,
+    "text": "And since it's not a generative model, guessing the next word, it produces zero hallucinations.",
+    "avg_logprob": -0.1725,
+    "no_speech_prob": 0.0072,
+    "words": [
+      {
+        "text": "And",
+        "start": 212.26,
+        "end": 212.36,
+        "probability": 0.981
+      },
+      {
+        "text": "since",
+        "start": 212.36,
+        "end": 212.52,
+        "probability": 0.9878
+      },
+      {
+        "text": "it's",
+        "start": 212.52,
+        "end": 212.72,
+        "probability": 0.9954
+      },
+      {
+        "text": "not",
+        "start": 212.72,
+        "end": 212.98,
+        "probability": 0.9985
+      },
+      {
+        "text": "a",
+        "start": 212.98,
+        "end": 213.24,
+        "probability": 0.9956
+      },
+      {
+        "text": "generative",
+        "start": 213.24,
+        "end": 213.64,
+        "probability": 0.9978
+      },
+      {
+        "text": "model,",
+        "start": 213.64,
+        "end": 213.96,
+        "probability": 0.9976
+      },
+      {
+        "text": "guessing",
+        "start": 214.06,
+        "end": 214.36,
+        "probability": 0.9854
+      },
+      {
+        "text": "the",
+        "start": 214.36,
+        "end": 214.6,
+        "probability": 0.9985
+      },
+      {
+        "text": "next",
+        "start": 214.6,
+        "end": 214.86,
+        "probability": 0.9985
+      },
+      {
+        "text": "word,",
+        "start": 214.86,
+        "end": 215.08,
+        "probability": 0.998
+      },
+      {
+        "text": "it",
+        "start": 215.26,
+        "end": 215.26,
+        "probability": 0.9951
+      },
+      {
+        "text": "produces",
+        "start": 215.26,
+        "end": 215.62,
+        "probability": 0.998
+      },
+      {
+        "text": "zero",
+        "start": 215.62,
+        "end": 216.12,
+        "probability": 0.9736
+      },
+      {
+        "text": "hallucinations.",
+        "start": 216.12,
+        "end": 216.94,
+        "probability": 0.9966
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "start": 217.12,
+    "end": 221.0,
+    "text": "Like a champion speed reader skimming a novel, super fast, zero overthinking.",
+    "avg_logprob": -0.1725,
+    "no_speech_prob": 0.0072,
+    "words": [
+      {
+        "text": "Like",
+        "start": 217.12,
+        "end": 217.22,
+        "probability": 0.9775
+      },
+      {
+        "text": "a",
+        "start": 217.22,
+        "end": 217.36,
+        "probability": 0.9937
+      },
+      {
+        "text": "champion",
+        "start": 217.36,
+        "end": 217.8,
+        "probability": 0.9683
+      },
+      {
+        "text": "speed",
+        "start": 217.8,
+        "end": 218.16,
+        "probability": 0.9302
+      },
+      {
+        "text": "reader",
+        "start": 218.16,
+        "end": 218.4,
+        "probability": 0.8579
+      },
+      {
+        "text": "skimming",
+        "start": 218.4,
+        "end": 218.78,
+        "probability": 0.9746
+      },
+      {
+        "text": "a",
+        "start": 218.78,
+        "end": 218.98,
+        "probability": 0.9937
+      },
+      {
+        "text": "novel,",
+        "start": 218.98,
+        "end": 219.18,
+        "probability": 0.999
+      },
+      {
+        "text": "super",
+        "start": 219.44,
+        "end": 219.72,
+        "probability": 0.9907
+      },
+      {
+        "text": "fast,",
+        "start": 219.72,
+        "end": 219.96,
+        "probability": 0.812
+      },
+      {
+        "text": "zero",
+        "start": 220.04,
+        "end": 220.42,
+        "probability": 0.9932
+      },
+      {
+        "text": "overthinking.",
+        "start": 220.42,
+        "end": 221.0,
+        "probability": 0.9878
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "start": 221.28,
+    "end": 221.66,
+    "text": "Exactly.",
+    "avg_logprob": -0.1725,
+    "no_speech_prob": 0.0072,
+    "words": [
+      {
+        "text": "Exactly.",
+        "start": 221.28,
+        "end": 221.66,
+        "probability": 0.9917
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "start": 221.92,
+    "end": 226.32,
+    "text": "But for structure - academic papers, math, complex tables -",
+    "avg_logprob": -0.1725,
+    "no_speech_prob": 0.0072,
+    "words": [
+      {
+        "text": "But",
+        "start": 221.92,
+        "end": 222.08,
+        "probability": 0.9971
+      },
+      {
+        "text": "for",
+        "start": 222.08,
+        "end": 222.42,
+        "probability": 0.9922
+      },
+      {
+        "text": "structure,",
+        "start": 222.42,
+        "end": 222.84,
+        "probability": 0.9038
+      },
+      {
+        "text": "so",
+        "start": 223.06,
+        "end": 223.18,
+        "probability": 0.9746
+      },
+      {
+        "text": "things",
+        "start": 223.18,
+        "end": 223.32,
+        "probability": 0.9927
+      },
+      {
+        "text": "like",
+        "start": 223.32,
+        "end": 223.6,
+        "probability": 0.999
+      },
+      {
+        "text": "academic",
+        "start": 223.6,
+        "end": 223.92,
+        "probability": 0.998
+      },
+      {
+        "text": "papers,",
+        "start": 223.92,
+        "end": 224.32,
+        "probability": 0.9956
+      },
+      {
+        "text": "math,",
+        "start": 224.48,
+        "end": 224.8,
+        "probability": 0.9883
+      },
+      {
+        "text": "complex",
+        "start": 225.08,
+        "end": 225.36,
+        "probability": 0.9971
+      },
+      {
+        "text": "tables,",
+        "start": 225.36,
+        "end": 225.72,
+        "probability": 0.999
+      },
+      {
+        "text": "you",
+        "start": 225.72,
+        "end": 225.92,
+        "probability": 0.998
+      },
+      {
+        "text": "have",
+        "start": 225.92,
+        "end": 226.04,
+        "probability": 0.9956
+      },
+      {
+        "text": "to",
+        "start": 226.04,
+        "end": 226.32,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "start": 226.32,
+    "end": 232.06,
+    "text": "you'd use something like GOT-OCR 2.0, which uses 2.1 gigabytes of VRAM and has native",
+    "avg_logprob": -0.1651,
+    "no_speech_prob": 0.1066,
+    "words": [
+      {
+        "text": "it,",
+        "start": 226.32,
+        "end": 226.48,
+        "probability": 0.1613
+      },
+      {
+        "text": "you'd",
+        "start": 226.82,
+        "end": 227.18,
+        "probability": 0.9324
+      },
+      {
+        "text": "use",
+        "start": 227.18,
+        "end": 227.32,
+        "probability": 0.9829
+      },
+      {
+        "text": "something",
+        "start": 227.32,
+        "end": 227.56,
+        "probability": 0.9438
+      },
+      {
+        "text": "like",
+        "start": 227.56,
+        "end": 227.78,
+        "probability": 0.9932
+      },
+      {
+        "text": "Gutty",
+        "start": 227.78,
+        "end": 228.04,
+        "probability": 0.4384
+      },
+      {
+        "text": "OCR",
+        "start": 228.04,
+        "end": 228.48,
+        "probability": 0.9609
+      },
+      {
+        "text": "2",
+        "start": 228.48,
+        "end": 228.8,
+        "probability": 0.9771
+      },
+      {
+        "text": ".0,",
+        "start": 228.8,
+        "end": 229.18,
+        "probability": 0.9961
+      },
+      {
+        "text": "which",
+        "start": 229.22,
+        "end": 229.32,
+        "probability": 0.9902
+      },
+      {
+        "text": "uses",
+        "start": 229.32,
+        "end": 229.62,
+        "probability": 0.98
+      },
+      {
+        "text": "2",
+        "start": 229.62,
+        "end": 229.86,
+        "probability": 0.9888
+      },
+      {
+        "text": ".1",
+        "start": 229.86,
+        "end": 230.26,
+        "probability": 0.9961
+      },
+      {
+        "text": "gigabytes",
+        "start": 230.26,
+        "end": 230.56,
+        "probability": 0.4829
+      },
+      {
+        "text": "of",
+        "start": 230.56,
+        "end": 230.8,
+        "probability": 0.9917
+      },
+      {
+        "text": "VRAM",
+        "start": 230.8,
+        "end": 231.16,
+        "probability": 0.9639
+      },
+      {
+        "text": "and",
+        "start": 231.16,
+        "end": 231.42,
+        "probability": 0.8853
+      },
+      {
+        "text": "has",
+        "start": 231.42,
+        "end": 231.72,
+        "probability": 0.9888
+      },
+      {
+        "text": "native",
+        "start": 231.72,
+        "end": 232.06,
+        "probability": 0.9766
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "start": 232.06,
+    "end": 232.82,
+    "text": "LaTeX support.",
+    "avg_logprob": -0.1651,
+    "no_speech_prob": 0.1066,
+    "words": [
+      {
+        "text": "LaTeX",
+        "start": 232.06,
+        "end": 232.44,
+        "probability": 0.8018
+      },
+      {
+        "text": "support.",
+        "start": 232.44,
+        "end": 232.82,
+        "probability": 0.9927
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "start": 232.84,
+    "end": 233.62,
+    "text": "OK, that makes sense.",
+    "avg_logprob": -0.1651,
+    "no_speech_prob": 0.1066,
+    "words": [
+      {
+        "text": "OK,",
+        "start": 232.84,
+        "end": 233.16,
+        "probability": 0.3291
+      },
+      {
+        "text": "that",
+        "start": 233.16,
+        "end": 233.32,
+        "probability": 0.9922
+      },
+      {
+        "text": "makes",
+        "start": 233.32,
+        "end": 233.48,
+        "probability": 0.9858
+      },
+      {
+        "text": "sense.",
+        "start": 233.48,
+        "end": 233.62,
+        "probability": 0.9897
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "start": 233.82,
+    "end": 238.12,
+    "text": "Or IBM Docling, which relies on a specialized deep learning model called Tableformer.",
+    "avg_logprob": -0.1651,
+    "no_speech_prob": 0.1066,
+    "words": [
+      {
+        "text": "Or",
+        "start": 233.82,
+        "end": 234.06,
+        "probability": 0.9873
+      },
+      {
+        "text": "IBM",
+        "start": 234.06,
+        "end": 234.44,
+        "probability": 0.9854
+      },
+      {
+        "text": "Dockling,",
+        "start": 234.44,
+        "end": 234.9,
+        "probability": 0.8123
+      },
+      {
+        "text": "which",
+        "start": 234.98,
+        "end": 235.2,
+        "probability": 0.999
+      },
+      {
+        "text": "relies",
+        "start": 235.2,
+        "end": 235.48,
+        "probability": 0.9995
+      },
+      {
+        "text": "on",
+        "start": 235.48,
+        "end": 235.66,
+        "probability": 0.9995
+      },
+      {
+        "text": "a",
+        "start": 235.66,
+        "end": 235.88,
+        "probability": 0.9985
+      },
+      {
+        "text": "specialized",
+        "start": 235.88,
+        "end": 236.28,
+        "probability": 0.9956
+      },
+      {
+        "text": "deep",
+        "start": 236.28,
+        "end": 236.54,
+        "probability": 0.9766
+      },
+      {
+        "text": "learning",
+        "start": 236.54,
+        "end": 236.76,
+        "probability": 0.9385
+      },
+      {
+        "text": "model",
+        "start": 236.76,
+        "end": 237.04,
+        "probability": 0.9961
+      },
+      {
+        "text": "called",
+        "start": 237.04,
+        "end": 237.28,
+        "probability": 0.9805
+      },
+      {
+        "text": "Tableformer.",
+        "start": 237.28,
+        "end": 238.12,
+        "probability": 0.7539
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "start": 238.4,
+    "end": 242.54,
+    "text": "That one is dedicated to mapping out nested tables and requires about 2 to 4 gigabytes.",
+    "avg_logprob": -0.1651,
+    "no_speech_prob": 0.1066,
+    "words": [
+      {
+        "text": "That",
+        "start": 238.4,
+        "end": 238.6,
+        "probability": 0.9941
+      },
+      {
+        "text": "one",
+        "start": 238.6,
+        "end": 238.74,
+        "probability": 0.998
+      },
+      {
+        "text": "is",
+        "start": 238.74,
+        "end": 238.92,
+        "probability": 0.998
+      },
+      {
+        "text": "dedicated",
+        "start": 238.92,
+        "end": 239.3,
+        "probability": 0.998
+      },
+      {
+        "text": "to",
+        "start": 239.3,
+        "end": 239.54,
+        "probability": 0.999
+      },
+      {
+        "text": "mapping",
+        "start": 239.54,
+        "end": 239.76,
+        "probability": 0.9995
+      },
+      {
+        "text": "out",
+        "start": 239.76,
+        "end": 239.98,
+        "probability": 0.9937
+      },
+      {
+        "text": "nested",
+        "start": 239.98,
+        "end": 240.36,
+        "probability": 0.9905
+      },
+      {
+        "text": "tables",
+        "start": 240.36,
+        "end": 240.64,
+        "probability": 0.9985
+      },
+      {
+        "text": "and",
+        "start": 240.64,
+        "end": 240.86,
+        "probability": 0.9209
+      },
+      {
+        "text": "requires",
+        "start": 240.86,
+        "end": 241.24,
+        "probability": 0.9976
+      },
+      {
+        "text": "about",
+        "start": 241.24,
+        "end": 241.64,
+        "probability": 0.9951
+      },
+      {
+        "text": "2",
+        "start": 241.64,
+        "end": 241.8,
+        "probability": 0.5371
+      },
+      {
+        "text": "to",
+        "start": 241.8,
+        "end": 241.84,
+        "probability": 0.8999
+      },
+      {
+        "text": "4",
+        "start": 241.84,
+        "end": 242.12,
+        "probability": 0.9946
+      },
+      {
+        "text": "gigabytes.",
+        "start": 242.12,
+        "end": 242.54,
+        "probability": 0.9814
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "start": 243.02,
+    "end": 247.26,
+    "text": "Wait, if Docling is so meticulous, like an accountant perfectly formatting a spreadsheet",
+    "avg_logprob": -0.1651,
+    "no_speech_prob": 0.1066,
+    "words": [
+      {
+        "text": "Wait,",
+        "start": 243.02,
+        "end": 243.18,
+        "probability": 0.9697
+      },
+      {
+        "text": "if",
+        "start": 243.28,
+        "end": 243.52,
+        "probability": 0.9854
+      },
+      {
+        "text": "Dockling",
+        "start": 243.52,
+        "end": 243.84,
+        "probability": 0.9305
+      },
+      {
+        "text": "is",
+        "start": 243.84,
+        "end": 244.04,
+        "probability": 0.9961
+      },
+      {
+        "text": "so",
+        "start": 244.04,
+        "end": 244.2,
+        "probability": 0.9966
+      },
+      {
+        "text": "meticulous,",
+        "start": 244.2,
+        "end": 244.88,
+        "probability": 0.9963
+      },
+      {
+        "text": "like",
+        "start": 245.14,
+        "end": 245.28,
+        "probability": 0.9976
+      },
+      {
+        "text": "an",
+        "start": 245.28,
+        "end": 245.52,
+        "probability": 0.9941
+      },
+      {
+        "text": "accountant",
+        "start": 245.52,
+        "end": 245.8,
+        "probability": 0.9692
+      },
+      {
+        "text": "perfectly",
+        "start": 245.8,
+        "end": 246.4,
+        "probability": 0.9844
+      },
+      {
+        "text": "formatting",
+        "start": 246.4,
+        "end": 246.74,
+        "probability": 0.9966
+      },
+      {
+        "text": "a",
+        "start": 246.74,
+        "end": 246.98,
+        "probability": 0.9932
+      },
+      {
+        "text": "spreadsheet",
+        "start": 246.98,
+        "end": 247.26,
+        "probability": 0.9976
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "start": 247.26,
+    "end": 252.18,
+    "text": "and it only takes 4 gigs, why would I ever bother with the massive 15 gigabyte models",
+    "avg_logprob": -0.1651,
+    "no_speech_prob": 0.1066,
+    "words": [
+      {
+        "text": "and",
+        "start": 247.26,
+        "end": 247.5,
+        "probability": 0.7134
+      },
+      {
+        "text": "it",
+        "start": 247.5,
+        "end": 247.66,
+        "probability": 0.9966
+      },
+      {
+        "text": "only",
+        "start": 247.66,
+        "end": 247.82,
+        "probability": 0.9966
+      },
+      {
+        "text": "takes",
+        "start": 247.82,
+        "end": 248.02,
+        "probability": 0.9961
+      },
+      {
+        "text": "4",
+        "start": 248.02,
+        "end": 248.36,
+        "probability": 0.6416
+      },
+      {
+        "text": "gigs,",
+        "start": 248.36,
+        "end": 248.74,
+        "probability": 0.9697
+      },
+      {
+        "text": "why",
+        "start": 249.26,
+        "end": 249.48,
+        "probability": 0.9927
+      },
+      {
+        "text": "would",
+        "start": 249.48,
+        "end": 249.6,
+        "probability": 0.999
+      },
+      {
+        "text": "I",
+        "start": 249.6,
+        "end": 249.76,
+        "probability": 0.9907
+      },
+      {
+        "text": "ever",
+        "start": 249.76,
+        "end": 249.94,
+        "probability": 0.9971
+      },
+      {
+        "text": "bother",
+        "start": 249.94,
+        "end": 250.22,
+        "probability": 0.9985
+      },
+      {
+        "text": "with",
+        "start": 250.22,
+        "end": 250.42,
+        "probability": 0.9985
+      },
+      {
+        "text": "the",
+        "start": 250.42,
+        "end": 250.68,
+        "probability": 0.9717
+      },
+      {
+        "text": "massive",
+        "start": 250.68,
+        "end": 251.02,
+        "probability": 0.998
+      },
+      {
+        "text": "15",
+        "start": 251.02,
+        "end": 251.5,
+        "probability": 0.9897
+      },
+      {
+        "text": "gigabyte",
+        "start": 251.5,
+        "end": 251.92,
+        "probability": 0.9067
+      },
+      {
+        "text": "models",
+        "start": 251.92,
+        "end": 252.18,
+        "probability": 0.9966
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "start": 252.18,
+    "end": 253.26,
+    "text": "mentioned in our sources?",
+    "avg_logprob": -0.1651,
+    "no_speech_prob": 0.1066,
+    "words": [
+      {
+        "text": "mentioned",
+        "start": 252.18,
+        "end": 252.58,
+        "probability": 0.9976
+      },
+      {
+        "text": "in",
+        "start": 252.58,
+        "end": 252.74,
+        "probability": 0.9976
+      },
+      {
+        "text": "our",
+        "start": 252.74,
+        "end": 252.9,
+        "probability": 0.9985
+      },
+      {
+        "text": "sources?",
+        "start": 252.9,
+        "end": 253.26,
+        "probability": 0.9956
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "start": 253.62,
+    "end": 255.56,
+    "text": "What are they doing that Docling can't do?",
+    "avg_logprob": -0.1651,
+    "no_speech_prob": 0.1066,
+    "words": [
+      {
+        "text": "What",
+        "start": 253.62,
+        "end": 253.84,
+        "probability": 0.9966
+      },
+      {
+        "text": "are",
+        "start": 253.84,
+        "end": 253.94,
+        "probability": 0.998
+      },
+      {
+        "text": "they",
+        "start": 253.94,
+        "end": 254.06,
+        "probability": 0.9976
+      },
+      {
+        "text": "doing",
+        "start": 254.06,
+        "end": 254.28,
+        "probability": 0.998
+      },
+      {
+        "text": "that",
+        "start": 254.28,
+        "end": 254.5,
+        "probability": 0.9492
+      },
+      {
+        "text": "Dockling",
+        "start": 254.5,
+        "end": 254.86,
+        "probability": 0.9793
+      },
+      {
+        "text": "can't",
+        "start": 254.86,
+        "end": 255.3,
+        "probability": 0.9978
+      },
+      {
+        "text": "do?",
+        "start": 255.3,
+        "end": 255.56,
+        "probability": 0.9985
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "start": 255.56,
+    "end": 261.4,
+    "text": "You're dealing with the absolute worst-case scenario, we're talking incredibly noisy, smudged,",
+    "avg_logprob": -0.1521,
+    "no_speech_prob": 0.0046,
+    "words": [
+      {
+        "text": "dealing",
+        "start": 255.56,
+        "end": 256.02,
+        "probability": 0.1948
+      },
+      {
+        "text": "with",
+        "start": 256.02,
+        "end": 256.22,
+        "probability": 0.9951
+      },
+      {
+        "text": "the",
+        "start": 256.22,
+        "end": 256.42,
+        "probability": 0.9863
+      },
+      {
+        "text": "absolute",
+        "start": 256.42,
+        "end": 256.88,
+        "probability": 0.9922
+      },
+      {
+        "text": "worst",
+        "start": 256.88,
+        "end": 257.14,
+        "probability": 0.9771
+      },
+      {
+        "text": "-case",
+        "start": 257.14,
+        "end": 257.3,
+        "probability": 0.7268
+      },
+      {
+        "text": "scenario,",
+        "start": 257.3,
+        "end": 257.78,
+        "probability": 0.9922
+      },
+      {
+        "text": "we're",
+        "start": 258.04,
+        "end": 258.1,
+        "probability": 0.9834
+      },
+      {
+        "text": "talking",
+        "start": 258.1,
+        "end": 258.54,
+        "probability": 0.9951
+      },
+      {
+        "text": "incredibly",
+        "start": 258.54,
+        "end": 259.52,
+        "probability": 0.9736
+      },
+      {
+        "text": "noisy,",
+        "start": 259.52,
+        "end": 260.34,
+        "probability": 0.9927
+      },
+      {
+        "text": "smudged,",
+        "start": 260.76,
+        "end": 261.4,
+        "probability": 0.991
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "start": 261.7,
+    "end": 267.76,
+    "text": "degraded historical scans packed with complex math. Oh, I see. You need top-tier vision models",
+    "avg_logprob": -0.1521,
+    "no_speech_prob": 0.0046,
+    "words": [
+      {
+        "text": "degraded",
+        "start": 261.7,
+        "end": 262.24,
+        "probability": 0.9966
+      },
+      {
+        "text": "historical",
+        "start": 262.24,
+        "end": 262.76,
+        "probability": 0.8569
+      },
+      {
+        "text": "scans",
+        "start": 262.76,
+        "end": 263.2,
+        "probability": 0.9976
+      },
+      {
+        "text": "packed",
+        "start": 263.2,
+        "end": 263.9,
+        "probability": 0.8555
+      },
+      {
+        "text": "with",
+        "start": 263.9,
+        "end": 264.22,
+        "probability": 0.999
+      },
+      {
+        "text": "complex",
+        "start": 264.22,
+        "end": 265.06,
+        "probability": 0.998
+      },
+      {
+        "text": "math.",
+        "start": 265.06,
+        "end": 265.58,
+        "probability": 0.9956
+      },
+      {
+        "text": "Oh,",
+        "start": 265.66,
+        "end": 265.92,
+        "probability": 0.7256
+      },
+      {
+        "text": "I",
+        "start": 265.92,
+        "end": 266.06,
+        "probability": 0.9971
+      },
+      {
+        "text": "see.",
+        "start": 266.06,
+        "end": 266.2,
+        "probability": 0.9995
+      },
+      {
+        "text": "You",
+        "start": 266.36,
+        "end": 266.4,
+        "probability": 0.9844
+      },
+      {
+        "text": "need",
+        "start": 266.4,
+        "end": 266.64,
+        "probability": 0.998
+      },
+      {
+        "text": "top",
+        "start": 266.64,
+        "end": 267.0,
+        "probability": 0.9902
+      },
+      {
+        "text": "-tier",
+        "start": 267.0,
+        "end": 267.22,
+        "probability": 0.8862
+      },
+      {
+        "text": "vision",
+        "start": 267.22,
+        "end": 267.5,
+        "probability": 0.9858
+      },
+      {
+        "text": "models",
+        "start": 267.5,
+        "end": 267.76,
+        "probability": 0.998
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "start": 267.76,
+    "end": 274.78,
+    "text": "for that, like the AllenAI olmOCR-7B. But you're right. Its default code demands 15",
+    "avg_logprob": -0.1521,
+    "no_speech_prob": 0.0046,
+    "words": [
+      {
+        "text": "for",
+        "start": 267.76,
+        "end": 267.98,
+        "probability": 0.9961
+      },
+      {
+        "text": "that,",
+        "start": 267.98,
+        "end": 268.14,
+        "probability": 0.9995
+      },
+      {
+        "text": "like",
+        "start": 268.28,
+        "end": 268.4,
+        "probability": 0.9971
+      },
+      {
+        "text": "the",
+        "start": 268.4,
+        "end": 268.7,
+        "probability": 0.9941
+      },
+      {
+        "text": "Allen",
+        "start": 268.7,
+        "end": 268.86,
+        "probability": 0.5103
+      },
+      {
+        "text": "AI,",
+        "start": 268.86,
+        "end": 269.58,
+        "probability": 0.9341
+      },
+      {
+        "text": "almost",
+        "start": 270.04,
+        "end": 270.28,
+        "probability": 0.1115
+      },
+      {
+        "text": "CR2",
+        "start": 270.28,
+        "end": 271.18,
+        "probability": 0.7773
+      },
+      {
+        "text": "-7B.",
+        "start": 271.18,
+        "end": 272.08,
+        "probability": 0.6167
+      },
+      {
+        "text": "But",
+        "start": 272.46,
+        "end": 272.6,
+        "probability": 0.9858
+      },
+      {
+        "text": "you're",
+        "start": 272.6,
+        "end": 272.74,
+        "probability": 0.9829
+      },
+      {
+        "text": "right.",
+        "start": 272.74,
+        "end": 273.0,
+        "probability": 0.999
+      },
+      {
+        "text": "Its",
+        "start": 273.12,
+        "end": 273.32,
+        "probability": 0.7202
+      },
+      {
+        "text": "default",
+        "start": 273.32,
+        "end": 273.66,
+        "probability": 0.9961
+      },
+      {
+        "text": "code",
+        "start": 273.66,
+        "end": 273.96,
+        "probability": 0.9985
+      },
+      {
+        "text": "demands",
+        "start": 273.96,
+        "end": 274.28,
+        "probability": 0.9946
+      },
+      {
+        "text": "15",
+        "start": 274.28,
+        "end": 274.78,
+        "probability": 0.9888
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "start": 274.78,
+    "end": 279.9,
+    "text": "gigabytes of VRAM. That technically, mathematically, locks out our 12-gigabyte GPU completely.",
+    "avg_logprob": -0.1521,
+    "no_speech_prob": 0.0046,
+    "words": [
+      {
+        "text": "gigabytes",
+        "start": 274.78,
+        "end": 275.22,
+        "probability": 0.8613
+      },
+      {
+        "text": "of",
+        "start": 275.22,
+        "end": 275.52,
+        "probability": 0.9907
+      },
+      {
+        "text": "VRAM.",
+        "start": 275.52,
+        "end": 275.84,
+        "probability": 0.978
+      },
+      {
+        "text": "That",
+        "start": 275.94,
+        "end": 276.18,
+        "probability": 0.9961
+      },
+      {
+        "text": "technically,",
+        "start": 276.18,
+        "end": 276.7,
+        "probability": 0.894
+      },
+      {
+        "text": "mathematically,",
+        "start": 276.9,
+        "end": 277.36,
+        "probability": 0.9995
+      },
+      {
+        "text": "locks",
+        "start": 277.68,
+        "end": 277.78,
+        "probability": 0.9946
+      },
+      {
+        "text": "out",
+        "start": 277.78,
+        "end": 278.02,
+        "probability": 0.9932
+      },
+      {
+        "text": "our",
+        "start": 278.02,
+        "end": 278.2,
+        "probability": 0.9956
+      },
+      {
+        "text": "12",
+        "start": 278.2,
+        "end": 278.46,
+        "probability": 0.9956
+      },
+      {
+        "text": "-gigabyte",
+        "start": 278.46,
+        "end": 278.78,
+        "probability": 0.8995
+      },
+      {
+        "text": "GPU",
+        "start": 278.78,
+        "end": 279.22,
+        "probability": 0.998
+      },
+      {
+        "text": "completely.",
+        "start": 279.22,
+        "end": 279.9,
+        "probability": 0.9805
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "start": 280.24,
+    "end": 283.08,
+    "text": "So how do we get around that math? I mean, 15 doesn't fit into 12.",
+    "avg_logprob": -0.1521,
+    "no_speech_prob": 0.0046,
+    "words": [
+      {
+        "text": "So",
+        "start": 280.24,
+        "end": 280.4,
+        "probability": 0.9683
+      },
+      {
+        "text": "how",
+        "start": 280.4,
+        "end": 280.52,
+        "probability": 0.8511
+      },
+      {
+        "text": "do",
+        "start": 280.52,
+        "end": 280.62,
+        "probability": 0.9951
+      },
+      {
+        "text": "we",
+        "start": 280.62,
+        "end": 280.68,
+        "probability": 0.999
+      },
+      {
+        "text": "get",
+        "start": 280.68,
+        "end": 280.84,
+        "probability": 0.999
+      },
+      {
+        "text": "around",
+        "start": 280.84,
+        "end": 281.02,
+        "probability": 0.9995
+      },
+      {
+        "text": "that",
+        "start": 281.02,
+        "end": 281.22,
+        "probability": 0.999
+      },
+      {
+        "text": "math?",
+        "start": 281.22,
+        "end": 281.44,
+        "probability": 0.9819
+      },
+      {
+        "text": "I",
+        "start": 281.56,
+        "end": 281.56,
+        "probability": 0.9536
+      },
+      {
+        "text": "mean,",
+        "start": 281.56,
+        "end": 281.7,
+        "probability": 0.9995
+      },
+      {
+        "text": "15",
+        "start": 281.76,
+        "end": 282.08,
+        "probability": 0.9878
+      },
+      {
+        "text": "doesn't",
+        "start": 282.08,
+        "end": 282.34,
+        "probability": 0.998
+      },
+      {
+        "text": "fit",
+        "start": 282.34,
+        "end": 282.54,
+        "probability": 0.999
+      },
+      {
+        "text": "into",
+        "start": 282.54,
+        "end": 282.72,
+        "probability": 0.9712
+      },
+      {
+        "text": "12.",
+        "start": 282.72,
+        "end": 283.08,
+        "probability": 0.9961
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "start": 283.08,
+    "end": 289.32,
+    "text": "What's fascinating here is how developers bypass those strict memory checks and clamp utilization down to fit the hardware envelope.",
+    "avg_logprob": -0.1737,
+    "no_speech_prob": 0.0038,
+    "words": [
+      {
+        "text": "What's",
+        "start": 283.08,
+        "end": 283.68,
+        "probability": 0.9124
+      },
+      {
+        "text": "fascinating",
+        "start": 283.68,
+        "end": 284.12,
+        "probability": 0.9927
+      },
+      {
+        "text": "here",
+        "start": 284.12,
+        "end": 284.48,
+        "probability": 0.9863
+      },
+      {
+        "text": "is",
+        "start": 284.48,
+        "end": 284.58,
+        "probability": 0.9756
+      },
+      {
+        "text": "how",
+        "start": 284.58,
+        "end": 284.8,
+        "probability": 0.9966
+      },
+      {
+        "text": "developers",
+        "start": 284.8,
+        "end": 285.24,
+        "probability": 0.9937
+      },
+      {
+        "text": "bypass",
+        "start": 285.24,
+        "end": 285.72,
+        "probability": 0.998
+      },
+      {
+        "text": "those",
+        "start": 285.72,
+        "end": 286.08,
+        "probability": 0.9541
+      },
+      {
+        "text": "strict",
+        "start": 286.08,
+        "end": 286.22,
+        "probability": 0.9971
+      },
+      {
+        "text": "memory",
+        "start": 286.22,
+        "end": 286.58,
+        "probability": 0.9985
+      },
+      {
+        "text": "checks",
+        "start": 286.58,
+        "end": 286.84,
+        "probability": 0.9951
+      },
+      {
+        "text": "and",
+        "start": 286.84,
+        "end": 287.12,
+        "probability": 0.9624
+      },
+      {
+        "text": "clamp",
+        "start": 287.12,
+        "end": 287.36,
+        "probability": 0.9932
+      },
+      {
+        "text": "utilization",
+        "start": 287.36,
+        "end": 287.78,
+        "probability": 0.9819
+      },
+      {
+        "text": "down",
+        "start": 287.78,
+        "end": 288.26,
+        "probability": 0.9951
+      },
+      {
+        "text": "to",
+        "start": 288.26,
+        "end": 288.4,
+        "probability": 0.9941
+      },
+      {
+        "text": "fit",
+        "start": 288.4,
+        "end": 288.52,
+        "probability": 0.9927
+      },
+      {
+        "text": "the",
+        "start": 288.52,
+        "end": 288.66,
+        "probability": 0.9907
+      },
+      {
+        "text": "hardware",
+        "start": 288.66,
+        "end": 288.96,
+        "probability": 0.9897
+      },
+      {
+        "text": "envelope.",
+        "start": 288.96,
+        "end": 289.32,
+        "probability": 0.9824
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "start": 289.54,
+    "end": 297.62,
+    "text": "They use a technique called 4-bit quantization, formatting the model as a Q4_K_M GGUF file and run it through software like llama.cpp.",
+    "avg_logprob": -0.1737,
+    "no_speech_prob": 0.0038,
+    "words": [
+      {
+        "text": "They",
+        "start": 289.54,
+        "end": 289.68,
+        "probability": 0.9907
+      },
+      {
+        "text": "use",
+        "start": 289.68,
+        "end": 289.88,
+        "probability": 0.9834
+      },
+      {
+        "text": "a",
+        "start": 289.88,
+        "end": 290.04,
+        "probability": 0.9946
+      },
+      {
+        "text": "technique",
+        "start": 290.04,
+        "end": 290.24,
+        "probability": 0.9937
+      },
+      {
+        "text": "called",
+        "start": 290.24,
+        "end": 290.5,
+        "probability": 0.998
+      },
+      {
+        "text": "4",
+        "start": 290.5,
+        "end": 290.82,
+        "probability": 0.6548
+      },
+      {
+        "text": "-bit",
+        "start": 290.82,
+        "end": 291.0,
+        "probability": 0.917
+      },
+      {
+        "text": "quantization,",
+        "start": 291.0,
+        "end": 291.72,
+        "probability": 0.9946
+      },
+      {
+        "text": "formatting",
+        "start": 291.86,
+        "end": 292.16,
+        "probability": 0.9878
+      },
+      {
+        "text": "the",
+        "start": 292.16,
+        "end": 292.44,
+        "probability": 0.9976
+      },
+      {
+        "text": "model",
+        "start": 292.44,
+        "end": 292.62,
+        "probability": 0.9971
+      },
+      {
+        "text": "as",
+        "start": 292.62,
+        "end": 292.84,
+        "probability": 0.9917
+      },
+      {
+        "text": "a",
+        "start": 292.84,
+        "end": 293.0,
+        "probability": 0.9731
+      },
+      {
+        "text": "Q4KM",
+        "start": 293.0,
+        "end": 293.88,
+        "probability": 0.8712
+      },
+      {
+        "text": "gguf",
+        "start": 293.88,
+        "end": 294.58,
+        "probability": 0.6003
+      },
+      {
+        "text": "file",
+        "start": 294.58,
+        "end": 294.86,
+        "probability": 0.9932
+      },
+      {
+        "text": "and",
+        "start": 294.86,
+        "end": 295.36,
+        "probability": 0.6982
+      },
+      {
+        "text": "run",
+        "start": 295.36,
+        "end": 295.56,
+        "probability": 0.9937
+      },
+      {
+        "text": "it",
+        "start": 295.56,
+        "end": 295.7,
+        "probability": 0.9971
+      },
+      {
+        "text": "through",
+        "start": 295.7,
+        "end": 295.9,
+        "probability": 0.9956
+      },
+      {
+        "text": "software",
+        "start": 295.9,
+        "end": 296.28,
+        "probability": 0.9961
+      },
+      {
+        "text": "like",
+        "start": 296.28,
+        "end": 296.62,
+        "probability": 0.9893
+      },
+      {
+        "text": "llama",
+        "start": 296.62,
+        "end": 296.86,
+        "probability": 0.6362
+      },
+      {
+        "text": ".cpp.",
+        "start": 296.86,
+        "end": 297.62,
+        "probability": 0.9873
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "start": 298.02,
+    "end": 303.44,
+    "text": "So think of quantization like taking a massive high-resolution 4K photo and compressing it to a 1080p JPEG.",
+    "avg_logprob": -0.1737,
+    "no_speech_prob": 0.0038,
+    "words": [
+      {
+        "text": "So",
+        "start": 298.02,
+        "end": 298.12,
+        "probability": 0.9111
+      },
+      {
+        "text": "think",
+        "start": 298.12,
+        "end": 298.36,
+        "probability": 0.833
+      },
+      {
+        "text": "of",
+        "start": 298.36,
+        "end": 298.56,
+        "probability": 0.9922
+      },
+      {
+        "text": "quantization",
+        "start": 298.56,
+        "end": 298.98,
+        "probability": 0.9963
+      },
+      {
+        "text": "like",
+        "start": 298.98,
+        "end": 299.12,
+        "probability": 0.9819
+      },
+      {
+        "text": "taking",
+        "start": 299.12,
+        "end": 299.36,
+        "probability": 0.9971
+      },
+      {
+        "text": "a",
+        "start": 299.36,
+        "end": 299.56,
+        "probability": 0.998
+      },
+      {
+        "text": "massive",
+        "start": 299.56,
+        "end": 299.96,
+        "probability": 0.9971
+      },
+      {
+        "text": "high",
+        "start": 299.96,
+        "end": 300.2,
+        "probability": 0.7544
+      },
+      {
+        "text": "-resolution",
+        "start": 300.2,
+        "end": 300.7,
+        "probability": 0.8605
+      },
+      {
+        "text": "4K",
+        "start": 300.7,
+        "end": 301.18,
+        "probability": 0.7888
+      },
+      {
+        "text": "photo",
+        "start": 301.18,
+        "end": 301.48,
+        "probability": 0.998
+      },
+      {
+        "text": "and",
+        "start": 301.48,
+        "end": 301.72,
+        "probability": 0.9897
+      },
+      {
+        "text": "compressing",
+        "start": 301.72,
+        "end": 302.06,
+        "probability": 0.9983
+      },
+      {
+        "text": "it",
+        "start": 302.06,
+        "end": 302.16,
+        "probability": 0.9761
+      },
+      {
+        "text": "to",
+        "start": 302.16,
+        "end": 302.24,
+        "probability": 0.96
+      },
+      {
+        "text": "a",
+        "start": 302.24,
+        "end": 302.4,
+        "probability": 0.9897
+      },
+      {
+        "text": "1080p",
+        "start": 302.4,
+        "end": 303.0,
+        "probability": 0.9563
+      },
+      {
+        "text": "jpeg.",
+        "start": 303.0,
+        "end": 303.44,
+        "probability": 0.8145
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "start": 303.5,
+    "end": 303.86,
+    "text": "Right.",
+    "avg_logprob": -0.1737,
+    "no_speech_prob": 0.0038,
+    "words": [
+      {
+        "text": "Right.",
+        "start": 303.5,
+        "end": 303.86,
+        "probability": 0.7954
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "start": 303.98,
+    "end": 308.62,
+    "text": "You lose a tiny bit of the finest detail, but the file size shrinks drastically.",
+    "avg_logprob": -0.1737,
+    "no_speech_prob": 0.0038,
+    "words": [
+      {
+        "text": "You",
+        "start": 303.98,
+        "end": 304.14,
+        "probability": 0.6875
+      },
+      {
+        "text": "lose",
+        "start": 304.14,
+        "end": 304.42,
+        "probability": 0.9854
+      },
+      {
+        "text": "a",
+        "start": 304.42,
+        "end": 304.62,
+        "probability": 0.9976
+      },
+      {
+        "text": "tiny",
+        "start": 304.62,
+        "end": 304.9,
+        "probability": 0.9971
+      },
+      {
+        "text": "bit",
+        "start": 304.9,
+        "end": 305.12,
+        "probability": 0.999
+      },
+      {
+        "text": "of",
+        "start": 305.12,
+        "end": 305.28,
+        "probability": 0.999
+      },
+      {
+        "text": "the",
+        "start": 305.28,
+        "end": 305.46,
+        "probability": 0.9976
+      },
+      {
+        "text": "finest",
+        "start": 305.46,
+        "end": 305.7,
+        "probability": 0.999
+      },
+      {
+        "text": "detail,",
+        "start": 305.7,
+        "end": 306.22,
+        "probability": 0.9985
+      },
+      {
+        "text": "but",
+        "start": 306.48,
+        "end": 306.7,
+        "probability": 0.9976
+      },
+      {
+        "text": "the",
+        "start": 306.7,
+        "end": 306.94,
+        "probability": 0.998
+      },
+      {
+        "text": "file",
+        "start": 306.94,
+        "end": 307.24,
+        "probability": 0.9976
+      },
+      {
+        "text": "size",
+        "start": 307.24,
+        "end": 307.58,
+        "probability": 0.9976
+      },
+      {
+        "text": "shrinks",
+        "start": 307.58,
+        "end": 307.98,
+        "probability": 0.9985
+      },
+      {
+        "text": "drastically.",
+        "start": 307.98,
+        "end": 308.62,
+        "probability": 0.9941
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "start": 308.62,
+    "end": 313.54,
+    "text": "Here, you're compressing the model's brain so it actually fits into the 12-gigabyte room.",
+    "avg_logprob": -0.1112,
+    "no_speech_prob": 0.0145,
+    "words": [
+      {
+        "text": "Here,",
+        "start": 308.62,
+        "end": 309.52,
+        "probability": 0.5898
+      },
+      {
+        "text": "you're",
+        "start": 309.8,
+        "end": 309.92,
+        "probability": 0.9497
+      },
+      {
+        "text": "compressing",
+        "start": 309.92,
+        "end": 310.36,
+        "probability": 0.9949
+      },
+      {
+        "text": "the",
+        "start": 310.36,
+        "end": 310.48,
+        "probability": 0.9917
+      },
+      {
+        "text": "model's",
+        "start": 310.48,
+        "end": 310.94,
+        "probability": 0.9724
+      },
+      {
+        "text": "brain",
+        "start": 310.94,
+        "end": 311.18,
+        "probability": 0.9624
+      },
+      {
+        "text": "so",
+        "start": 311.18,
+        "end": 311.38,
+        "probability": 0.8154
+      },
+      {
+        "text": "it",
+        "start": 311.38,
+        "end": 311.58,
+        "probability": 0.9634
+      },
+      {
+        "text": "actually",
+        "start": 311.58,
+        "end": 311.92,
+        "probability": 0.9673
+      },
+      {
+        "text": "fits",
+        "start": 311.92,
+        "end": 312.18,
+        "probability": 0.9961
+      },
+      {
+        "text": "into",
+        "start": 312.18,
+        "end": 312.44,
+        "probability": 0.9336
+      },
+      {
+        "text": "the",
+        "start": 312.44,
+        "end": 312.58,
+        "probability": 0.9917
+      },
+      {
+        "text": "12",
+        "start": 312.58,
+        "end": 312.86,
+        "probability": 0.9912
+      },
+      {
+        "text": "-gigabyte",
+        "start": 312.86,
+        "end": 313.24,
+        "probability": 0.765
+      },
+      {
+        "text": "room.",
+        "start": 313.24,
+        "end": 313.54,
+        "probability": 0.9917
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "start": 313.92,
+    "end": 317.86,
+    "text": "Exactly. You fit it in all without losing the core reasoning capabilities.",
+    "avg_logprob": -0.1112,
+    "no_speech_prob": 0.0145,
+    "words": [
+      {
+        "text": "Exactly.",
+        "start": 313.92,
+        "end": 314.34,
+        "probability": 0.791
+      },
+      {
+        "text": "You",
+        "start": 314.4,
+        "end": 314.6,
+        "probability": 0.9951
+      },
+      {
+        "text": "fit",
+        "start": 314.6,
+        "end": 314.76,
+        "probability": 0.9839
+      },
+      {
+        "text": "it",
+        "start": 314.76,
+        "end": 315.0,
+        "probability": 0.9761
+      },
+      {
+        "text": "in",
+        "start": 315.0,
+        "end": 315.12,
+        "probability": 0.8979
+      },
+      {
+        "text": "all",
+        "start": 315.12,
+        "end": 315.36,
+        "probability": 0.9863
+      },
+      {
+        "text": "without",
+        "start": 315.36,
+        "end": 315.7,
+        "probability": 0.9185
+      },
+      {
+        "text": "losing",
+        "start": 315.7,
+        "end": 316.1,
+        "probability": 0.981
+      },
+      {
+        "text": "the",
+        "start": 316.1,
+        "end": 316.42,
+        "probability": 0.9756
+      },
+      {
+        "text": "core",
+        "start": 316.42,
+        "end": 316.76,
+        "probability": 0.9956
+      },
+      {
+        "text": "reasoning",
+        "start": 316.76,
+        "end": 317.22,
+        "probability": 0.98
+      },
+      {
+        "text": "capabilities.",
+        "start": 317.22,
+        "end": 317.86,
+        "probability": 0.9858
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "start": 318.08,
+    "end": 321.36,
+    "text": "You literally hack the memory checks to squeeze the architect into the room.",
+    "avg_logprob": -0.1112,
+    "no_speech_prob": 0.0145,
+    "words": [
+      {
+        "text": "You",
+        "start": 318.08,
+        "end": 318.24,
+        "probability": 0.9854
+      },
+      {
+        "text": "literally",
+        "start": 318.24,
+        "end": 318.78,
+        "probability": 0.9766
+      },
+      {
+        "text": "hack",
+        "start": 318.78,
+        "end": 319.0,
+        "probability": 0.9258
+      },
+      {
+        "text": "the",
+        "start": 319.0,
+        "end": 319.24,
+        "probability": 0.9951
+      },
+      {
+        "text": "memory",
+        "start": 319.24,
+        "end": 319.5,
+        "probability": 0.998
+      },
+      {
+        "text": "checks",
+        "start": 319.5,
+        "end": 319.76,
+        "probability": 0.9902
+      },
+      {
+        "text": "to",
+        "start": 319.76,
+        "end": 320.0,
+        "probability": 0.9985
+      },
+      {
+        "text": "squeeze",
+        "start": 320.0,
+        "end": 320.24,
+        "probability": 0.9971
+      },
+      {
+        "text": "the",
+        "start": 320.24,
+        "end": 320.46,
+        "probability": 0.9976
+      },
+      {
+        "text": "architect",
+        "start": 320.46,
+        "end": 320.8,
+        "probability": 0.9907
+      },
+      {
+        "text": "into",
+        "start": 320.8,
+        "end": 321.04,
+        "probability": 0.9922
+      },
+      {
+        "text": "the",
+        "start": 321.04,
+        "end": 321.2,
+        "probability": 0.9971
+      },
+      {
+        "text": "room.",
+        "start": 321.2,
+        "end": 321.36,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "start": 321.62,
+    "end": 324.7,
+    "text": "And this is exactly why this matters to you, listening right now.",
+    "avg_logprob": -0.1112,
+    "no_speech_prob": 0.0145,
+    "words": [
+      {
+        "text": "And",
+        "start": 321.62,
+        "end": 321.78,
+        "probability": 0.9126
+      },
+      {
+        "text": "this",
+        "start": 321.78,
+        "end": 321.96,
+        "probability": 0.9893
+      },
+      {
+        "text": "is",
+        "start": 321.96,
+        "end": 322.16,
+        "probability": 0.998
+      },
+      {
+        "text": "exactly",
+        "start": 322.16,
+        "end": 322.52,
+        "probability": 0.9844
+      },
+      {
+        "text": "why",
+        "start": 322.52,
+        "end": 322.7,
+        "probability": 0.9985
+      },
+      {
+        "text": "this",
+        "start": 322.7,
+        "end": 322.9,
+        "probability": 0.9956
+      },
+      {
+        "text": "matters",
+        "start": 322.9,
+        "end": 323.24,
+        "probability": 0.9976
+      },
+      {
+        "text": "to",
+        "start": 323.24,
+        "end": 323.48,
+        "probability": 0.9971
+      },
+      {
+        "text": "you,",
+        "start": 323.48,
+        "end": 323.72,
+        "probability": 0.999
+      },
+      {
+        "text": "listening",
+        "start": 323.84,
+        "end": 324.12,
+        "probability": 0.9902
+      },
+      {
+        "text": "right",
+        "start": 324.12,
+        "end": 324.42,
+        "probability": 0.9824
+      },
+      {
+        "text": "now.",
+        "start": 324.42,
+        "end": 324.7,
+        "probability": 0.999
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "start": 325.22,
+    "end": 329.26,
+    "text": "You don't need to rent expensive cloud servers to parse highly complex documents.",
+    "avg_logprob": -0.1112,
+    "no_speech_prob": 0.0145,
+    "words": [
+      {
+        "text": "You",
+        "start": 325.22,
+        "end": 325.34,
+        "probability": 0.9668
+      },
+      {
+        "text": "don't",
+        "start": 325.34,
+        "end": 325.56,
+        "probability": 0.9993
+      },
+      {
+        "text": "need",
+        "start": 325.56,
+        "end": 325.72,
+        "probability": 0.9971
+      },
+      {
+        "text": "to",
+        "start": 325.72,
+        "end": 325.9,
+        "probability": 0.999
+      },
+      {
+        "text": "rent",
+        "start": 325.9,
+        "end": 326.04,
+        "probability": 0.9976
+      },
+      {
+        "text": "expensive",
+        "start": 326.04,
+        "end": 326.58,
+        "probability": 0.9961
+      },
+      {
+        "text": "cloud",
+        "start": 326.58,
+        "end": 326.92,
+        "probability": 0.9624
+      },
+      {
+        "text": "servers",
+        "start": 326.92,
+        "end": 327.28,
+        "probability": 0.9941
+      },
+      {
+        "text": "to",
+        "start": 327.28,
+        "end": 327.54,
+        "probability": 0.998
+      },
+      {
+        "text": "parse",
+        "start": 327.54,
+        "end": 327.74,
+        "probability": 0.998
+      },
+      {
+        "text": "highly",
+        "start": 327.74,
+        "end": 328.12,
+        "probability": 0.9971
+      },
+      {
+        "text": "complex",
+        "start": 328.12,
+        "end": 328.62,
+        "probability": 0.9604
+      },
+      {
+        "text": "documents.",
+        "start": 328.62,
+        "end": 329.26,
+        "probability": 0.998
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "start": 329.7,
+    "end": 335.94,
+    "text": "With smart software choices, a standard desktop GPU can run an enterprise-grade private extraction pipeline.",
+    "avg_logprob": -0.1112,
+    "no_speech_prob": 0.0145,
+    "words": [
+      {
+        "text": "With",
+        "start": 329.7,
+        "end": 329.98,
+        "probability": 0.9966
+      },
+      {
+        "text": "smart",
+        "start": 329.98,
+        "end": 330.32,
+        "probability": 0.9565
+      },
+      {
+        "text": "software",
+        "start": 330.32,
+        "end": 330.7,
+        "probability": 0.9961
+      },
+      {
+        "text": "choices,",
+        "start": 330.7,
+        "end": 331.16,
+        "probability": 0.9976
+      },
+      {
+        "text": "a",
+        "start": 331.54,
+        "end": 331.74,
+        "probability": 0.9966
+      },
+      {
+        "text": "standard",
+        "start": 331.74,
+        "end": 332.0,
+        "probability": 0.9946
+      },
+      {
+        "text": "desktop",
+        "start": 332.0,
+        "end": 332.46,
+        "probability": 0.9937
+      },
+      {
+        "text": "TPU",
+        "start": 332.46,
+        "end": 332.9,
+        "probability": 0.9795
+      },
+      {
+        "text": "can",
+        "start": 332.9,
+        "end": 333.14,
+        "probability": 0.9971
+      },
+      {
+        "text": "run",
+        "start": 333.14,
+        "end": 333.32,
+        "probability": 0.999
+      },
+      {
+        "text": "an",
+        "start": 333.32,
+        "end": 333.58,
+        "probability": 0.9888
+      },
+      {
+        "text": "enterprise",
+        "start": 333.58,
+        "end": 333.92,
+        "probability": 0.9697
+      },
+      {
+        "text": "-grade",
+        "start": 333.92,
+        "end": 334.38,
+        "probability": 0.947
+      },
+      {
+        "text": "private",
+        "start": 334.38,
+        "end": 334.9,
+        "probability": 0.7632
+      },
+      {
+        "text": "extraction",
+        "start": 334.9,
+        "end": 335.38,
+        "probability": 0.7603
+      },
+      {
+        "text": "pipeline.",
+        "start": 335.38,
+        "end": 335.94,
+        "probability": 0.998
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "start": 335.94,
+    "end": 339.6,
+    "text": "And if we connect this to the bigger picture, it raises a really disruptive question.",
+    "avg_logprob": -0.1025,
+    "no_speech_prob": 0.0021,
+    "words": [
+      {
+        "text": "And",
+        "start": 335.94,
+        "end": 336.22,
+        "probability": 0.6963
+      },
+      {
+        "text": "if",
+        "start": 336.22,
+        "end": 336.34,
+        "probability": 0.9658
+      },
+      {
+        "text": "we",
+        "start": 336.34,
+        "end": 336.44,
+        "probability": 0.998
+      },
+      {
+        "text": "connect",
+        "start": 336.44,
+        "end": 336.64,
+        "probability": 0.9971
+      },
+      {
+        "text": "this",
+        "start": 336.64,
+        "end": 336.82,
+        "probability": 0.9937
+      },
+      {
+        "text": "to",
+        "start": 336.82,
+        "end": 336.92,
+        "probability": 0.9976
+      },
+      {
+        "text": "the",
+        "start": 336.92,
+        "end": 337.1,
+        "probability": 0.9917
+      },
+      {
+        "text": "bigger",
+        "start": 337.1,
+        "end": 337.24,
+        "probability": 0.9976
+      },
+      {
+        "text": "picture,",
+        "start": 337.24,
+        "end": 337.56,
+        "probability": 0.9995
+      },
+      {
+        "text": "it",
+        "start": 337.76,
+        "end": 337.8,
+        "probability": 0.9956
+      },
+      {
+        "text": "raises",
+        "start": 337.8,
+        "end": 338.1,
+        "probability": 0.9976
+      },
+      {
+        "text": "a",
+        "start": 338.1,
+        "end": 338.34,
+        "probability": 0.9985
+      },
+      {
+        "text": "really",
+        "start": 338.34,
+        "end": 338.58,
+        "probability": 0.9941
+      },
+      {
+        "text": "disruptive",
+        "start": 338.58,
+        "end": 339.08,
+        "probability": 0.9966
+      },
+      {
+        "text": "question.",
+        "start": 339.08,
+        "end": 339.6,
+        "probability": 0.9985
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "start": 340.04,
+    "end": 345.92,
+    "text": "If a single 12 gigabyte consumer GPU can decode complex historical texts and",
+    "avg_logprob": -0.1025,
+    "no_speech_prob": 0.0021,
+    "words": [
+      {
+        "text": "If",
+        "start": 340.04,
+        "end": 340.2,
+        "probability": 0.9897
+      },
+      {
+        "text": "a",
+        "start": 340.2,
+        "end": 340.52,
+        "probability": 0.998
+      },
+      {
+        "text": "single",
+        "start": 340.52,
+        "end": 340.88,
+        "probability": 0.998
+      },
+      {
+        "text": "12",
+        "start": 340.88,
+        "end": 341.46,
+        "probability": 0.9536
+      },
+      {
+        "text": "gigabyte",
+        "start": 341.46,
+        "end": 341.92,
+        "probability": 0.634
+      },
+      {
+        "text": "consumer",
+        "start": 341.92,
+        "end": 342.44,
+        "probability": 0.9771
+      },
+      {
+        "text": "GPU",
+        "start": 342.44,
+        "end": 342.94,
+        "probability": 0.9912
+      },
+      {
+        "text": "can",
+        "start": 342.94,
+        "end": 343.46,
+        "probability": 0.9927
+      },
+      {
+        "text": "decode",
+        "start": 343.46,
+        "end": 344.06,
+        "probability": 0.9939
+      },
+      {
+        "text": "complex",
+        "start": 344.06,
+        "end": 344.62,
+        "probability": 0.9971
+      },
+      {
+        "text": "historical",
+        "start": 344.62,
+        "end": 345.18,
+        "probability": 0.939
+      },
+      {
+        "text": "texts",
+        "start": 345.18,
+        "end": 345.6,
+        "probability": 0.9751
+      },
+      {
+        "text": "and",
+        "start": 345.6,
+        "end": 345.92,
+        "probability": 0.9893
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "start": 345.92,
+    "end": 351.0,
+    "text": "hierarchical tables completely offline today, what happens to the entire cloud-based data",
+    "avg_logprob": -0.1025,
+    "no_speech_prob": 0.0021,
+    "words": [
+      {
+        "text": "hierarchical",
+        "start": 345.92,
+        "end": 346.46,
+        "probability": 0.9907
+      },
+      {
+        "text": "tables",
+        "start": 346.46,
+        "end": 346.76,
+        "probability": 0.999
+      },
+      {
+        "text": "completely",
+        "start": 346.76,
+        "end": 347.24,
+        "probability": 0.9717
+      },
+      {
+        "text": "offline",
+        "start": 347.24,
+        "end": 347.72,
+        "probability": 0.9609
+      },
+      {
+        "text": "today,",
+        "start": 347.72,
+        "end": 348.04,
+        "probability": 0.9907
+      },
+      {
+        "text": "what",
+        "start": 348.4,
+        "end": 348.62,
+        "probability": 0.9912
+      },
+      {
+        "text": "happens",
+        "start": 348.62,
+        "end": 349.04,
+        "probability": 0.999
+      },
+      {
+        "text": "to",
+        "start": 349.04,
+        "end": 349.3,
+        "probability": 0.999
+      },
+      {
+        "text": "the",
+        "start": 349.3,
+        "end": 349.48,
+        "probability": 0.9995
+      },
+      {
+        "text": "entire",
+        "start": 349.48,
+        "end": 349.84,
+        "probability": 0.999
+      },
+      {
+        "text": "cloud",
+        "start": 349.84,
+        "end": 350.32,
+        "probability": 0.9766
+      },
+      {
+        "text": "-based",
+        "start": 350.32,
+        "end": 350.62,
+        "probability": 0.8965
+      },
+      {
+        "text": "data",
+        "start": 350.62,
+        "end": 351.0,
+        "probability": 0.9985
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "start": 351.0,
+    "end": 356.2,
+    "text": "extraction industry when our phones inevitably reach this exact same local processing threshold?",
+    "avg_logprob": -0.1025,
+    "no_speech_prob": 0.0021,
+    "words": [
+      {
+        "text": "extraction",
+        "start": 351.0,
+        "end": 351.44,
+        "probability": 0.9863
+      },
+      {
+        "text": "industry",
+        "start": 351.44,
+        "end": 351.98,
+        "probability": 0.999
+      },
+      {
+        "text": "when",
+        "start": 351.98,
+        "end": 352.4,
+        "probability": 0.9292
+      },
+      {
+        "text": "our",
+        "start": 352.4,
+        "end": 352.66,
+        "probability": 0.9966
+      },
+      {
+        "text": "phones",
+        "start": 352.66,
+        "end": 352.92,
+        "probability": 0.9502
+      },
+      {
+        "text": "inevitably",
+        "start": 352.92,
+        "end": 353.48,
+        "probability": 0.9941
+      },
+      {
+        "text": "reach",
+        "start": 353.48,
+        "end": 353.84,
+        "probability": 0.9243
+      },
+      {
+        "text": "this",
+        "start": 353.84,
+        "end": 354.14,
+        "probability": 0.9917
+      },
+      {
+        "text": "exact",
+        "start": 354.14,
+        "end": 354.58,
+        "probability": 0.9927
+      },
+      {
+        "text": "same",
+        "start": 354.58,
+        "end": 354.98,
+        "probability": 0.9971
+      },
+      {
+        "text": "local",
+        "start": 354.98,
+        "end": 355.4,
+        "probability": 0.9946
+      },
+      {
+        "text": "processing",
+        "start": 355.4,
+        "end": 355.82,
+        "probability": 0.9922
+      },
+      {
+        "text": "threshold?",
+        "start": 355.82,
+        "end": 356.2,
+        "probability": 0.999
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "start": 356.5,
+    "end": 361.02,
+    "text": "The master architect, right in your pocket. A wild thought for you to explore on your own.",
+    "avg_logprob": -0.1025,
+    "no_speech_prob": 0.0021,
+    "words": [
+      {
+        "text": "The",
+        "start": 356.5,
+        "end": 356.72,
+        "probability": 0.9736
+      },
+      {
+        "text": "master",
+        "start": 356.72,
+        "end": 357.16,
+        "probability": 0.7495
+      },
+      {
+        "text": "architect,",
+        "start": 357.16,
+        "end": 357.72,
+        "probability": 0.998
+      },
+      {
+        "text": "right",
+        "start": 358.04,
+        "end": 358.16,
+        "probability": 0.9902
+      },
+      {
+        "text": "in",
+        "start": 358.16,
+        "end": 358.28,
+        "probability": 0.999
+      },
+      {
+        "text": "your",
+        "start": 358.28,
+        "end": 358.5,
+        "probability": 0.9995
+      },
+      {
+        "text": "pocket.",
+        "start": 358.5,
+        "end": 358.8,
+        "probability": 0.9995
+      },
+      {
+        "text": "A",
+        "start": 359.18,
+        "end": 359.38,
+        "probability": 0.9951
+      },
+      {
+        "text": "wild",
+        "start": 359.38,
+        "end": 359.62,
+        "probability": 0.998
+      },
+      {
+        "text": "thought",
+        "start": 359.62,
+        "end": 359.8,
+        "probability": 0.9941
+      },
+      {
+        "text": "for",
+        "start": 359.8,
+        "end": 359.98,
+        "probability": 0.9971
+      },
+      {
+        "text": "you",
+        "start": 359.98,
+        "end": 360.1,
+        "probability": 0.9995
+      },
+      {
+        "text": "to",
+        "start": 360.1,
+        "end": 360.24,
+        "probability": 0.9966
+      },
+      {
+        "text": "explore",
+        "start": 360.24,
+        "end": 360.5,
+        "probability": 0.9995
+      },
+      {
+        "text": "on",
+        "start": 360.5,
+        "end": 360.68,
+        "probability": 0.999
+      },
+      {
+        "text": "your",
+        "start": 360.68,
+        "end": 360.86,
+        "probability": 0.9995
+      },
+      {
+        "text": "own.",
+        "start": 360.86,
+        "end": 361.02,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "start": 361.36,
+    "end": 363.0,
+    "text": "Thanks for joining us on this deep dive.",
+    "avg_logprob": -0.1025,
+    "no_speech_prob": 0.0021,
+    "words": [
+      {
+        "text": "Thanks",
+        "start": 361.36,
+        "end": 361.56,
+        "probability": 0.9971
+      },
+      {
+        "text": "for",
+        "start": 361.56,
+        "end": 361.76,
+        "probability": 0.9995
+      },
+      {
+        "text": "joining",
+        "start": 361.76,
+        "end": 361.96,
+        "probability": 0.999
+      },
+      {
+        "text": "us",
+        "start": 361.96,
+        "end": 362.22,
+        "probability": 0.9995
+      },
+      {
+        "text": "on",
+        "start": 362.22,
+        "end": 362.38,
+        "probability": 0.9976
+      },
+      {
+        "text": "this",
+        "start": 362.38,
+        "end": 362.54,
+        "probability": 0.9858
+      },
+      {
+        "text": "deep",
+        "start": 362.54,
+        "end": 362.8,
+        "probability": 0.4451
+      },
+      {
+        "text": "dive.",
+        "start": 362.8,
+        "end": 363.0,
+        "probability": 0.9673
+      }
+    ]
+  }
+]
